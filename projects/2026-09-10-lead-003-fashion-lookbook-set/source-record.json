@@ -1,0 +1,1881 @@
+{
+  "_schema_note": "Hand-authored against design-agent-v0-spec.md §7z because new_project.py refuses a lead- prefix (deliberate, per README — do not 'fix' the script). Follows lead-002 and internal-004 conventions: `set` on alternatives[], `rejected_alternatives` with ref/rejection_rationale, `constraints_stated_by_client` vs `constraints_stated_by_operator` vs `constraints_we_added`, `is_client_speech` on every speech field. Reuses lead-001's `acceptance_rubric` key, but with an inversion worth noting: on lead-001 the rubric was inherited from our own spec, here the COUNTERPARTY supplied it. Adds one key no earlier record has: `extractor_calibration`, recording where an automated reference-reading pass agreed with and disagreed with a human read, because that is the reusable artefact this project produced.\n\nto_brief.py: RUN ON THIS RECORD during capture rather than assumed from the README, and its output read. It exits 0 and emits a brief, so nothing looks wrong from the outside. Four defects, every one corpus-wide, all left UNPATCHED deliberately — to_brief.py is shared tooling in agentic-adhoc and rewriting it mid-capture would change how six other records convert.\n  (1) VERIFIED — IT INVERTS THE ONE BIT §7z-C EXISTS TO PROTECT. It hardcodes kind='real_client_project' and customer_data=True (lines ~44-45). This record declares inbound_rfq_not_engaged / customer_data false and converts to real_client_project / true, with emitted notes reading 'Converted from a live client project; quotes verbatim.' A record that is explicitly NOT a client engagement becomes one, silently. The file's own docstring at line 8 claims it 'refuses to emit anything with customer data still in it'.\n  (2) VERIFIED. It reads p['rejections'] (line 61); this record uses `rejected_alternatives`, so all 12 rejections emit as an empty list.\n  (3) VERIFIED, NOT PREVIOUSLY DOCUMENTED, AND WIDER THAN DEFECT 2. It reads p['constraints'] (line 50). Measured across projects/ during this capture: SIX OF SEVEN records have no plain `constraints` key at all — they have drifted to `constraints_stated_by_client` / `constraints_stated_by_operator` / `constraints_we_added`. Only 2026-09-07-client-006-ootd-video.json still carries the template key, with 12 items. So every stated constraint in six of seven records converts to {} — here that is 8 hard, 2 soft and 7 negative constraints, including the counterparty's entire rejection taxonomy, which is the single most valuable thing this record holds. Same root cause as defect 2: one concept, two key names, drifted apart. Fix both in one pass rather than adding fallbacks.\n  (4) A rejection made by US still has nowhere to live. All 12 here are ours, marked `rejected_by: 'us'` with `source`, following the precedent set on client-006's OOTD capture. This is the THIRD record to need that improvisation, so README defect 3 should be treated as a confirmed recurring category and its evidence count there is now understated.\n  `project_id` IS present here, so no KeyError — which confirms README defect 1's diagnosis that the hand-authored captures simply lacked the key the converter reads, rather than the converter being broken. Also unknown to it and merely dropped rather than corrupted: `set`, `acceptance_rubric`, `extractor_calibration`, `internal_review`, `reusable_lessons`, `operator_instruction`.\n\n  (5) A CLIENT REJECTING THE DELIVERED SET HAS NOWHERE TO LIVE — found in round 2, and it is the mirror of defect 4. `rejected_alternatives` is shaped for rejecting one option among several shown. The counterparty's two round-2 rejections (色温不行 / 细节还是不行) reject the SHIPPED SET, not a choice among options, so they sit in feedback[] and are invisible to anything counting rejections. Between this and defect 4, the schema can express only one of the three real kinds: client-rejects-an-option (yes), we-reject-our-own-render (improvised via rejected_by), client-rejects-what-we-shipped (not at all). Fix all three together with the to_brief.py work.",
+  "_status_note": "Updated 2026-09-16: minor back-view studio color matching completed and included in a new full five-image 4K package and verified ZIP. Front and three outdoor images are byte-identical to the September 15 release. The complete local project/media folder is now a sibling of this JSON under the same project-record stem and is Git-ignored; see local_artifacts and latest_artifact. Prior packages and iteration files remain intact. Local completion/internal review only; no new counterparty acceptance, delivery-to-counterparty or engagement evidence.",
+  "_provenance_warning": "⚠️ NOT A CUSTOMER ENGAGEMENT. The id is deliberately lead-NNN. The commission test was put to the operator explicitly during capture and answered: nothing has been commissioned — the folder is named 「测试（一套5张）」 and the work is a spec trial to win the business. So `customer_data: false` and `kind: inbound_rfq_not_engaged`, even though this lead supplied more real production material than several engaged clients have (a 25-page brand standard, their own model sheet, and complete SKU photography for two styles). VOLUME OF MATERIAL IS NOT A COMMISSION; §7z-C's customer_data bit is what gets corrupted by promoting a well-resourced trial to a client record.\n\nIDENTITY, ASKED NOT INFERRED. This counterparty does womenswear on-model imagery, which is the same shape of work as client-006 (女装模特换装, 08-28, and the OOTD video, 09-07). The operator was asked directly and confirmed it is a DIFFERENT counterparty. That question was put rather than resolved by resemblance, because §7z-C treats 'looks like the same client' as fabrication — the same trap the spec already records being caught in once. Do not merge these records.\n\nIF THIS LEAD CONVERTS, four steps and no in-place edit of the enquiry: take the next free client-NNN, rename file and client_id together, flip customer_data to true and kind to real_client_project, and APPEND the formal brief rather than overwriting `initial_query`. Enquiry language and brief language are two different corpora.",
+  "schema_version": "real-0.1",
+  "project_id": "2026-09-10-lead-003-fashion-lookbook-set",
+  "client_id": "lead-003",
+  "category": "fashion_lookbook_set",
+  "primary_intent": "generate",
+  "date_started": "2026-09-10",
+  "date_updated": "2026-09-22",
+  "provenance": {
+    "kind": "inbound_rfq_not_engaged",
+    "customer_data": false,
+    "redacted": true,
+    "captured_by": "operator + assistant, same session",
+    "redaction_note": "REMOVED from fields we authored: (a) the counterparty's brand name, which appears in both Chinese and Latin script on the garment hangtag and in the filename of their brand standard; (b) both garment style numbers, which are printed on the hangtags and are searchable back to the brand — with ONE DELIBERATE EXCEPTION recorded below; (c) the retail price printed on one hangtag, which the assistant had read off and reported in-session — §7z-C bars monetary figures from fields we authored regardless of whose figure it is, and this one is the counterparty's own retail price. KEPT: that they are a womenswear label positioning on 「质感重塑 · 浪漫实用主义」 for 18-40 year old women across four product lines, and the full content of their 问题规避 taxonomy. These are load-bearing — the entire finding of this record is that they pre-declared their rejection criteria, and the record is unreadable without what those criteria say. WHY: brand name and style numbers add nothing to the design reasoning and everything to re-identification; the positioning language is generic category vocabulary that does not identify them.\n\nNOTHING WAS REMOVED FROM `initial_query`. The counterparty's own 生图要求 text contains no name, no style number and no figure, so it is committed whole, CRLF endings and curly quotes intact. This is a statement of what was checked, not a blanket redaction claim.\n\nALSO NOT COMMITTED, and not in this repo at all: their 25-page brand standard PDF, their model sheet, the SKU photography, and the five generated images. All stay local. One of their reference files is a photograph of an identifiable real person which they themselves marked 「不可直接用」; it was never fed to any model and is not described beyond that fact.\n\nAMENDED 2026-09-10 (round 2), because a blanket claim would now be false. The two style numbers DO appear once in this file, inside feedback[1].message, where the counterparty and the operator both name them while asking for a specific reference photo. They are LEFT THERE. §7z's settled rule is that verbatim is the asset and is not altered, while fields we author follow the redaction rules — so the codes stay in the quoted message and were stripped from the authored `changed` entry beside it, which now says \"the top SKU's detail photo no. 7\" instead. This is stated explicitly rather than left for a reader to notice, because claiming a redaction that was not performed is its own recorded failure mode in this corpus. If the style numbers are judged too re-identifying to keep at all, the correct action is to redact the message and SAY SO here — not to quietly edit it.\n\nAMENDED 2026-09-15: newly authored additions use lead-003 and neutral artifact labels; no new brand/SKU names, user home paths, API credentials, commercial prices or client media are added. Final files and ZIP remain local; SHA-256 fingerprints, generic image basenames, methods and qualified results are recorded here. Pre-existing quotes and historical fields are preserved, including their previously documented identifiers; this amendment does not claim those old fields were fully redacted.\n\n2026-09-16: new storage locators use the pseudonymous record stem and wildcard package selectors; identifying original gallery directory names remain only in ignored local relocation notes and historical local logs. New operator feedback contains no client/brand identifier.",
+    "notes": "⚠️ HANDLING HAZARD FOUND DURING THE PRIVACY GATE, not yet fixed. The source material sits in curify-gallery under client_VC_portfolio/, which is a TRACKED directory (134 files) in a repo with a GitHub remote. The counterparty's folder inside it is untracked but NOT gitignored, so a `git add -A` in that repo would commit their brand standard, their model sheet and their SKU photography. Flagged to the operator; a one-line .gitignore entry is the fix. Recorded here because the privacy gate is supposed to catch exactly this, and it only caught it because the gate was run."
+  },
+  "initial_query": "姿势不要呆板，需要放松一点\r\n5张姿势不同的全身图：（3张外景，2张棚拍，棚拍：一张正面一张背面）\r\n5张背景不可以完全一样，同一个场景的角度景色道具位置都可以变化\r\n衣服款看文件夹中的平铺图，需要还原衣服细节\r\n模特用“模特形象”文件夹里面的形象",
+  "initial_query_verbatim": true,
+  "is_client_speech": true,
+  "initial_query_channel": "folder drop (five-line .txt inside a delivered folder)",
+  "initial_query_note": "The counterparty's own written text, committed byte-for-byte: CRLF line endings, the curly quotes around 模特形象, no trailing newline. Five lines, 348 bytes, and it carries the entire shot list — count, split between 外景 and 棚拍, which two are studio, and that one of those is a back view. Worth noting against the rest of the corpus: this is a brief written as a SHOT LIST, not as a mood. The only aesthetic word in it is 松弛 (relaxed), and even that arrives as a negation first — 姿势不要呆板 (poses must not be stiff) before 需要放松一点. Compare lead-002, where the aesthetic requirements dominated and the one hard capability boundary was hidden among them.",
+  "initial_query_supplement": {
+    "what": "A 25-page brand standard deck titled 「AI出图规范」, authored by the counterparty in WPS 演示 on 2026-08-28 and supplied alongside the five-line brief.",
+    "is_client_speech": true,
+    "verbatim_delivery_standard": "交付图需要遵循：头发和脸不油，动作自然松弛，去模特AI感，模特衣服根据平铺图还原95%以上，look出图尺寸为3：4，4k清晰度",
+    "structure": "Three parts: (1) brand positioning and the four product lines; (2) 出图参考 — eight pages of pose references sorted by 外景1 / 外景2 / 正面 / 侧面 / 背面 / 上半身 / 下半身 / 神态; (3) 问题规避 — seven pages, each naming one failure mode with annotated negative examples.",
+    "note": "This deck is the reason this record exists as a finding rather than as another capture. See `acceptance_rubric` and `reusable_lessons[0]`."
+  },
+  "operator_instruction": {
+    "is_client_speech": false,
+    "round_1_verbatim": "we have worked on fashion model tryon before. please start by reviewing what we had before, either in this repo or in curify-studio backend repo. […] please start by planning the generation, and then use gemini-pro model to generate, and then add slanted watermarks.",
+    "round_2_verbatim": "we need a reasoning step to understand distinct features about the clothing, button, neck, pants button, fabric, 袖口, 侧面, for example, 这个衣服 上衣 侧面 有褶皱. also distinct features and looks about the current AI model.\n\nFor this particular generation, the 02-棚拍-背面.png needs to be regenerated due to 上衣 侧面 有褶皱. the looks are great, just the 上衣 侧面",
+    "note": "The operator, not the counterparty. Kept out of `initial_query` and out of `feedback[]`-as-client-speech on purpose — merging our own instruction into client fields destroys the one property that makes those fields worth collecting, the failure recorded on lead-001. Round 2 is quoted in full because it is doing two different things in one message: it asks for a general capability (a reference-reading step) AND reports a specific defect, and the general ask came first. The defect is what a portfolio would record; the ask for the step is what generalised.",
+    "2026_09_15_continuation": {
+      "is_client_speech": false,
+      "messages": [
+        {
+          "message": "make sure you complete the above work.",
+          "verbatim": true
+        },
+        {
+          "message": "okay continue now, given that I have upgraded to pro tier.",
+          "verbatim": true
+        }
+      ],
+      "authorization_note": "The preceding archived task explicitly authorized the existing Gemini try-on API credential. Continuation retained that authorization; no credential value is stored in this record. The later Pro upgrade did not remove the Gemini project spending cap: a new Gemini request still returned RESOURCE_EXHAUSTED."
+    }
+  },
+  "inputs": [
+    {
+      "id": "in-1",
+      "kind": "spec",
+      "role": "the brief",
+      "provided": true,
+      "note": "生图要求.txt, five lines. Committed verbatim as `initial_query`."
+    },
+    {
+      "id": "in-2",
+      "kind": "spec",
+      "role": "brand AI-imaging standard, and the acceptance rubric",
+      "provided": true,
+      "note": "25-page deck. Supplies the delivery standard, a pose vocabulary, and a seven-class rejection taxonomy. Stays local."
+    },
+    {
+      "id": "in-3",
+      "kind": "reference_image",
+      "role": "the model — identity only",
+      "provided": true,
+      "note": "Four files: front, left and right three-quarter headshots plus one close portrait. THE MODEL IS SYNTHETIC — the counterparty's own AI model, not a photographed person, so this project carries none of the likeness exposure recorded on client-006's 08-28 capture, where the pose references were real e-commerce photographs of real models. HEADSHOTS ONLY: no body is shown anywhere in the sheet, so body proportion could not be copied and had to be constructed in the prompt."
+    },
+    {
+      "id": "in-4",
+      "kind": "reference_image",
+      "role": "上身 SKU — owns everything about the top",
+      "provided": true,
+      "note": "13 photographs: front and back flatlay plus 11 close-ups. TWO of those 11 are close-ups of one detail — the gathered side seam — which is the fact the whole second half of this project turns on."
+    },
+    {
+      "id": "in-5",
+      "kind": "reference_image",
+      "role": "下身 SKU — owns everything about the trousers",
+      "provided": true,
+      "note": "16 photographs: front and back flatlay plus 14 close-ups, including hangtag and care label."
+    },
+    {
+      "id": "in-6",
+      "kind": "reference_image",
+      "role": "styling — bag, shoes, earrings",
+      "provided": true,
+      "note": "Three third-party product photographs, each carrying visible brand marks. Rendered as shapes only; see constraints_we_added."
+    },
+    {
+      "id": "in-7",
+      "kind": "reference_image",
+      "role": "scene and pose reference",
+      "provided": true,
+      "note": "Two street-style frames establishing the environmental scale — subject occupying roughly 55-70% of frame height, architecture carrying the rest."
+    },
+    {
+      "id": "in-8",
+      "kind": "reference_image",
+      "role": "quality benchmark — EXPLICITLY NOT USABLE",
+      "provided": true,
+      "note": "One full-body photograph the counterparty themselves named 「参考对标图（不可直接用）」. It is a real photograph of a real person. Never fed to any model at any stage, analysis included; the extraction step takes an --exclude flag that keeps it out by default. It informed framing by eye only."
+    },
+    {
+      "id": "in-9",
+      "kind": "spec",
+      "role": "size specification — NOT PROVIDED",
+      "provided": false,
+      "note": "Same absence as client-006 recorded on 08-28: 还原95%以上 is stated as the acceptance bar but no centimetre spec sheet exists, so there is still no threshold to calibrate a 衣长/胸围 gate against. Two independent counterparties have now asked for measurable garment fidelity and neither has supplied the measurements."
+    },
+    {
+      "id": "in-10",
+      "kind": "reference_image",
+      "role": "DEFECT MARKUP supplied by the counterparty mid-project — arrived with feedback round 2",
+      "provided": true,
+      "note": "102x92 px. A crop the counterparty cut out of our own delivered 棚拍背面 frame to show what was wrong with the side gathering; the tiled watermark is visible inside it, which is how its origin is known. Dropped into a client_feedback/ folder rather than described in words."
+    },
+    {
+      "id": "in-11",
+      "kind": "reference_image",
+      "role": "QUALITY BAR for button rendering — arrived with feedback round 3",
+      "provided": true,
+      "note": "329x517 px, showing the same garment on a model against a warm plaster wall, with the three placket buttons resolving cleanly. Supplied as 「能有图中这种效果就差不多」 — this level is about right. ⚠️ PROVENANCE NOT ESTABLISHED: the capturing session twice asserted it was a crop of our own 外景 frame and that was WRONG — RMSE 22% against the corresponding region and the model's arm hangs down where ours is raised to her hair. It is the same garment and a similar model, so it is most likely the counterparty's own photography of the SKU, but that was not verified and is recorded as unknown rather than guessed."
+    },
+    {
+      "id": "in-12",
+      "kind": "reference_image",
+      "role": "FABRIC SWATCH derived by us from the client's back flatlay — not client-supplied",
+      "provided": true,
+      "note": "1200x1200, cut from the flat centre panel of SWGQ305139022's back flatlay and fed as a dedicated reference on every shot. Derived from client material rather than sent by them, so it is ours, not a fourth wave of their evidence — recorded here to keep that distinction clean."
+    },
+    {
+      "id": "in-13",
+      "kind": "feedback_bundle",
+      "role": "September 15 front/back product/color inconsistency, natural-skin quality example, and hue consistency example",
+      "provided": true,
+      "note": "Local feedback text plus image_1.png, image_2.jpg and image_3.jpg. Exact local text is copied into feedback round 5; whether each sentence is the counterparty original or an operator relay is not independently established. The skin example is a texture bar, not an identity replacement.",
+      "source_text_sha256": "8b3863af9a4aae2c8692044e97bd833d3a61dab30fe44e38f73ab429944d7fee"
+    },
+    {
+      "id": "in-14",
+      "kind": "internal_evidence",
+      "role": "Actual-file acceptance gates and final 4K evidence",
+      "provided": true,
+      "note": "Created by the assistant, not supplied by the counterparty. Six automated file checks plus ten documented visual reviews, tied to final-file and reference hashes. Includes original-resolution crops and approximate-scale multi-region fabric/color diagnostics."
+    }
+  ],
+  "constraints_stated_by_client": {
+    "hard": [
+      "5 full-body images",
+      "3 外景 + 2 棚拍",
+      "of the two 棚拍, one 正面 and one 背面",
+      "garment reproduced from the flatlays to 还原95%以上",
+      "the model must be the one in the 模特形象 folder",
+      "3:4 output, 4k",
+      "all five backgrounds different — same scene may recur only with changed angle, scenery or prop placement",
+      "poses different across all five"
+    ],
+    "soft": [
+      "松弛感 — relaxed, per eight pages of pose reference",
+      "去模特AI感 — the model must not read as AI-generated"
+    ],
+    "negative": [
+      "款式不还原 / 货不对版 — named 重中之重, the most important of all",
+      "姿势呆板 — both arms hanging straight at the sides with feet planted parallel, blank expression",
+      "脸磨皮严重，脸和头发油 — over-smoothed skin, oily face or hair",
+      "模特比例：头大 / 显胖 / 身材55分",
+      "色差 — uneven skin tone on the model, and drift between 棚内 and 外景",
+      "季节搭配分明 — summer garments must not be styled with winter accessories",
+      "图片过于相似 — same background or near-identical poses across the set"
+    ],
+    "september_16_revision": "Fully tucked-in styling allowed/requested per image-3; concealed side details acceptable. Reduce oily facial highlights."
+  },
+  "constraints_stated_by_client_note": "Note the shape: eight hard constraints, two soft, and SEVEN negatives — the negatives outnumber the aesthetic asks more than three to one, and each arrives with annotated failure examples. See `acceptance_rubric`.",
+  "constraints_stated_by_operator": [
+    "generate with gemini-pro (resolved to gemini-3-pro-image-preview)",
+    "add slanted watermarks",
+    "use GEMINI_API_KEY_TRYON_RETOUCHING so offline client GTM work does not draw on the production image quota",
+    "review the prior fashion try-on work before starting"
+  ],
+  "constraints_we_added": [
+    "The bag's brown fur pom-pom charm was DROPPED. Their own 问题规避-搭配 page rejects styling summer garments with winter accessories, and a fur charm on a spring fine-knit look is that fault exactly. Flagged to the operator as a call made on the counterparty's behalf, reversible on request.",
+    "All three accessories rendered UNBRANDED. The supplied references are third-party product photographs with visible logos and brand text; reproducing those marks inside another brand's lookbook is a trademark problem, so only the shapes were rendered.",
+    "参考对标图 never used as a model input, per the counterparty's own 不可直接用 label and because it carries a real person's likeness."
+  ],
+  "acceptance_rubric": {
+    "supplied_by": "the counterparty, in advance, before any work existed",
+    "inherited": false,
+    "content": "Seven named rejection classes, each a page of the 问题规避 section with annotated negative examples: 款式（重中之重）· 真实度 · 姿势呆板 · 模特比例 · 色差 · 搭配 · 图片过于相似. Plus one delivery standard sentence covering oil-free skin and hair, natural relaxed motion, absence of AI tells, ≥95% garment fidelity, 3:4 and 4k.",
+    "why_this_matters": "§7z exists because 否决理由 is the scarcest field in the corpus — normally obtainable only after options have been shown, said once, verbally, in passing. This counterparty handed over a pre-declared rejection taxonomy WITH the brief, before anything had been made. That is structurally the inverse of the scarcity the protocol assumes, and it is the reason this record is worth indexing.",
+    "how_it_was_used": "As the prompt's negative section, near-verbatim. Prompting AGAINST their named faults worked better than prompting for an ideal — 'not 头大, not 显胖, not 身材55分' produced better proportions than any positive description of a good figure did, because the model was given the specific errors to avoid rather than a target to approximate.",
+    "september_16_styling_amendment": "Per operator-relayed client feedback, fully tucked styling is allowed and side/hem details may be hidden. Earlier visible hem/gather checks do not apply to this revision; waistband continuity, no bare midriff and matte natural skin remain review criteria."
+  },
+  "alternatives": [
+    {
+      "set": "A · the anchor, spec as first read",
+      "id": "alt-1",
+      "label": "anchor round 1, take 1",
+      "shown_to_client": false,
+      "made_but_not_shown": true,
+      "description": "Studio front full body built from headshot + both flatlays + three accessory references.",
+      "why_built": "Two-stage design: one anchor frame carries identity and outfit, the other four inherit it. Five independent generations do not hold one face and one outfit across a set."
+    },
+    {
+      "set": "A · the anchor, spec as first read",
+      "id": "alt-2",
+      "label": "anchor round 1, take 2",
+      "shown_to_client": false,
+      "made_but_not_shown": true,
+      "description": "Same prompt, second sample."
+    },
+    {
+      "set": "A · the anchor, spec as first read",
+      "id": "alt-3",
+      "label": "anchor round 1, take 3",
+      "shown_to_client": false,
+      "made_but_not_shown": true,
+      "description": "Same prompt, third sample. Warmer, darker studio ground than the other two."
+    },
+    {
+      "set": "B · the anchor, spec corrected",
+      "id": "alt-4",
+      "label": "anchor round 2, take 1",
+      "shown_to_client": false,
+      "made_but_not_shown": true,
+      "description": "Prompt corrected so the top finishes above the waistband, the waistband and yoke seam are named as things that must be VISIBLE, and the studio ground is pushed to the light neutral of the counterparty's own 棚拍交付标准."
+    },
+    {
+      "set": "B · the anchor, spec corrected",
+      "id": "alt-5",
+      "label": "anchor round 2, take 2",
+      "shown_to_client": false,
+      "made_but_not_shown": true,
+      "description": "Same prompt, second sample. Weaker leg curvature, longer trouser break."
+    },
+    {
+      "set": "B · the anchor, spec corrected",
+      "id": "alt-6",
+      "label": "anchor round 2, take 3 — SELECTED",
+      "shown_to_client": false,
+      "made_but_not_shown": true,
+      "description": "Waistband, belt loops, button, fly and curved yoke seam all legible; strongest leg contour; relaxed weight-shifted stance. Became the anchor for all four remaining shots."
+    },
+    {
+      "set": "C · 棚拍背面, before the side seam was understood",
+      "id": "alt-7",
+      "label": "back view v1, take 1",
+      "shown_to_client": false,
+      "made_but_not_shown": true,
+      "description": "Three-quarter back, over-shoulder glance, bag on the long strap."
+    },
+    {
+      "set": "C · 棚拍背面, before the side seam was understood",
+      "id": "alt-8",
+      "label": "back view v1, take 2 — delivered, then withdrawn",
+      "shown_to_client": false,
+      "made_but_not_shown": true,
+      "description": "Cleaner back, trouser pockets visible. Shipped in the first delivery and replaced after the operator's round-2 review."
+    },
+    {
+      "set": "D · 外景街角店铺",
+      "id": "alt-9",
+      "label": "street corner, take 1",
+      "shown_to_client": false,
+      "made_but_not_shown": true,
+      "description": "Warm old-street corner, cobbles, mid-stride, better atmospheric light than take 2."
+    },
+    {
+      "set": "D · 外景街角店铺",
+      "id": "alt-10",
+      "label": "street corner, take 2 — SELECTED",
+      "shown_to_client": false,
+      "made_but_not_shown": true,
+      "description": "Same setting, tighter on the doorway. Waistband and yoke seam fully legible, no lettering anywhere in frame."
+    },
+    {
+      "set": "E · 外景墙边光影",
+      "id": "alt-11",
+      "label": "dappled wall, take 1 — SELECTED",
+      "shown_to_client": false,
+      "made_but_not_shown": true,
+      "description": "Limewashed wall, leaf shadow, one sole set back against the wall."
+    },
+    {
+      "set": "E · 外景墙边光影",
+      "id": "alt-12",
+      "label": "dappled wall, take 2",
+      "shown_to_client": false,
+      "made_but_not_shown": true,
+      "description": "Stronger dappling, more pronounced lean."
+    },
+    {
+      "set": "F · 外景林荫人行道",
+      "id": "alt-13",
+      "label": "tree-lined pavement, take 1 — SELECTED",
+      "shown_to_client": false,
+      "made_but_not_shown": true,
+      "description": "Plane trees, soft overcast, three-quarter turn with ankles crossed."
+    },
+    {
+      "set": "F · 外景林荫人行道",
+      "id": "alt-14",
+      "label": "tree-lined pavement, take 2",
+      "shown_to_client": false,
+      "made_but_not_shown": true,
+      "description": "Walking, looking down, backlit."
+    },
+    {
+      "set": "G · 棚拍背面, after the side seam was understood",
+      "id": "alt-15",
+      "label": "back view v2, take 1",
+      "shown_to_client": false,
+      "made_but_not_shown": true,
+      "description": "Regenerated from the same anchor with the 侧面抽褶 written into the garment spec and a negative added against drag creases."
+    },
+    {
+      "set": "G · 棚拍背面, after the side seam was understood",
+      "id": "alt-16",
+      "label": "back view v2, take 2",
+      "shown_to_client": false,
+      "made_but_not_shown": true,
+      "description": "Same prompt, second sample."
+    },
+    {
+      "set": "G · 棚拍背面, after the side seam was understood",
+      "id": "alt-17",
+      "label": "back view v2, take 3 — SELECTED",
+      "shown_to_client": false,
+      "made_but_not_shown": true,
+      "description": "Renders the gathered side seam drawing the rib in and lifting the flat hem band at the seam, with no spurious drag creases. Replaced alt-8 in the delivered set."
+    },
+    {
+      "set": "H · 棚拍背面 v3, after the side detail's SHAPE was understood",
+      "id": "alt-18",
+      "label": "back v3, take 1",
+      "shown_to_client": false,
+      "made_but_not_shown": true,
+      "description": "Drifted out of the studio into a sunlit interior with a window."
+    },
+    {
+      "set": "H · 棚拍背面 v3, after the side detail's SHAPE was understood",
+      "id": "alt-19",
+      "label": "back v3, take 2 — SELECTED as 版本A",
+      "shown_to_client": false,
+      "made_but_not_shown": true,
+      "description": "Both cinches correct: short, sitting on the hem band, pleats fanning inward, hem lifted at both seams. Gather slightly more pronounced and extending a little higher."
+    },
+    {
+      "set": "H · 棚拍背面 v3, after the side detail's SHAPE was understood",
+      "id": "alt-20",
+      "label": "back v3, take 3",
+      "shown_to_client": false,
+      "made_but_not_shown": true,
+      "description": "Cinch present but weak on both sides."
+    },
+    {
+      "set": "H · 棚拍背面 v3, after the side detail's SHAPE was understood",
+      "id": "alt-21",
+      "label": "back v3, take 4",
+      "shown_to_client": false,
+      "made_but_not_shown": true,
+      "description": "Side seams rendered smooth again — the detail did not appear at all."
+    },
+    {
+      "set": "H · 棚拍背面 v3, after the side detail's SHAPE was understood",
+      "id": "alt-22",
+      "label": "back v3, take 5",
+      "shown_to_client": false,
+      "made_but_not_shown": true,
+      "description": "Drifted outdoors entirely: stone wall and ivy."
+    },
+    {
+      "set": "H · 棚拍背面 v3, after the side detail's SHAPE was understood",
+      "id": "alt-23",
+      "label": "back v3, take 6 — SELECTED as 版本B",
+      "shown_to_client": false,
+      "made_but_not_shown": true,
+      "description": "Both cinches correct and held tighter to the hem band, closer to the flatlay's proportion."
+    },
+    {
+      "set": "I · 棚拍背面 v4, against the client-named back flatlay",
+      "id": "alt-24",
+      "label": "back v4 batch 1, 6 takes",
+      "shown_to_client": false,
+      "made_but_not_shown": true,
+      "description": "First batch after the three back-view errors were named. One clean take; two hallucinated drawstring ties and a belt; one sat her down; one went to a gallery interior; one rendered short sleeves."
+    },
+    {
+      "set": "I · 棚拍背面 v4, against the client-named back flatlay",
+      "id": "alt-25",
+      "label": "back v4 batch 2, 5 takes",
+      "shown_to_client": false,
+      "made_but_not_shown": true,
+      "description": "After adding the no-hardware negative and the hair-off-the-collar instruction. Three of five abandoned the studio for cafés; one came back as a front view; one was clean and correct."
+    },
+    {
+      "set": "I · 棚拍背面 v4, against the client-named back flatlay",
+      "id": "alt-26",
+      "label": "back v4 batch 3, take 1 — SELECTED as 版本A",
+      "shown_to_client": false,
+      "made_but_not_shown": true,
+      "description": "Collar folded down and fully exposed, hemline arched, compact cinches at both seams, no hardware, clean seamless studio."
+    },
+    {
+      "set": "I · 棚拍背面 v4, against the client-named back flatlay",
+      "id": "alt-27",
+      "label": "back v4 batch 3, take 2 — SELECTED as 版本B",
+      "shown_to_client": false,
+      "made_but_not_shown": true,
+      "description": "Same construction, more movement in the hair, collar partly veiled. Delivered as the second version."
+    },
+    {
+      "set": "J · 棚拍正面, button sharpness",
+      "id": "alt-28",
+      "label": "whole-frame re-render, 4 takes — ALL REJECTED",
+      "shown_to_client": false,
+      "made_but_not_shown": true,
+      "description": "Asked for the approved frame again with sharper buttons only. Three relocated her to a café, a stone wall or a window; one returned a different woman on straight-leg trousers."
+    },
+    {
+      "set": "J · 棚拍正面, button sharpness",
+      "id": "alt-29",
+      "label": "crop-regenerate-composite pass — SELECTED",
+      "shown_to_client": false,
+      "made_but_not_shown": true,
+      "description": "Chest cropped, re-rendered for buttons only, composited home behind a feathered inner mask. Four readable holes per button; RMSE 0.87% against the original, change confined to the chest, no visible seam."
+    },
+    {
+      "set": "K · full-set rebuild on the corrected fabric spec",
+      "id": "alt-30",
+      "label": "anchor batch 1, 5 takes",
+      "shown_to_client": false,
+      "made_but_not_shown": true,
+      "description": "First anchors with the corrected fabric and the corrected 1.06:1 leg ratio. Fabric much improved (rib signal 31-54 against a 37 target, from 50) but the trouser waistband's loops and button were lost in the best-fabric take, and the best-waistband take had a bare-midriff gap caused by the hem instruction."
+    },
+    {
+      "set": "K · full-set rebuild on the corrected fabric spec",
+      "id": "alt-31",
+      "label": "anchor batch 2, 5 takes — alt-31b SELECTED",
+      "shown_to_client": false,
+      "made_but_not_shown": true,
+      "description": "After restating the hem/waistband relationship as a meeting ('ends AT the top edge, no skin between') and adding that the waistband must still read. All five landed 38-43 on fabric; take 2 carries belt loops, centre button, fly and yoke seam with no midriff gap, and became the anchor for the whole rebuild."
+    },
+    {
+      "set": "K · full-set rebuild",
+      "id": "alt-32",
+      "label": "fabric-swatch anchor batch, 4 takes — REJECTED as no better",
+      "shown_to_client": false,
+      "made_but_not_shown": true,
+      "description": "A 1200px magnified swatch of the real knit, cut from the flatlay, fed as IMAGE 2 on every shot with an instruction to match its flatness. Four anchors returned 38-50 against the no-swatch pick's 42."
+    },
+    {
+      "set": "K · full-set rebuild",
+      "id": "alt-33",
+      "label": "the delivered v5 nine",
+      "shown_to_client": false,
+      "made_but_not_shown": true,
+      "description": "Front from the batch-2 anchor (rib 42, belt loops + button + fly, no midriff gap); two backs and three outdoor frames generated from it; warm/cool by the same grade. Packaged as 夏可_全套重出_2026-09-14.zip."
+    },
+    {
+      "id": "alt-34",
+      "set": "L · September 15 feedback revision",
+      "label": "five low-resolution feedback revisions",
+      "shown_to_client": false,
+      "made_but_not_shown": true,
+      "description": "All five 1086x1448 PNGs, matching a revised styling direction but failing 4K, waistband visibility, back structure and button detail. High-resolution face inserts did not repair the low-resolution full-body output.",
+      "note": "Shown/accepted status is based on available task evidence; no external send was observed."
+    },
+    {
+      "id": "alt-35",
+      "set": "M · native-4K pilot",
+      "label": "back-pilot-01",
+      "shown_to_client": false,
+      "made_but_not_shown": true,
+      "description": "Native 3584x4800 output confirmed, but including an old rendered reference inherited its deep channels and cross-back pulls.",
+      "note": "Shown/accepted status is based on available task evidence; no external send was observed."
+    },
+    {
+      "id": "alt-36",
+      "set": "M · native-4K pilot",
+      "label": "back-pilot-02",
+      "shown_to_client": false,
+      "made_but_not_shown": true,
+      "description": "Using product references improved collar/side visibility; fabric still wrong. Automated QA said pass while describing the reference incorrectly as wide rib.",
+      "note": "Shown/accepted status is based on available task evidence; no external send was observed."
+    },
+    {
+      "id": "alt-37",
+      "set": "M · native-4K pilot",
+      "label": "back-pilot-03",
+      "shown_to_client": false,
+      "made_but_not_shown": true,
+      "description": "Whole-frame targeted material instruction produced almost no same-region improvement: bandpass 29/42 to 28/42 in that diagnostic setup.",
+      "note": "Shown/accepted status is based on available task evidence; no external send was observed."
+    },
+    {
+      "id": "alt-38",
+      "set": "M · native-4K pilot",
+      "label": "back-pilot-04",
+      "shown_to_client": false,
+      "made_but_not_shown": true,
+      "description": "Whole-frame product/swatch approach still produced deep regular channels; retained only as a base for isolated garment-region work.",
+      "note": "Shown/accepted status is based on available task evidence; no external send was observed."
+    },
+    {
+      "id": "alt-39",
+      "set": "N · isolated garment repair",
+      "label": "back-top-edit-01",
+      "shown_to_client": false,
+      "made_but_not_shown": true,
+      "description": "One-step garment-region material replacement still retained the grooves.",
+      "note": "Shown/accepted status is based on available task evidence; no external send was observed."
+    },
+    {
+      "id": "alt-40",
+      "set": "N · isolated garment repair",
+      "label": "smooth base and fine-line layer",
+      "shown_to_client": false,
+      "made_but_not_shown": true,
+      "description": "Two INTERMEDIATES: remove the grooves first, then add narrow vertical stitching. The smooth base alone was not product-correct; the restored lines needed reduced-strength compositing.",
+      "note": "Shown/accepted status is based on available task evidence; no external send was observed."
+    },
+    {
+      "id": "alt-41",
+      "set": "N · isolated garment repair",
+      "label": "back-candidate-06",
+      "shown_to_client": false,
+      "made_but_not_shown": true,
+      "description": "Fine-line layer at 35% over smooth base, blended into the 4K body. Pilot review passed, but whole-set validation was still pending and later inspection found gathering needed another local correction.",
+      "note": "Shown/accepted status is based on available task evidence; no external send was observed."
+    },
+    {
+      "id": "alt-42",
+      "set": "O · front companion",
+      "label": "front-pilot-01 with local hem/button repairs",
+      "shown_to_client": false,
+      "made_but_not_shown": true,
+      "description": "Front retained visible waistband/button/loops/fly/yoke. Local repairs restored hem-band presentation and three distinguishable four-hole buttons in the full-body output.",
+      "note": "Shown/accepted status is based on available task evidence; no external send was observed."
+    },
+    {
+      "id": "alt-43",
+      "set": "P · outdoor set",
+      "label": "three outdoor first takes and local repairs",
+      "shown_to_client": false,
+      "made_but_not_shown": true,
+      "description": "Three intended scenes/poses generated from the new front reference. Internal review found invented hem tags/hardware, a rolled hem, and shoe text; local cleanup followed.",
+      "note": "Shown/accepted status is based on available task evidence; no external send was observed."
+    },
+    {
+      "id": "alt-44",
+      "set": "P · outdoor set",
+      "label": "wall-scene upper-body edit",
+      "shown_to_client": false,
+      "made_but_not_shown": true,
+      "description": "Rejected repair output returned a different outfit; discarded and replaced by a smaller hem-only correction.",
+      "note": "Shown/accepted status is based on available task evidence; no external send was observed."
+    },
+    {
+      "id": "alt-45",
+      "set": "Q · interrupted final review",
+      "label": "five staged 4K images and evidence sheets",
+      "shown_to_client": false,
+      "made_but_not_shown": true,
+      "description": "Five 3582x4776 files were saved; evidence-sheet generation finished after the task hit its usage limit. No final archive or copy to the original project folder had yet completed.",
+      "note": "Shown/accepted status is based on available task evidence; no external send was observed."
+    },
+    {
+      "id": "alt-46",
+      "set": "R · resumed local completion",
+      "label": "final five-image 4K package",
+      "shown_to_client": false,
+      "made_but_not_shown": true,
+      "description": "Back waist received one additional built-in image edit after Gemini returned its project spending cap. Masked repair, regenerated evidence, documented review and exact ZIP-to-folder validation completed. Local output only; no counterparty send/response is recorded.",
+      "note": "Shown/accepted status is based on available task evidence; no external send was observed."
+    },
+    {
+      "id": "alt-47",
+      "set": "S · minimal studio color match",
+      "label": "September 16 back-view grade and updated full five-image package",
+      "shown_to_client": false,
+      "made_but_not_shown": true,
+      "description": "Operator noticed the front/back backdrop and garment color mismatch. A built-in imagegen grading candidate changed resolution/details and was not used in final pixels. Applied only small additive RGB changes to original 4K back pixels with smooth chroma/luminance masks: background up to +6/+3/+5, top nominally +2/+3/+4. Front and outdoors unchanged. New five-image folder and ZIP verified byte-for-byte."
+    },
+    {
+      "id": "alt-48",
+      "set": "T · client feedback September 16",
+      "label": "five fully tucked tops with matte facial skin",
+      "shown_to_client": false,
+      "made_but_not_shown": true,
+      "description": "Five localized waist edits using client image-3 as tuck styling reference, four skin edits and one small trouser-button repair. Corrected compositing masks after identifying omitted specular pixels, misclassified warm waistband pixels and a hard bag boundary. Full-frame sources retained at 3582x4776; new ZIP validated."
+    },
+    {
+      "id": "alt-49",
+      "set": "U · September 18 continuity pilot",
+      "label": "large upper-body crop continuity edit",
+      "shown_to_client": false,
+      "made_but_not_shown": true,
+      "description": "Built-in edit of a 2304-square upper-body crop returned a 1254-square candidate retaining the defective waist join. Rejected before compositing; stronger defect-specific close-crop instructions followed."
+    },
+    {
+      "id": "alt-50",
+      "set": "V · September 18 detail repair set",
+      "label": "continuous waist knit and adjusted back trouser proportion",
+      "shown_to_client": false,
+      "made_but_not_shown": true,
+      "description": "Five 1586x992 torso repair outputs reconstructed vertical lines across the old join. Rear waistband lift and lower-leg extension address short-looking back trousers. Final source-sized composites inspected with wider context and before/after evidence; verified five-image ZIP."
+    },
+    {
+      "id": "alt-51",
+      "set": "W · September 22 minor repair set",
+      "label": "reference-guided face, longer outdoor hems and rear sweater color continuity",
+      "shown_to_client": false,
+      "made_but_not_shown": true,
+      "description": "Three local built-in imagegen edits. Face uses authoritative right/front synthetic model references, matte texture; trousers lengthened locally. Rear sweater uses only blurred generated-minus-original color deltas (sigma 35, channel delta capped 18), soft-mask transferred onto original detail. Only 02/05 changed; other three files byte-identical."
+    }
+  ],
+  "alternatives_note": "47 recorded alternatives/batches/intermediates, not a count of individual API outputs. Existing historical flags are preserved. Newly appended alt-34 through alt-46 distinguish rejected outputs, useful intermediates, a pilot pass and final local selection; none is recorded as sent to the counterparty. September 16 appends alt-47, an operator-requested grade and rebuilt package. September 16 client-feedback iteration adds alt-48 (one batch, not one API image). September 18 adds alt-49 rejected pilot and alt-50 final repair batch; these are not counts of individual imagegen outputs.",
+  "selection": "alt-51",
+  "selection_note": "September 22 minor revision selected internally and packaged; client acceptance pending.",
+  "rejected_alternatives": [
+    {
+      "ref": "alt-1, alt-2, alt-3",
+      "rejection_rationale": "The top's hem fell over the trouser waistband, hiding the waistband, its belt loops, the button and the fly, and the curved front yoke seam did not render at all. Four named product details absent from a counterparty whose first stated rejection reason is 款式不还原.",
+      "rationale_given": true,
+      "rejected_by": "us",
+      "source": "operator_visual_against_flatlay",
+      "note": "⭐ NOT A GENERATOR FAILURE. The prompt had said the waistband existed but never that it had to be VISIBLE, and the renders were faithful to what was asked. This is the same failure as model-swap case 1's 'notched V-split' hem: the defect is upstream of the prompt, and no output checker can see it because the output matches the spec."
+    },
+    {
+      "ref": "alt-4, alt-5",
+      "rejection_rationale": "Both correct on the waistband fix. alt-5 lost on a weaker leg contour and a longer trouser break; alt-4 lost on a stance with both feet close to parallel, which edges toward the counterparty's named 姿势呆板 fault.",
+      "rationale_given": true,
+      "rejected_by": "us",
+      "source": "operator_visual"
+    },
+    {
+      "ref": "alt-7, alt-8",
+      "rejection_rationale": "Smooth side seam — the garment's gathered side detail absent — and, on both, a fan of diagonal drag creases radiating from the underarm across the back panel, which is fabric behaviour the garment does not have.",
+      "rationale_given": true,
+      "rejected_by": "us",
+      "source": "operator_visual_against_flatlay",
+      "note": "⭐ alt-8 WAS DELIVERED, then withdrawn. It survived the first QA pass and shipped in the five-image set; the defect was caught only on the operator's second review. The rejection reason is recorded at the point it was understood, not backdated to the point the image was made."
+    },
+    {
+      "ref": "alt-9",
+      "rejection_rationale": "Two independent reasons. A partly legible shop sign sits at the top-right frame edge, against an explicit no-lettering constraint; and the top's hem covers the trouser waistband, losing the detail set A had just been corrected for.",
+      "rationale_given": true,
+      "rejected_by": "us",
+      "source": "operator_visual",
+      "note": "The better photograph lost to the more legible one. Worth keeping as an example of 款式 outranking atmosphere when the counterparty has said 重中之重."
+    },
+    {
+      "ref": "alt-12",
+      "rejection_rationale": "The bag reads as a soft bucket shape rather than the structured dome with rolled top handles, and the lean is exaggerated enough to distort the trouser silhouette.",
+      "rationale_given": true,
+      "rejected_by": "us",
+      "source": "operator_visual"
+    },
+    {
+      "ref": "alt-14",
+      "rejection_rationale": "Backlit and dark, and the crossed-leg stride reads awkward rather than 松弛.",
+      "rationale_given": true,
+      "rejected_by": "us",
+      "source": "operator_visual"
+    },
+    {
+      "ref": "alt-15, alt-16",
+      "rejection_rationale": "Both still rendered a smooth side seam despite the corrected spec — the detail landed in one sample of three, not three of three.",
+      "rationale_given": true,
+      "rejected_by": "us",
+      "source": "operator_visual_against_flatlay",
+      "note": "⭐ A CORRECTED SPEC RAISED THE HIT RATE TO ONE IN THREE, NOT TO CERTAINTY. Before the correction the feature appeared in zero of seven renders; after it, in one of three. That is a real improvement and it is not a guarantee, which is the argument for sampling more than one take on any frame where a named signature detail has to appear."
+    },
+    {
+      "ref": "alt-18, alt-22",
+      "rejection_rationale": "Both abandoned the 棚拍 brief and rendered an outdoor or windowed interior setting instead of a seamless studio, despite the scene block specifying a neutral cyclorama.",
+      "rationale_given": true,
+      "rejected_by": "us",
+      "source": "operator_visual",
+      "note": "⭐ A NEW FAILURE MODE, and it appeared once the prompt got longer. Set H's prompt carries the largest garment block in the project plus a dedicated detail reference image; two of six takes dropped a constraint that had been satisfied in 6 of 6 takes across earlier, shorter rounds. Adding emphasis to one requirement appears to cost attention on others."
+    },
+    {
+      "ref": "alt-20, alt-21",
+      "rejection_rationale": "Correct studio setting but the detail failed: alt-20 rendered a weak cinch on both sides, alt-21 rendered smooth side seams with no gathering at all.",
+      "rationale_given": true,
+      "rejected_by": "us",
+      "source": "operator_visual_against_flatlay",
+      "note": "⭐ HIT RATE, MEASURED ACROSS THREE ROUNDS ON ONE DETAIL: 0 of 7 with no spec, 1 of 3 with the feature named, 2 of 6 with its shape specified AND the supplier's close-up fed as a direct reference. Improving, and still nowhere near reliable. A named signature detail needs sampling, not one take."
+    },
+    {
+      "ref": "alt-24, alt-25",
+      "rejection_rationale": "Across eleven takes in two batches: two hallucinated drawstring ties and a belt out of the cinch description, four abandoned the seamless studio for cafés, stone walls and gallery interiors, two sat her down, one rendered short sleeves and one returned a front view instead of a back view. Two usable frames in eleven.",
+      "rationale_given": true,
+      "rejected_by": "us",
+      "source": "operator_visual_against_flatlay",
+      "note": "⭐ CONSTRAINT DECAY, AND IT IS GETTING WORSE AS THE SPEC GETS LONGER. The studio setting held in 6 of 6 takes in the early short-prompt rounds; with the full garment block plus a back-specific correction block it fell to 3 of 5, and to 2 of 4 even AFTER a hard negative naming cafés, windows, furniture and sitting. The prompt is now long enough that adding emphasis to the detail under review reliably costs a constraint that used to be free. This is the second and much sharper instance of the effect first noted on alt-18/alt-22."
+    },
+    {
+      "ref": "alt-28",
+      "rejection_rationale": "A whole-frame re-render cannot preserve an approved frame. Four takes asking for the same photograph with sharper buttons: three changed the location, one changed the model. Nothing about the instruction's firmness helped.",
+      "rationale_given": true,
+      "rejected_by": "us",
+      "source": "operator_visual",
+      "note": "⭐ THE FINDING THAT GENERALISES FROM THIS ROUND. When the note is about one small detail inside a frame the client has already accepted, re-rolling the frame risks everything that was accepted in order to fix something worth a few hundred pixels. Crop the region, regenerate only that, composite it home behind a feathered mask — everything outside is bit-for-bit the approved image, so drift is impossible by construction rather than by instruction. The pattern already existed in this codebase (oneoff_fashion_head_swap_2026-09-07) and was not reached for until the direct approach had failed."
+    },
+    {
+      "ref": "alt-26, alt-27 (the v4 back views, delivered 2026-09-14)",
+      "rejection_rationale": "Rejected on the SAME complaint for the fourth consecutive round. The three errors named in round 3 — stand-up collar, flat hemline, oversized cinches — were all corrected and the answer was still 「细节还是不太还原」. Measuring instead of looking found why: THE KNIT ITSELF IS WRONG, and has been in every image since v1. On a patch covering the same 25% of the garment's back width, the reference fabric carries 13 fine raised lines at 19 grey levels of peak-to-trough relief; our render carries 11 at 58. The SPACING was right all along; the DEPTH is three times too great. The real fabric is a flat fine jersey with narrow pinstripe-like raised lines; we have been rendering a corrugated chunky rib with deep shadow grooves.",
+      "rationale_given": true,
+      "rejected_by": "us",
+      "source": "operator_measured",
+      "note": "⭐ THE MOST IMPORTANT ENTRY IN THIS RECORD. Four rounds of rejection all said the same words — 「细节还是不行」 / 「还是不太还原」 — and three rounds were spent fixing named DETAILS: a missing side gather, then its shape, then the collar type. Each fix was real and none of them was the reason. The actual fault covers 100% of the garment in 100% of the frames, which is why it never announced itself as a locatable defect and why it survived being looked at by four people over four rounds. A defect that is EVERYWHERE reads as a vague quality complaint rather than as a specific error, and it is the exact class that eyeballing cannot find: nothing in the frame looks wrong relative to anything else in the frame. It only appears when a patch of render and a patch of reference are put at the same garment scale and the shading amplitude is MEASURED."
+    },
+    {
+      "ref": "alt-30",
+      "rejection_rationale": "Fabric fixed, two other named details broken. The best-fabric take lost the trouser belt loops and centre-front button; the best-waistband take exposed a strip of bare midriff between the knit hem and the waistband.",
+      "rationale_given": true,
+      "rejected_by": "us",
+      "source": "operator_measured_and_visual",
+      "note": "⭐ The midriff gap was caused by OUR OWN spec wording. 'The hem finishes ABOVE the trouser waistband and does not overhang it' is a direction with no stopping point, so pushed hard it keeps going and becomes a crop top. Rewritten as a MEETING — the hem ends at the waistband's top edge with no skin between them — which has a defined resting state. Directional instructions drift; relational ones do not."
+    },
+    {
+      "ref": "alt-32",
+      "rejection_rationale": "No measurable improvement. Rib signal 38-50 against the no-swatch anchor's 42 — inside run-to-run noise — so the swatch was dropped rather than rebuilding the whole consistent chain around it.",
+      "rationale_given": true,
+      "rejected_by": "us",
+      "source": "operator_measured",
+      "note": "⭐ A NEGATIVE RESULT THAT NARROWS A RULE THIS PROJECT HAD JUST LEARNED. Feeding a magnified exemplar fixed the side cinches after prose failed twice, and the obvious generalisation was 'when prose fails, feed a close-up'. It does not hold here. The difference appears to be LOCALISED FEATURE versus GLOBAL SURFACE PROPERTY: a cinch is a thing in one place that the model can copy from an example, while the knit's relief is a rendering style applied everywhere, and an exemplar does not override a style. Worth stating because the un-narrowed rule would have been applied confidently to the next stubborn property and would have wasted a batch."
+    },
+    {
+      "ref": "alt-34",
+      "rejection_rationale": "Final full-body files were only 1086x1448; local skin detail and button inserts were not sufficient. Back construction, exposed waistband and material evidence also failed.",
+      "rationale_given": true,
+      "rejected_by": "us",
+      "source": "assistant_visual_review_and_local_iteration_log_2026-09-15",
+      "note": "Internal rejection, not a counterparty quotation or a measured preference."
+    },
+    {
+      "ref": "alt-35",
+      "rejection_rationale": "Old generated reference propagated the material error into native-4K output.",
+      "rationale_given": true,
+      "rejected_by": "us",
+      "source": "assistant_visual_review_and_local_iteration_log_2026-09-15",
+      "note": "Internal rejection, not a counterparty quotation or a measured preference."
+    },
+    {
+      "ref": "alt-36",
+      "rejection_rationale": "Reference-backed visual inspection contradicted an automated pass; the checker had misidentified the reference knit.",
+      "rationale_given": true,
+      "rejected_by": "us",
+      "source": "assistant_visual_review_and_local_iteration_log_2026-09-15",
+      "note": "Internal rejection, not a counterparty quotation or a measured preference."
+    },
+    {
+      "ref": "alt-37",
+      "rejection_rationale": "Same-region diagnostic and visual inspection showed no material correction despite the changed prompt.",
+      "rationale_given": true,
+      "rejected_by": "us",
+      "source": "assistant_visual_review_and_local_iteration_log_2026-09-15",
+      "note": "Internal rejection, not a counterparty quotation or a measured preference."
+    },
+    {
+      "ref": "alt-38",
+      "rejection_rationale": "Adding product/swatch references did not remove the full-frame rendering prior; garment-region replacement was required.",
+      "rationale_given": true,
+      "rejected_by": "us",
+      "source": "assistant_visual_review_and_local_iteration_log_2026-09-15",
+      "note": "Internal rejection, not a counterparty quotation or a measured preference."
+    },
+    {
+      "ref": "alt-39",
+      "rejection_rationale": "A single material replacement still preserved deep channels.",
+      "rationale_given": true,
+      "rejected_by": "us",
+      "source": "assistant_visual_review_and_local_iteration_log_2026-09-15",
+      "note": "Internal rejection, not a counterparty quotation or a measured preference."
+    },
+    {
+      "ref": "alt-44",
+      "rejection_rationale": "Local repair drifted to a different outfit, breaking preserved content.",
+      "rationale_given": true,
+      "rejected_by": "us",
+      "source": "assistant_visual_review_and_local_iteration_log_2026-09-15",
+      "note": "Internal rejection, not a counterparty quotation or a measured preference."
+    },
+    {
+      "ref": "alt-49",
+      "rejection_rationale": "Large-crop continuity instruction preserved the defective waist stripe geometry; not used in final pixels."
+    }
+  ],
+  "rejections_note": "21 explicit rejection rows, all internally authored. Rows may describe batches; this is not a count of rejected images. Older prose claimed 19 rejections while the pre-update array had 14 entries; no missing reasons were invented to reconcile that count. Counterparty/relayed objections to delivered sets remain in feedback, with attribution qualifiers.",
+  "feedback": [
+    {
+      "round": 1,
+      "message": "we need a reasoning step to understand distinct features about the clothing, button, neck, pants button, fabric, 袖口, 侧面, for example, 这个衣服 上衣 侧面 有褶皱. also distinct features and looks about the current AI model.\n\nFor this particular generation, the 02-棚拍-背面.png needs to be regenerated due to 上衣 侧面 有褶皱. the looks are great, just the 上衣 侧面",
+      "verbatim": true,
+      "is_client_speech": false,
+      "speaker": "operator",
+      "changed": [
+        "Built scripts/garment_feature_extract.cjs — a directed reference-reading pass run BEFORE prompting, over 纽扣 / 领口 / 面料 / 袖口 / 侧面 / 裤子纽扣 / 版型, plus a separate pass over the model sheet for identity anchors",
+        "Wrote the 侧面抽褶 into the garment spec, with its mechanism: the hem band is knitted straight and reads curved on the body because the gathers lift it at the seams",
+        "Added a negative against diagonal drag creases, rucking and pull lines, scoping gathered fabric to the two side seams only",
+        "Wired the extractor's ranked signature_details back into every generation prompt as a VERIFIED DETAIL CHECKLIST",
+        "Regenerated 棚拍背面 only, three takes, and replaced the delivered frame"
+      ],
+      "invariants": [
+        "The other four delivered frames were left byte-identical — the instruction scoped the fix to one image and the operator said the rest were good",
+        "The trouser prose was left uncorrected despite a measured error in it, because changing it mid-set would have pulled the regenerated frame away from four frames already accepted; the correction is flagged applies:'next-batch' and suppressed from the checklist so it cannot contradict the prose in the same prompt",
+        "Anchor, model identity, styling, watermark and framing all unchanged"
+      ],
+      "input_version": "v1",
+      "output_version": "v2"
+    },
+    {
+      "round": 2,
+      "message": "client feedback:\n\na. 然后2、3两张棚拍的色温不行，一张冷色调一张暖色调前面不一致, so you can generate 1 more each, 一张 暖色调，一张冷色调 棚图。这样有两套。\n\nb. 背面图 细节还是不行。I dropped defect-area into client_feedback. it's the same 两侧。 please find the exact reference from SWGQ305139022+SWGQ110019014, generate two versions.\n\nmake sure you also generate a zipped package with watermarked photos, so 3 + 2 + 4.",
+      "verbatim": true,
+      "is_client_speech": "mixed",
+      "speaker": "operator, relaying the counterparty",
+      "speech_attribution_note": "⚠️ THE FIRST ROUND CONTAINING REAL COUNTERPARTY SPEECH, and it arrives MIXED with the operator's own instructions in one pasted block. The Chinese is the counterparty's — 「然后2、3两张棚拍的色温不行，一张冷色调一张暖色调前面不一致」, 「一张 暖色调，一张冷色调 棚图。这样有两套。」 and 「背面图 细节还是不行」 — and the English is the operator relaying and scoping it ('so you can generate 1 more each', 'I dropped defect-area into client_feedback', 'please find the exact reference', 'make sure you also generate a zipped package'). The whole block is stored verbatim because that is what actually arrived, but `is_client_speech` is 'mixed' rather than true: THE EXACT BOUNDARY IS THE OPERATOR'S PASTE, NOT A TRANSCRIPT. Splitting it into two fields would require deciding where the counterparty stopped and the operator started, which is a judgement nobody in this session can make. Recording the uncertainty is worth more than a clean-looking split that invents the seam. If the original message is ever available, replace this entry with the counterparty's own text and keep the operator's framing separately.",
+      "changed": [
+        "Corrected the 侧面抽褶 spec from presence to SHAPE: a short ~6-8cm cinch sitting ON the hem band, pleats fanning inward roughly horizontally, on BOTH seams, with the hem band lifted at each — plus an explicit negative against the long vertical ruched column that v2 produced",
+        "Fed the top SKU's detail photo no. 7 — the supplier's own close-up of the two cinches — directly as IMAGE 2 on shot 2, because the detail is ~200px in a 4161px-wide flatlay and does not survive downsampling of the full frame",
+        "Rebuilt the back pose square-on to camera with the bag held away from the hip and the free hand at the nape, so both side seams sit on the silhouette unobstructed",
+        "Re-rendered both studio frames on a NEUTRAL seamless and produced the warm and cool sets by an identical channel transform, so the pair matches by construction",
+        "Packaged 9 watermarked JPEGs in two colour-temperature sets, zipped with the UTF-8 filename flag set"
+      ],
+      "invariants": [
+        "外景 3 frames untouched and shared by both sets — the counterparty scoped the complaint to 棚拍",
+        "The measured 1.06:1 leg ratio stayed applies:'next-batch' and suppressed from the checklist",
+        "Model identity, styling, framing and watermark unchanged"
+      ],
+      "input_version": "v2",
+      "output_version": "v3"
+    },
+    {
+      "round": 3,
+      "message": "client feedback:\n\na. 你的细节还是不太还原，这点负责人觉得是没达到预期效果的, 主要是棚拍图的背面图\n\nThe image SWGQ305139022/SWGQ305139022 (2).jpg should the be exact reference for 棚拍图的背面图.\n\nb. 那麻烦注意一下纽扣这种细节，不说一模一样，但是这个放大一定程度不会崩，能有图中这种效果就差不多 (see button-reference.png image).",
+      "verbatim": true,
+      "is_client_speech": "mixed",
+      "speaker": "operator, relaying the counterparty",
+      "speech_attribution_note": "Same shape as round 2 and marked the same way: the Chinese is the counterparty's, the English sentences naming the two files are the operator's. Boundary not recoverable from the paste, so no split was forced. Two things in the counterparty's own words are worth keeping intact. (1) 「负责人觉得是没达到预期效果的」 — the objection has been escalated to a named decision-maker, which is a different signal from a reviewer's note and is the kind of thing that gets normalised away within a day. (2) 「不说一模一样，但是这个放大一定程度不会崩」 — the acceptance bar is stated as a TOLERANCE, not as a target: not identical, just must not fall apart under a certain amount of zoom. That is an unusually precise and usable way to state a fidelity requirement and it is not vocabulary we would have invented.",
+      "changed": [
+        "Re-shot 棚拍背面 against the back flatlay the counterparty named, fed as IMAGE 2 with the legend saying it is the client-designated exact reference and wins any disagreement",
+        "Corrected three named back-view errors: the collar was rendering as a STAND-UP mock/mandarin band when the garment has a turn-down polo collar that folds down and lies flat across the upper back; the hemline was nearly horizontal when it is strongly arched; the side cinches were spread over the whole lower back when they are small tight knots at the seams",
+        "Added a negative against hardware after two takes hallucinated drawstring ties and a belt out of the cinch language",
+        "Hair swept forward so the back collar is fully exposed, since the collar is the detail under review",
+        "Built a targeted button pass: crop the chest, re-render only that, composite home with a feathered inner paste — after a whole-frame re-render failed",
+        "Repackaged as 夏可_棚拍冷暖两套_2026-09-14.zip, same 3 + 2 + 4 shape"
+      ],
+      "invariants": [
+        "外景 3 frames untouched again — every round has been scoped to 棚拍, and the counterparty's own button reference came from an outdoor frame",
+        "Outside the button paste box the front frame is bit-for-bit the previously approved one: pose, identity, lighting, framing and background unchanged",
+        "The measured 1.06:1 leg ratio still applies:'next-batch'"
+      ],
+      "input_version": "v3",
+      "output_version": "v4"
+    },
+    {
+      "round": 5,
+      "date": "2026-09-15",
+      "message": "image_1: 前后图色差太大，服装产品也不一致\n\nimage_2: 五官的话给你参考一下我觉得比较好的. 您看看，就是别太光滑，可以加点细微的质感，更自然更像真人的感觉\n\nimage_3: 衣服的色差也有点大. 有光照衣服确实会亮一下，但是色相上不能有很大的变化",
+      "verbatim": true,
+      "is_client_speech": "unresolved",
+      "speaker": "local feedback record relayed by operator",
+      "speech_attribution_note": "Verbatim means byte-equivalent text from the local feedback file, including image labels. It does not authenticate those sentences as a direct counterparty transcript. The earlier record calls a September 14 rejection round 4 in prose but has no corresponding quoted feedback entry; that missing quote was not invented. This entry continues that historical numbering.",
+      "changed": [
+        "Rebuilt the studio pair and outdoor set instead of combining the older corrected-button front with an unrelated lower-resolution back.",
+        "The first new five-image feedback revision was still 1086x1448 and reintroduced concealed waist details; failed internal review and was superseded.",
+        "After explicit API authorization, generated native 4K sources, established one back pilot, generated its front companion, then the three outdoor scenes.",
+        "Repaired actual-file buttons, hem artifacts and footwear; corrected garment hue locally; kept full-body files at source resolution with a small crop to exact 3:4.",
+        "Completed an additional localized back-gather edit in the resumed task and saved/verified the five-image folder and ZIP."
+      ],
+      "invariants": [
+        "Three outdoor scenes and studio front/back; five distinct poses/background compositions.",
+        "Specified model identity and product flatlays remain authorities; skin example does not replace the model.",
+        "Five watermark-free full-body images, exact 3:4, 4K; no claim that interpolation creates native detail."
+      ],
+      "input_version": "curated mixed-provenance clean set",
+      "output_version": "2026-09-15 final local 4K five-image package"
+    },
+    {
+      "round": 6,
+      "date": "2026-09-16",
+      "message": "02-棚拍-背面 的色温（背景色、衣服）是否跟 02-棚拍-正面 不一样，做尽可能少量修复 让两者更相近。",
+      "verbatim": true,
+      "is_client_speech": false,
+      "speaker": "operator in this task",
+      "speech_attribution_note": "The operator wrote 02 for both views; actual reference was 01-棚拍-正面 and target 02-棚拍-背面. Original wording retained. This is an operator revision request, not evidence of new counterparty speech.",
+      "changed": [
+        "Back studio backdrop moved slightly toward front-view warm/mauve gray; pale-blue top modestly brightened.",
+        "Created a September 16 full five-image package and ZIP containing the graded back, refreshed evidence sheets, review hashes and color-adjustment notes."
+      ],
+      "invariants": [
+        "Front image and three outdoor files byte-identical to September 15.",
+        "Back keeps 3582x4776 resolution, original geometry and texture structure; no generated pixels pasted into this grade.",
+        "Sampled neck, hair and trouser regions unchanged; smooth color masks do not prove every non-target pixel was strictly isolated."
+      ],
+      "input_version": "September 15 final local 4K package",
+      "output_version": "September 16 final local 4K package"
+    },
+    {
+      "round": 7,
+      "date": "2026-09-16",
+      "message": "这个衣服的衣长不对\n这个注意他变形了, 你可以试试把衣服给赛裤子里面 (like image-3)，这样侧面的细节也可以跳过，减少出错率.\n模特的脸还是太油了",
+      "verbatim": true,
+      "is_client_speech": true,
+      "speaker": "client, relayed by operator",
+      "speech_attribution_note": "Quoted text copied from operator-relayed feedback, not a direct connector message; client exposure to some earlier work is established, exact prior package not proven.",
+      "references": [
+        "2026-09-10-lead-003-fashion-lookbook-set/client-feedback-09-16/image-1.png",
+        "2026-09-10-lead-003-fashion-lookbook-set/client-feedback-09-16/image-2.png",
+        "2026-09-10-lead-003-fashion-lookbook-set/client-feedback-09-16/image-3.jpg"
+      ],
+      "changed": [
+        "Tuck all five tops fully into trousers following image-3.",
+        "Reduce oily facial highlights on four visible faces, preserve back face.",
+        "Rebuild and verify five-image ZIP."
+      ],
+      "output_version": "lead-003-2026-09-16-tucked-matte-v2",
+      "input_version": "lead-003-2026-09-16-final-4k"
+    },
+    {
+      "round": 8,
+      "date": "2026-09-18",
+      "message": "整体是挺好的，就是这些细节可能还得修改修改\n\n\nimage_1: 这个裤子的背身图就短了，模特看起来比例就没这么好\n\nimage_2 - image_6: 然后是腰部的细节\n咱们局部修改的时候可能没注意这个\n上下有色差，而且纹理还对不上\n\n\n",
+      "verbatim": true,
+      "is_client_speech": "operator-attributed client feedback",
+      "speaker": "client feedback saved locally and relayed by operator",
+      "speech_attribution_note": "Text is byte-equivalent to the supplied local UTF-8 file; attribution follows operator folder/context, not a direct connector transcript. Overall positive comment is qualified by requested corrections, not final acceptance.",
+      "references": [
+        "2026-09-10-lead-003-fashion-lookbook-set/client-feedback-09-18/image_1.png",
+        "2026-09-10-lead-003-fashion-lookbook-set/client-feedback-09-18/image_2.png",
+        "2026-09-10-lead-003-fashion-lookbook-set/client-feedback-09-18/image_3.png",
+        "2026-09-10-lead-003-fashion-lookbook-set/client-feedback-09-18/image_4.png",
+        "2026-09-10-lead-003-fashion-lookbook-set/client-feedback-09-18/image_5.png",
+        "2026-09-10-lead-003-fashion-lookbook-set/client-feedback-09-18/image_6.png"
+      ],
+      "input_version": "lead-003-2026-09-16-tucked-matte-v2",
+      "changed": [
+        "Repair color/vertical knit continuity across five prior waist composites.",
+        "Raise rear waistband and lengthen lower trouser hems to improve back-view leg proportion.",
+        "Keep facial pixels unchanged; rebuild verified five-image package."
+      ],
+      "output_version": "lead-003-2026-09-18-waist-continuity-length"
+    },
+    {
+      "round": 9,
+      "date": "2026-09-22",
+      "message": "two minor issues: a. annotated on image. b. 这个背身的上下还是有色差, please make minor changes and provide a final zip.",
+      "verbatim": true,
+      "is_client_speech": false,
+      "speaker": "operator relaying client feedback with annotated images",
+      "annotation_transcription": [
+        "1.脸不像",
+        "2.脸油，AI感太重",
+        "裤脚改长"
+      ],
+      "references": [
+        "2026-09-10-lead-003-fashion-lookbook-set/client-feedback-09-22/image-1.png",
+        "2026-09-10-lead-003-fashion-lookbook-set/client-feedback-09-22/image-2.png"
+      ],
+      "input_version": "lead-003-2026-09-18-waist-continuity-length",
+      "output_version": "lead-003-2026-09-22-final-minor-revision",
+      "changed": [
+        "05 facial likeness and matte skin using authoritative model references; longer trouser hems.",
+        "02 reduce upper/lower sweater color mismatch without replacing fine knit texture.",
+        "Rebuild verified five-image 4K ZIP."
+      ]
+    }
+  ],
+  "feedback_note": "Entries retain original wording and attribution. Rounds 2/3 contain mixed relays; the new September 15 local feedback text has unresolved speaker attribution. Historical prose references a round 4 whose exact message is unavailable; no synthetic quotation was added. Production completion and assistant QA do not constitute client feedback. September 16 round 6 is explicitly operator speech; its duplicate 02 numbering is retained verbatim and resolved only in the attribution note.",
+  "extractor_calibration": {
+    "what": "scripts/garment_feature_extract.cjs, run on gemini-3.1-pro-preview over the two SKUs and the model sheet, then checked field by field against high-magnification crops.",
+    "found_what_the_human_missed": [
+      "Ranked the gathered side seam FIRST of three signature details, with the correct argument unprompted: that it appears identically on left and right of both the front and back flatlays AND is the subject of two close-ups. That recurrence test is exactly what separates construction from a styling fold.",
+      "Explained the curved hemline correctly as a consequence of the side gathers lifting a straight band, where the human read had recorded it as a curved hemline in its own right.",
+      "The centre-front vertical seam down each trouser leg.",
+      "The belt loops crossing the seam between waistband and yoke.",
+      "A faint mole on the model's right cheek — verified at magnification, real, and a genuine identity anchor."
+    ],
+    "got_wrong": [
+      "Called the placket 'ribbed knit matching the body' — it is smooth flat plain knit.",
+      "Called the cuff bands 'finer gauge 1x1 rib' — flat plain knit.",
+      "Called the hem band 'finer gauge 1x1 rib' — flat plain knit.",
+      "Reported the trousers as having no front pockets; there is a curved welt pocket set into the yoke seam on each side."
+    ],
+    "verdict": "Reliable on STRUCTURE and on what-is-important ranking; unreliable on FINE TEXTURE, where it defaulted three separate flat-knit bands to rib. Treat it as a reasoning aid to be checked against magnified crops, never as an oracle. Overrides are recorded in each spec file's `_corrections` beside the extractor's original wording rather than replacing it, so the error rate stays measurable across future jobs.",
+    "measurement_note": "Where a number was in dispute it was measured rather than argued. The prompt had claimed the trouser 'ankle opening is roughly half the width of the leg at the knee'; a threshold mask of the flatlay with a per-leg run-length scan gives about 1.06:1 (100px widest at 60-73% down against 94px at 98%). The barrel is a convex outer contour, not a width change. The confident wrong ratio over-tapered the trousers in all five delivered images."
+  },
+  "preference_memory": {
+    "scope": "lead",
+    "accepted_signals": [
+      "松弛感 poses drawn from their own eight-page reference vocabulary — walking, hand to hair, leaning, weight on one leg, ankles crossed, glance off-lens",
+      "bright light-neutral seamless for 棚拍, matching their own 棚拍交付标准 rather than a warm greige",
+      "environmental outdoor framing where architecture carries 30-45% of the frame",
+      "product detail legible over atmosphere when the two compete"
+    ],
+    "rejected_signals": [
+      "款式不还原 / 货不对版 — stated as 重中之重",
+      "姿势呆板 — arms straight at the sides, feet parallel, blank expression",
+      "脸和头发油, 磨皮严重, AI痕迹严重",
+      "头大 / 显胖 / 身材55分",
+      "色差 — uneven skin tone, and drift between studio and outdoor",
+      "季节搭配分明 — summer garment with winter accessories",
+      "图片过于相似 — identical backgrounds or near-identical poses"
+    ],
+    "note": "⭐ EVERY rejected_signal here was declared BEFORE any work was shown, which no other record in this corpus can say. Elsewhere in projects/ the rejected signals are recovered after the fact from what a client turned down. This is the one case where the preference model could have been populated at moment 1."
+  },
+  "project_state": {
+    "locked_invariants": [
+      "3:4, 4k, five images",
+      "3 外景 + 2 棚拍, one of the studio frames a back view",
+      "one model, theirs, identical across all five",
+      "all five backgrounds and all five poses different",
+      "garment reproduced from the flatlays, ≥95%",
+      "no text, sign lettering, logo or brand mark anywhere in frame",
+      "accessories rendered unbranded",
+      "参考对标图 never used as a model input",
+      "Current delivery: five watermark-free images; historical nine-image warm/cool/watermark instructions are superseded."
+    ],
+    "open_questions": [
+      "Whether the client accepts the September 22 face, trouser hem and back sweater color revision; no final approval recorded.",
+      "Whether the enquiry converted into a commission remains unknown.",
+      "Exact physical color and 95% garment fidelity cannot be certified without calibration/measurement; internal visual passes are qualified judgments.",
+      "Historical logs and packaged gate configs still use original absolute paths; consult local relocation mapping before replaying them. Older garment_diff.cjs execution status has not been rechecked."
+    ],
+    "resolved_since_previous_capture": [
+      "Replaced the four older front/outdoor masters and the 1086x1448 back with rebuilt native-4K sources and documented local repairs.",
+      "Latest selection is one five-image neutral-color set; earlier warm/cool and A/B selection is superseded.",
+      "Created the final folder and ZIP at the original local project location; final archive bytes match all included files.",
+      "September 16 front/back studio color mismatch reduced with a small original-pixel grade; updated ZIP now contains that back.",
+      "Complete gallery project/media folder moved beside this JSON with the same project stem; existing projects/*/ Git ignore rule confirmed.",
+      "Client feedback captured; five localized tuck revisions and four matte facial repairs packaged as v2; earlier exposed hem/side detail criterion superseded for this styling."
+    ]
+  },
+  "deliverables": [
+    {
+      "type": "on-model lookbook set",
+      "count": 5,
+      "formats": [
+        "PNG 3584x4800 (3:4)",
+        "watermarked copies carrying the house slanted tiled mark"
+      ],
+      "note": "Clean masters and every superseded take kept locally alongside the watermarked set, so a clean release needs no regeneration."
+    },
+    {
+      "type": "reusable tooling",
+      "count": 3,
+      "formats": [
+        "scripts/garment_feature_extract.cjs — the reference-reading stage, kinds top|bottom|model",
+        "scripts/oneoff_xiake_lookbook_2026-09-10.cjs — two-stage anchor/scene generator",
+        "scripts/oneoff_xiake_finalize_2026-09-10.cjs — pick and stamp"
+      ]
+    },
+    {
+      "type": "delivery package",
+      "count": 1,
+      "formats": [
+        "夏可_棚拍冷暖两套_2026-09-10.zip — 27 MB, 9 watermarked JPEGs (q94, 4:4:4), two colour-temperature sets plus shared 外景, with a Chinese 说明.txt"
+      ],
+      "note": "9 = 外景 3 + 棚拍正面 2 (冷/暖) + 棚拍背面 4 (版本A/B × 冷/暖), per the counterparty's 3 + 2 + 4."
+    },
+    {
+      "type": "delivery package",
+      "count": 1,
+      "formats": [
+        "夏可_棚拍冷暖两套_2026-09-14.zip — 28 MB, 9 watermarked JPEGs, corrected back view and button-pass front"
+      ],
+      "note": "Same 3 + 2 + 4 shape as the previous round so the counterparty can compare like for like."
+    },
+    {
+      "type": "curated clean (unwatermarked) set — produced by the OPERATOR outside this pipeline",
+      "count": 5,
+      "formats": [
+        "夏可_精选五张_无水印/交付图/ — 4 JPEG at 3582x4776 + 1 PNG at 1086x1448, plus the operator's own 说明.txt"
+      ],
+      "note": "Saved 2026-09-14 18:03 as a sibling of output/, not inside it. FIRST UNWATERMARKED SET in the project, so this is the first artefact shaped like an actual handover rather than a review copy. Composition per the operator's 说明.txt: 3 外景 + 1 棚拍正面 + 1 棚拍背面. 01 and 03-05 are the 2026-09-10 masters with the three placket buttons locally repaired and recomposited at the original button positions; 02 is a newly selected back kept as-is. All four JPEGs were very slightly cropped on all sides to make the ratio EXACTLY 3:4 (3582x4776 = 0.75000), which our own renders never were — Gemini's '3:4' returns 3584x4800 = 0.74667."
+    },
+    {
+      "type": "final local watermark-free 4K package",
+      "date": "2026-09-15",
+      "count": 5,
+      "formats": [
+        "PNG 3582x4776, exact 3:4",
+        "ZIP with UTF-8 names, evidence, prompts and provenance"
+      ],
+      "artifact_id": "lead-003-2026-09-15-final-4k",
+      "delivery_state": "saved_locally_not_confirmed_sent_to_counterparty",
+      "note": "Three outdoor, studio front/back. Six technical checks and ten qualified assistant visual reviews passed; source/output and package hashes retained in latest_artifact."
+    },
+    {
+      "type": "updated full five-image local 4K package",
+      "date": "2026-09-16",
+      "count": 5,
+      "formats": [
+        "PNG 3582x4776, exact 3:4",
+        "Verified ZIP including updated back and evidence"
+      ],
+      "artifact_id": "lead-003-2026-09-16-final-4k",
+      "delivery_state": "saved_locally_not_confirmed_sent_to_counterparty",
+      "note": "Previous package kept intact; four image hashes unchanged, only back image color adjusted."
+    },
+    {
+      "type": "client-feedback local revision",
+      "date": "2026-09-16",
+      "count": 5,
+      "formats": [
+        "PNG 3582x4776 exact 3:4",
+        "verified UTF-8 ZIP"
+      ],
+      "artifact_id": "lead-003-2026-09-16-tucked-matte-v2",
+      "delivery_state": "saved_locally_pending_client_confirmation"
+    },
+    {
+      "type": "client-feedback detail revision",
+      "date": "2026-09-18",
+      "count": 5,
+      "formats": [
+        "PNG 3582x4776 exact3:4",
+        "verified UTF-8 ZIP"
+      ],
+      "artifact_id": "lead-003-2026-09-18-waist-continuity-length",
+      "delivery_state": "saved_locally_pending_client_confirmation"
+    },
+    {
+      "type": "final minor revision",
+      "date": "2026-09-22",
+      "count": 5,
+      "formats": [
+        "PNG 3582x4776 exact3:4",
+        "verified UTF-8 ZIP"
+      ],
+      "artifact_id": "lead-003-2026-09-22-final-minor-revision",
+      "delivery_state": "saved_locally_pending_client_confirmation"
+    }
+  ],
+  "internal_review": "September 18 final files reviewed at extended waist-crop and full-body scales with before/after evidence; face and edit-region pixel checks and archive byte verification complete. Prior internal passes missed seams subsequently identified by client. Current revision awaits client review.",
+  "reusable_lessons": [
+    "⭐ A COUNTERPARTY CAN SUPPLY THE REJECTION CRITERIA BEFORE ANY WORK EXISTS, and §7z's core assumption does not cover that case. The protocol is built on 否决理由 being the scarcest field — said once, verbally, in passing, recoverable only after options are shown. This lead handed over seven named rejection classes with annotated negative examples, in a 25-page deck, at moment 1. Where that happens, `preference_memory.rejected_signals` is fully populated before a single render exists, and the brief should be mined for it immediately rather than waiting for moment 3.",
+    "⭐ PROMPT AGAINST NAMED FAULTS, NOT TOWARD AN IDEAL. Their deck names 头大 / 显胖 / 身材55分 rather than describing a good figure. Feeding those negations produced better proportions than any positive description did. A rejection taxonomy is more directly usable as prompt material than a positioning statement is.",
+    "⭐ THE CLIENT'S CLOSE-UP SELECTION IS THE FEATURE LIST. Nobody spends two of eleven product photographs on a crease. Which details a supplier chose to photograph in close-up is a ranking of what they care about, supplied for free with the material, and reading it as decoration is how the one detail that mattered got missed.",
+    "⭐ CONSTRUCTION VERSUS STYLING ARTEFACT IS DECIDED BY RECURRENCE, NOT BY APPEARANCE. A pucker in the same place on both the front and back flatlay, and on both left and right, is built into the garment. One that appears once is a fold. This test is mechanical, takes seconds, and is the one that catches what looking harder does not.",
+    "⭐ MEASURE SILHOUETTES; DO NOT ADJECTIVE THEM. 'The ankle is roughly half the knee' was confidently wrong and shipped as a defect in every image. A threshold mask plus a per-leg run-length scan settled it at 1.06:1 in about a minute. A wrong number in a prompt is obeyed exactly, which makes confident numeric wrongness more damaging than vagueness.",
+    "A SPEC CORRECTION RAISES THE HIT RATE, IT DOES NOT GUARANTEE THE OUTCOME. The side detail went from 0 of 7 renders to 1 of 3 once written into the spec. Sample more than once on any frame where a named signature detail must appear.",
+    "A MID-SET CORRECTION CAN BE THE WRONG MOVE EVEN WHEN THE CORRECTION IS RIGHT. The measured leg ratio was true and was deliberately not applied, because applying it to one regenerated frame would have made it inconsistent with four already accepted and would have contradicted the prose block in the same prompt. Corrections need a scope marker; `applies: 'next-batch'` plus a checklist builder that skips such entries is one way to hold a true finding without letting it act early.",
+    "AN AI MODEL SHEET REMOVES A LIKENESS PROBLEM AND CREATES A PROPORTION PROBLEM. Because the counterparty's model is synthetic, none of the likeness exposure recorded on client-006's 08-28 capture applies. But the sheet is headshots only, so no body could be copied and the entire figure had to be constructed from prompt text — which is precisely why their three named proportion faults were load-bearing rather than decorative.",
+    "⭐ A COMPLAINT ABOUT ONE IMAGE CAN BE A COMPLAINT ABOUT THE RELATION BETWEEN TWO. 「色温不行」 reads as 'the colour is wrong'; the operative words were 「前面不一致」 — it does not match the other one. Requirements about consistency between frames are POST-PROCESS problems, not generation problems, because a generator cannot be asked to land twice on the same value. Derive the pair from one render instead of rolling for it.",
+    "⭐ GETTING A FEATURE'S PRESENCE RIGHT IS NOT GETTING ITS SHAPE RIGHT. v2 put gathering on the side seam and was rejected again, because it rendered a long vertical ruched column where the garment has a short horizontal cinch sitting on the hem band. A detail spec needs extent, direction and position, and an explicit statement of the near-miss to avoid — naming the wrong shape ruled it out where naming the right one had not.",
+    "⭐ FEED THE SUPPLIER'S OWN CLOSE-UP, NOT JUST THE FLATLAY. The detail is roughly 200px in a 4161px-wide flatlay and does not survive the model's downsampling. The close-up existed in the supplied material from day one; using it as a direct reference image is what moved the hit rate.",
+    "A LONGER PROMPT CAN COST YOU A CONSTRAINT YOU ALREADY HAD. Two of six takes in the round with the largest garment block abandoned the studio setting for an outdoor one — a requirement that had held in 6 of 6 across earlier, shorter rounds. Emphasis is not free; check the constraints that were already passing.",
+    "MEASURE THE HIT RATE ON A NAMED DETAIL ACROSS ROUNDS. 0/7 unspecified → 1/3 named → 2/6 shape-specified with a reference image. That series is the argument for sampling, and it is only visible because every take was kept rather than only the winner.",
+    "⭐ A DETAIL NOTE ON AN APPROVED FRAME IS A COMPOSITING JOB, NOT A GENERATION JOB. 'Same picture, sharper buttons' produced four new pictures, one with a different model. Crop the region, regenerate it alone, composite it home behind a feathered mask: what was already accepted is then preserved by construction instead of by instruction. Reach for this BEFORE re-rolling, not after.",
+    "⭐ ASK WHICH REFERENCE IMAGE THE CLIENT MEANS, AND THEN ACTUALLY DIFF AGAINST IT. Three rounds of 「细节还是不行」 were about a garment rendered with the WRONG COLLAR TYPE — a stand-up band where the garment has a turn-down polo collar. Nothing in the render looks wrong on its own; it only appears when the frame is put beside the flatlay and read part by part. The client naming a specific file was worth more than any amount of re-prompting.",
+    "⭐ CONSTRAINT DECAY IS MEASURABLE AND IT SCALES WITH PROMPT LENGTH. Studio setting held 6/6 early, 3/5 with the full garment block, 2/4 even after a hard negative. Every emphasis added to the detail under review comes out of a constraint that was previously free. Budget prompt weight, and re-check the constraints that were already passing after every addition.",
+    "AN ACCEPTANCE BAR STATED AS A TOLERANCE IS MORE USABLE THAN ONE STATED AS A TARGET. 「不说一模一样，但是这个放大一定程度不会崩」 — not identical, just must not fall apart at a certain zoom — is directly testable, and it came with a reference crop taken from our own earlier output, so the bar was known to be reachable before any work started.",
+    "A TOOL MUST NOT BE ABLE TO OVERWRITE A SELECTED TAKE. --start-index was wired into one code path and not the other, so re-running numbered from 1 and silently destroyed a chosen frame on two consecutive runs. Generated frames are not reproducible; the write path now refuses to clobber an existing file and names the flag that fixes it.",
+    "⭐ A DEFECT THAT COVERS THE WHOLE GARMENT DOES NOT READ AS A DEFECT. It reads as a vague quality complaint — 「还是不太还原」 with no location attached — and it survives eyeballing indefinitely because nothing in the frame looks wrong relative to anything else in the frame. Three rounds were spent on locatable details while the fabric itself was three times too coarse in every image. When a client repeats the same non-specific complaint after each specific fix lands, STOP FIXING DETAILS and check the things that are everywhere: fabric structure, colour, weight, drape, scale.",
+    "⭐ MEASURE TEXTURE, DO NOT COMPARE IT BY EYE. Rib relief has no natural unit and the eye adapts to it instantly, so two patches at different depths both read as 'ribbed'. Sampling shading amplitude along a scanline gave 19 vs 58 in under a minute and turned a four-round stalemate into a one-line spec correction. Same lesson as the 1.06:1 leg ratio, now twice: where a property can be measured off the reference, measuring beats describing.",
+    "BUILD THE QA DIFF AS A TOOL, NOT AS A HABIT. garment_diff.cjs (built this round, not yet runnable — see project_state) feeds reference and render plus matched magnified crops and asks for EVERY discrepancy part by part, explicitly instructing that a person finds the first difference and stops. The intake half of this problem became a tool three rounds ago; the QA half stayed manual, and the manual version failed four times in exactly the way the tool's prompt now warns against.",
+    "⭐ A MEASUREMENT GOOD ENOUGH TO DIAGNOSE MAY NOT BE GOOD ENOUGH TO STEER. The rib-relief number found the fault immediately, but the moment it was used to choose between candidates it needed a band-pass (to separate rib from body shading) and an explicit warning that the absolute value is not a threshold — the same fabric measures 37 on one reference photo and 17 on another. Comparable only like-for-like.",
+    "⭐ FIXING THE BIG THING COSTS THE SMALL ONES, RELIABLY. The batch that finally got the fabric right lost the trouser waistband's belt loops and button, and pushing the hem instruction harder produced a crop top with bare midriff that no one asked for. Every round of this project has traded one named detail for another. The counter is to re-check the ALREADY-PASSING details after every spec change, and to state relationships as meetings rather than as directions — 'the hem ends AT the top edge of the waistband, no skin between them' instead of 'the hem finishes above the waistband', which has no stopping point.",
+    "⭐ WHEN PROSE WON'T MOVE A PROPERTY, FEED A MAGNIFIED SWATCH OF IT. The side cinches resisted two rounds of description and were fixed by feeding the supplier's own close-up as a direct reference image. The knit's relief resisted four rounds of description and a measured spec correction — it improved from 55 to 46 against a reference of 17, i.e. about a fifth of the gap — so it got the same treatment: a 1200px swatch cut from the flat centre of the back flatlay, fed as IMAGE 2 on every shot with the instruction to match its FLATNESS, not just its stripe spacing. The pattern is now twice-confirmed: a property the model keeps rendering in its own default style needs an exemplar, not an adjective.",
+    "⭐ A DIRECTIONAL INSTRUCTION HAS NO STOPPING POINT; A RELATIONAL ONE DOES. 'The hem finishes ABOVE the waistband' was pushed harder each round and eventually produced a crop top with bare midriff nobody asked for. Rewritten as a meeting — 'the hem ends AT the waistband's top edge, no skin between them' — it has a defined resting state and stopped drifting. Prefer relations over directions wherever a spec says more/less/higher/further.",
+    "⭐ A METRIC THAT DIAGNOSES MAY NOT GENERALISE TO QA. The rib-relief measure found a four-round fault in minutes, but across different poses and lighting it is dominated by box placement and sun direction — the same fabric reads 37 on one reference photo and 17 on another. Keep such a metric to controlled comparisons (same view, same box, same lighting class) and say so, rather than quoting it per frame as though it were calibrated.",
+    "⭐ THE FINAL SELECTION CAN QUIETLY REVERT A FIX. Four rounds located and measured a fabric fault, a full nine-frame rebuild corrected it, and the curated five that were actually assembled for handover are built on the PRE-CORRECTION masters — verified by pixel diff and by an identical rib-relief reading, not guessed. A correction is not delivered when it is rendered; it is delivered when it is in the set that ships. Check the shipping set against the fix, not the render folder.",
+    "A DELIVERY NOTE THAT STATES ITS OWN LIMITS IS worth more than a clean-looking one. The operator's 说明.txt says outright that the back is not 4K, that it was not upscaled, that no native-4K claim is made, and that the folder therefore 'cannot yet be called a final package meeting the brand's 4K standard'. That is the same discipline §7z asks of a capture — recording what is not true of the artefact — appearing unprompted in a client-facing document, and it makes the artefact safe to hand on.",
+    "FINAL SELECTION CAN UNDO A CORRECTION. A clean folder can silently combine old front/outdoor masters with a new low-resolution back. Track exact source lineage and review the actual selected five files, not the last successful generation or an attractive contact sheet.",
+    "HIGH-RESOLUTION INSERTS DO NOT MAKE A HIGH-RESOLUTION DELIVERABLE. Face/button crops generated separately do not establish full-body 4K or readable detail after downscaling. Check encoded format, actual dimensions, 100% final-file detail and final-file hashes.",
+    "A CHECKER CAN REPEAT THE INPUT-READING ERROR. The automated QA pass called the reference wide rib while visual comparison showed flat thin knit with narrow lines. Keep the contradictory evidence and reject the pass; a second model label is not independent ground truth.",
+    "REMOVE THE WRONG SURFACE BEFORE ADDING THE RIGHT DETAIL. Full-frame edits, swatches and one-step material replacements failed here. An isolated smooth base followed by a low-strength fine-line layer improved this back. This is one observed repair strategy, not proof that the same blend strength generalizes.",
+    "PILOT PASS IS NOT SET PASS, AND SET PASS IS NOT IMMUTABLE. The back pilot was usable enough to build its companion, yet final inspection still required a localized gathering repair. Recheck product structure, color and previous invariants after every composition or selection.",
+    "MAKE TEXTURE METRICS COMPARABLE AND MODEST. The old phrase relief three times too deep refers to an image diagnostic, not physical fabric depth. Lighting, ROI, scale and curvature change bandpass amplitude. Final approximate matched-region values (references 10–17; outputs 12–22) support inspection but cannot be a universal pass threshold or a 95% fidelity score.",
+    "COLOR MATCHING HAS A LOCAL SCOPE. Garment-only hue correction preserved scene and skin differences while reducing blue-to-purple drift. Median RGB and small channel differences are diagnostic; without a color chart they cannot certify absolute product color.",
+    "REPAIR BOUNDARIES ARE TESTABLE. A wall-scene edit returned a different outfit; reject it instead of accepting a locally improved detail. For retained repairs, record mask/crop mapping and test unchanged pixels outside the region. The final back changed only bbox [1404,1750,2176,2074].",
+    "ACCOUNT LIMITS AND PROJECT API LIMITS ARE DISTINCT OPERATIONAL EVENTS. A Pro continuation still met Gemini RESOURCE_EXHAUSTED for the project monthly spend cap. Keep authorization, request failure and fallback provenance explicit; retrying unchanged billing cannot complete the repair.",
+    "SAVE A RECOVERABLE CHECKPOINT BEFORE USAGE LIMITS HIT. At interruption the five 4K files existed and evidence finished, but no final package did. Resuming from current artifacts avoids another rebuild; write a compact latest-status manifest so recovery does not need to re-read an entire expensive task history.",
+    "RELEASE CHECKS MUST ADDRESS THE ACTUAL ARCHIVE. Fail closed on missing/stale manual review and hash changes; verify exact file list, ratio, resolution, uniqueness, UTF-8 ZIP names and byte equality. A matching archive and bound review do not prove the visual review was correct, nor that the client accepted it.",
+    "CAPTURE NEGATIVE AND PARTIAL RESULTS WITHOUT INFLATING COUNTS. Batch alternatives, individual images, intermediates, API errors, internal rejections and client set rejections are different units. Preserve unavailable wording as unavailable and mark local feedback attribution unresolved rather than writing a cleaner but invented client quote.",
+    "FOR A SMALL COLOR COMPLAINT, PRESERVE SOURCE PIXELS. A generative color-only candidate changed resolution/details. The retained September 16 correction used modest smooth-masked channel offsets on the original 4K image, with source geometry intact. Sampling confirmed smaller front/back backdrop differences, not calibrated color accuracy.",
+    "A CORRECTED LOOSE IMAGE DOES NOT UPDATE THE DELIVERABLE. After saving the graded back separately, the operator asked about the ZIP; it still contained the old back. Updated the whole five-image package, refreshed evidence/hash bindings and byte-checked the archive. Packaging is part of the revision, not an optional later step.",
+    "COLOCATE LOCAL MEDIA WITH A STABLE PSEUDONYMOUS RECORD STEM AND IGNORE IT. Relative locators plus hashes connect a decision record to the actual artifacts without uploading source/reference/generated media. Preserve historical logs, document path relocation, and distinguish move-time byte checks from re-running archived acceptance configurations.",
+    "CLIENT FEEDBACK OVERRIDES INTERNAL PASSES. The client still found wrong length/deformation and oily skin after prior internal passes; keep those passes as historical judgments, not acceptance evidence.",
+    "TUCKING IS AN AUTHORIZED STYLING CHANGE, NOT A LENGTH MEASUREMENT. It intentionally hides hem/side details per image-3; supersede visible-gather requirements explicitly and do not claim the concealed structure was verified.",
+    "SKIN COLOR THRESHOLDS CAN EXCLUDE THE VERY HIGHLIGHTS BEING REPAIRED. Anatomically scoped feathered masks retained matte replacements; strict chroma cutoffs initially left speckles on skin and warm fabric. Inspect final composites at native crop resolution.",
+    "PIXEL LOCALITY IS NOT TEXTURE CONTINUITY. A patch can preserve every outside pixel and still leave a visible seam. Review a crop that spans both sides of every compositing boundary, following individual knit lines and tonal gradients.",
+    "DO NOT PRESERVE THE DEFECT AS AN INVARIANT. A general large-crop instruction retained the bad join. Explicitly identifying terminating/forked ribs and reconstructing them continuously succeeded better in this observed round.",
+    "CHECK TROUSER PROPORTION IN THE STUDIO PAIR. An ankle crop shows hem length, but perceived leg length also depends on waist placement; inspect full-body front/back together before selecting the repair.",
+    "FACIAL LIKENESS AND MATTE SKIN ARE SEPARATE CHECKS. Reduced shine alone cannot fix identity drift; use authoritative angle-matched model references and inspect the final composite.",
+    "COLOR REPAIR SHOULD PRESERVE KNIT GEOMETRY. Transfer only broad color differences when existing texture continuity is acceptable; inspect upper/lower samples and the complete frame."
+  ],
+  "outcome": {
+    "status": "revised_local_delivery_complete_awaiting_client_feedback",
+    "date": "2026-09-18",
+    "delivered": [
+      "Five 3584x4800 3:4 on-model frames, 3 外景 + 2 棚拍 with the studio pair split front and back, watermarked",
+      "A two-stage anchor/scene generator and a pick-and-stamp finaliser",
+      "A reference-reading extraction stage with a recorded error profile, plus structured feature specs for both SKUs and the model",
+      "A second delivery: 9 watermarked frames in two matched colour-temperature sets, zipped",
+      "A third delivery: corrected 棚拍背面 against the client-named back flatlay, plus a targeted button pass on 棚拍正面",
+      "A fourth delivery: all nine frames rebuilt on the measured fabric spec and the corrected 1.06:1 leg ratio (夏可_全套重出_2026-09-14.zip)",
+      "Final five-image watermark-free 4K folder and verified ZIP saved locally for the operator; counterparty delivery not confirmed.",
+      "Updated September 16 full five-image package with minimally graded back, plus verified ZIP; complete local project folder relocated beside this record under its project stem.",
+      "September 16 v2: five tucked-in/matte skin images and verified ZIP saved locally.",
+      "September 18 five-image waist-continuity/back-trouser revision and verified ZIP saved locally."
+    ],
+    "converted": null,
+    "client_satisfied": null,
+    "acceptance_evidence": "September 18 feedback says overall good but requests back-trouser proportion and five waist continuity fixes. This is qualified positive feedback, not full acceptance. New revision not confirmed reviewed.",
+    "note": "Lead remains an inbound RFQ not confirmed engaged. File completion, internal QA, an operator continuation request and a Pro upgrade are not a commission or customer acceptance."
+  },
+  "postprocess_findings": {
+    "colour_temperature": "The counterparty asked for a warm studio image and a cool one. The instinct is to generate each, and it is wrong: two independent renders never land on the same white balance, and 'not landing on the same white balance' is precisely what they were complaining about. Rendering ONE neutral frame per pose and deriving both temperatures by an identical channel transform (暖 R×1.055 G×1.006 B×0.940 / 冷 R×0.976 G×0.995 B×1.032) makes the two sets internally consistent BY CONSTRUCTION. Generation is the wrong tool for a requirement that is about the RELATION between two images rather than the content of either.",
+    "packaging": "Two delivery defects that would have reached the client silently. (1) Apple's Info-ZIP 3.0 writes raw UTF-8 filename bytes WITHOUT setting the general-purpose UTF-8 flag and rejects -UN=UTF8 outright, so every Chinese filename would have decoded as GBK mojibake on the client's Windows machine. Zipping through Python's zipfile sets bit 11 automatically; verified 0 of 10 entries missing it. Note macOS's own `unzip -l` still displays them garbled because the local unzip ignores the flag — the display is not the test, the flag is. (2) Nine 4K PNGs came to 161 MB, undeliverable over WeChat. Delivered as JPEG q94 at 4:4:4 chroma (not the default 4:2:0, because the broad rib is fine vertical detail): 27 MB, RMSE 0.56% against the PNG measured on the rib itself.",
+    "targeted_detail_pass": "Crop-regenerate-composite, for a detail note on an approved frame. Two nested boxes: a large CROP (1500x1500 here) so the model has context — collar, shoulders, rib direction — and a smaller feathered PASTE (780x1000, 40px blur) centred on the detail, so the pasted area is as small as the fix allows. Outside the paste the output is bit-for-bit the source. Measured: RMSE 0.87% overall, difference map confined to the crop and brightest at the placket, no visible step at the boundary under 1:1 inspection of the rib, the waistband and the hand. Cost one API call per take against a whole-frame re-render's risk of losing pose, identity, location and garment all at once.",
+    "measuring_fabric_instead_of_looking": "Method, because this is reusable. Crop the same FRACTION of the garment's width from the reference and from the render — not the same pixel count, since the two are at different scales — resize both to a common width, convert to greyscale, Gaussian-blur by ~3px to suppress stitch-level noise, then take horizontal scanlines and report (a) peak-to-trough amplitude and (b) count of local minima. Amplitude is the rib's RELIEF, the count is its SPACING. Here: reference 19 / 13, render 58 / 11 — spacing correct, relief 3x too strong. Both numbers are needed: a human looking at the two patches side by side sees 'both are ribbed' and moves on, because relief has no natural unit to eyeball and the eye adapts to it instantly.\n\nREFINED 2026-09-14 when the metric was used to STEER rather than to diagnose, and it needed two fixes. (1) BAND-PASS, don't just blur. Raw peak-to-trough conflates rib relief with body curvature and lighting, so a flatlay and a garment on a body are not comparable. Subtracting a heavily-blurred copy (blur 25) from a lightly-blurred one (blur 3) leaves the rib signal alone. (2) THE ABSOLUTE NUMBER IS NOT A THRESHOLD. Measured the same way, the front flatlay reads 37 and the back flatlay 17 for the SAME fabric — lighting and region differ. So it is only valid as a LIKE-FOR-LIKE comparison: front render against front flatlay, or new render against old render. Treating either figure as a target to hit would be false precision. Used correctly it is decisive: old front render 50 against a front-flatlay target of 37, and after the spec fix a batch of five landed 38-43.",
+    "2026_09_15_completion": {
+      "surface_repair": "Smooth base then fine-line layer at35%, garment mask, followed by garment-only color adjustment; result assessed in final full-body crops.",
+      "crop_geometry": "3584x4800 is not exact3:4. Final3582x4776 uses a small crop, not stretching the whole figure.",
+      "package": "Python zipfile; all included entries checked byte-for-byte against the saved folder after adding the review report.",
+      "review_limit": "Automated tests cover file mechanics. Garment construction, identity and realism passes are the assistant reviewer’s qualitative conclusions, with the stated limitations retained."
+    },
+    "september_16_tucked_matte_revision": {
+      "artifact_id": "lead-003-2026-09-16-tucked-matte-v2",
+      "feedback_round": 7,
+      "source_artifact_id": "lead-003-2026-09-16-final-4k",
+      "reference_use": "Client-feedback image-1/image-2 document garment-length/deformation complaints; image-3 supplies tucked-in styling only, not model identity or pose.",
+      "generation_summary": {
+        "provider": "built-in imagegen",
+        "waist_edits": 5,
+        "face_edits": 4,
+        "button_edits": 1,
+        "note": "Ten generated local edit outputs in this iteration; alt-48 denotes the complete batch, not an individual image. No full-body regeneration."
+      },
+      "iteration_sequence": [
+        "Pilot: generated a tucked waist and matte face crop for studio front, then inspected both.",
+        "Expanded to four remaining waist crops and three remaining visible faces; retained the back-view face.",
+        "First composite failed native-crop inspection: skin chroma thresholds excluded bright specular pixels, leaving shiny speckles. Removed that cutoff inside anatomically placed feathered facial masks.",
+        "Waist inspection found warm trouser pixels misclassified as skin and retained from the source. Restricted skin protection to hand regions.",
+        "Frame 5 bag protection left a hanging blue sliver and then a hard rectangular boundary; widened the waist mask and removed the hard bag exclusion.",
+        "Frame 5 generated trouser button lacked sewing holes. Generated a correction and retained only a small feathered button patch.",
+        "Re-rendered the actual five final PNGs, inspected face/waist crops and whole-set overview, regenerated pixel/hash evidence, and verified ZIP file list and byte equality."
+      ],
+      "composite_geometry": {
+        "coordinate_system": "source pixels, origin top-left; boxes [left, top, width, height]",
+        "waist_box": [
+          1000,
+          1600,
+          1586,
+          992
+        ],
+        "face_box": [
+          1500,
+          250,
+          650,
+          650
+        ],
+        "face_frames": [
+          1,
+          3,
+          4,
+          5
+        ],
+        "button_patch_in_waist_crop": {
+          "center": [
+            830,
+            405
+          ],
+          "radius": 26,
+          "feather": 7
+        }
+      },
+      "pixel_verification": [
+        {
+          "n": 1,
+          "file": "01-棚拍-正面.png",
+          "changed_pixels": 409220,
+          "outside_edit_crop_changes": 0,
+          "source_sha256": "9a6738b58bbd9242b80d513777060c868451a5f44e9fc9610901371a027d1fa9",
+          "final_sha256": "6c6813bce0bb6109979abc90fed0f44663bf2f3c0aaf905b7e4e364cf2c149ad"
+        },
+        {
+          "n": 2,
+          "file": "02-棚拍-背面.png",
+          "changed_pixels": 477261,
+          "outside_edit_crop_changes": 0,
+          "source_sha256": "95063540e8415a1cc67a64fc1b1b44e75d8bbf1d694e2512c6b6f247cd424a4c",
+          "final_sha256": "2c9a7c60f2f7ba85a915cb51fc384e5c40a29f5c4c4a20bb82a337db880ea6a7"
+        },
+        {
+          "n": 3,
+          "file": "03-外景-街角店铺.png",
+          "changed_pixels": 461751,
+          "outside_edit_crop_changes": 0,
+          "source_sha256": "887e75f662fd0e560c0e6c7d4ef4da33084f0b2b9a64485ed1ff00908a5685cf",
+          "final_sha256": "a346f1b3c32358afbcf675270dbd26efdc67384897450b8f04c412a53d4d65fa"
+        },
+        {
+          "n": 4,
+          "file": "04-外景-墙边光影.png",
+          "changed_pixels": 394389,
+          "outside_edit_crop_changes": 0,
+          "source_sha256": "95f22c894da9238400438e662dca7d9ee355c0cc7f6a64f7c305438748016f76",
+          "final_sha256": "8242ebda40884dddc2500f399b9abd18369a73576365fac44f535618bc478317"
+        },
+        {
+          "n": 5,
+          "file": "05-外景-林荫人行道.png",
+          "changed_pixels": 414691,
+          "outside_edit_crop_changes": 0,
+          "source_sha256": "5b3a0593d2dcb0d8d95ff17b993140c91b1eebbe8e7b9578aa9c67bd3190198a",
+          "final_sha256": "a9069801a4ba6e2bc66782a7731b6e8e6904ba6919a91a7e55b2c773d56aedb6"
+        }
+      ],
+      "local_work_directory": "2026-09-10-lead-003-fashion-lookbook-set/work/tucked-matte-2026-09-16/",
+      "replay_note": "Saved scripts retain original temporary workspace paths; generated crops are copied into the local work directory. Remap paths before replay. No media is included in Git.",
+      "acceptance_limit": "Internal review only; client has not approved this revision. Tucked styling conceals hem/side structure and does not establish physical garment length."
+    },
+    "september_18_continuity_revision": {
+      "artifact_id": "lead-003-2026-09-18-waist-continuity-length",
+      "provider": "built-in imagegen",
+      "generated_outputs": 8,
+      "output_breakdown": {
+        "rejected_upper_body_pilot": 1,
+        "torso_repairs": 5,
+        "back_hem_edit": 1,
+        "back_waist_rise_edit": 1
+      },
+      "source_artifact": "lead-003-2026-09-16-tucked-matte-v2",
+      "repair_crop": [
+        1000,
+        1250,
+        1586,
+        992
+      ],
+      "back_lower_leg_edit_bounds": [
+        1350,
+        3850,
+        2200,
+        4390
+      ],
+      "coordinate_note": "crop is [left,top,width,height]; edit bounds are [left,top,right,bottom].",
+      "iterations": [
+        "Rejected large-crop pilot that retained forked ribs.",
+        "Explicit close-crop instruction rebuilt continuous ribs across the old horizontal join.",
+        "Inspection exposed chroma-mask holes on warm reflected-light fabric; replaced hard color selection with spatial feathering and garment-shaped boundaries.",
+        "Rear hem-only adjustment was complemented by waistband rise after whole-body proportion comparison.",
+        "Reviewed actual final crops, before/after pairs and studio full-body pair; verified region/face preservation and ZIP bytes."
+      ],
+      "pixel_checks": [
+        {
+          "n": 1,
+          "file": "01-棚拍-正面.png",
+          "width": 3582,
+          "height": 4776,
+          "changed_pixels": 392011,
+          "outside_edit_regions_changed": 0,
+          "above_1250_changed": 0,
+          "source_sha256": "6c6813bce0bb6109979abc90fed0f44663bf2f3c0aaf905b7e4e364cf2c149ad",
+          "sha256": "3b00da56c80c42f5738454e4fdde023d18bfec3752e19a805de5a4f3914b25e7"
+        },
+        {
+          "n": 2,
+          "file": "02-棚拍-背面.png",
+          "width": 3582,
+          "height": 4776,
+          "changed_pixels": 1050076,
+          "outside_edit_regions_changed": 0,
+          "above_1250_changed": 0,
+          "source_sha256": "2c9a7c60f2f7ba85a915cb51fc384e5c40a29f5c4c4a20bb82a337db880ea6a7",
+          "sha256": "7e3595020602c5974331b431ae86075b2232e1202e14e31ec946c56f75f0b49a"
+        },
+        {
+          "n": 3,
+          "file": "03-外景-街角店铺.png",
+          "width": 3582,
+          "height": 4776,
+          "changed_pixels": 406257,
+          "outside_edit_regions_changed": 0,
+          "above_1250_changed": 0,
+          "source_sha256": "a346f1b3c32358afbcf675270dbd26efdc67384897450b8f04c412a53d4d65fa",
+          "sha256": "34194aa38500193869478fa4cc9385e15059f785206787ea3355f15047b27c35"
+        },
+        {
+          "n": 4,
+          "file": "04-外景-墙边光影.png",
+          "width": 3582,
+          "height": 4776,
+          "changed_pixels": 337929,
+          "outside_edit_regions_changed": 0,
+          "above_1250_changed": 0,
+          "source_sha256": "8242ebda40884dddc2500f399b9abd18369a73576365fac44f535618bc478317",
+          "sha256": "9d2c2fc28d8853a49dad5f0932b14044634193e6ccb6ec2e568c20c2bd3d4ab0"
+        },
+        {
+          "n": 5,
+          "file": "05-外景-林荫人行道.png",
+          "width": 3582,
+          "height": 4776,
+          "changed_pixels": 376920,
+          "outside_edit_regions_changed": 0,
+          "above_1250_changed": 0,
+          "source_sha256": "a9069801a4ba6e2bc66782a7731b6e8e6904ba6919a91a7e55b2c773d56aedb6",
+          "sha256": "314f2148348333cf56172d71e60e629293570d8cda134842778f8b45c55369e9"
+        }
+      ],
+      "local_work_directory": "2026-09-10-lead-003-fashion-lookbook-set/work/waist-continuity-2026-09-18/",
+      "limits": [
+        "Prompt pixel distances are approximate targets, not measured output displacement.",
+        "Pants edit crop was generated at 1024x1536 then mapped to 1800x2700; retained output canvas stays3582x4776 with no full-frame resize.",
+        "Scripts retain original temporary workspace paths; remap for replay.",
+        "Visual continuity review is a judgment and awaits client confirmation."
+      ]
+    },
+    "2026-09-22": {
+      "artifact_id": "lead-003-2026-09-22-final-minor-revision",
+      "method": "Built-in imagegen local edits, masked compositing; rear sweater low-frequency color transfer only.",
+      "checks": "Five images 3582x4776; 01/03/04 byte-identical; 02/05 have zero changed pixels outside declared crop rectangles; ZIP CRC, filenames and included bytes verified.",
+      "limitations": "Local generated patches resized to source crop sizes; not every repaired pixel is native 4K generation. Internal visual inspection is not client acceptance or calibrated product-color certification."
+    }
+  },
+  "_protocol_change": "⚠️ THIS RECORD CHANGED THE PROTOCOL, so §7z-E2 IS triggered — unlike internal-004 and the first round of this record, both of which explicitly did not. Round 2 produced a case neither §7z nor the README covered: a single pasted block containing BOTH the counterparty's words and the operator's own scoping, with no recoverable boundary between them. The existing rule (lead-001) assumes separable speech and says non-client commentary goes in its own field with is_client_speech: false; it has nothing to say when the two are fused.\n\nTHE RULE ADDED: split it when the seam is clear; when it is not, store the block whole, set is_client_speech to \"mixed\", and state that the boundary is not recoverable. Forcing a split asserts where the client stopped talking, and that assertion is the capturer's invention. Same discipline as recording \"no reason given\" instead of supplying a reason.\n\nSYNCED IN THE SAME PASS, all three deliberate copies of the protocol: §7z-B moment 4 in curify-studio/docs/design-agent-v0-spec.md, real-projects/README.md's four-capture-moments section, and .claude/skills/real-project-capture/SKILL.md step 3. §7z-E2 requires the first two to move together; the skill is a third copy people actually read at capture time and would have drifted if left.\n\n2026-09-15 capture: no additional shared protocol change. Existing attribution, privacy and internal-vs-client rejection rules were applied. New iteration/manifest fields are local capture extensions, not a converter or schema migration; existing README and shared tooling were not edited.",
+  "inputs_note": "Inputs arrived in THREE WAVES, not one, and reading inputs[] as a day-one manifest would miss two thirds of what this counterparty actually gave. Wave 1 (2026-09-10, with the brief): in-1..in-9 — the written requirements, the 25-page brand standard, the model sheet, both SKUs' full photography, accessory and scene references. Wave 2 (feedback round 2): in-10, a crop of OUR OWN delivered frame with the defect in it. Wave 3 (feedback round 3): in-11, a quality bar for button rendering, plus — in the feedback text rather than as a file — the instruction that SWGQ305139022's back flatlay is THE exact reference for the back view. ⭐ THE PATTERN IS THE FINDING: this counterparty does not send adjectives, they send crops. Told the side detail was wrong, they cut out the defective region; told the buttons were soft, they sent an example at the level they want; told the back was wrong, they named a specific file. Three rounds of feedback and every one carried a pointable artefact. That is far more actionable than the 「再高级一点」 vocabulary §7z-A expects, and it is worth asking for explicitly on projects where it does not arrive unprompted.\n\nSeptember 15 adds in-13 (local feedback text and three image examples) and in-14 (our own acceptance evidence). Client/reference examples and assistant-generated QA remain separate provenance classes.",
+  "provenance_checks_this_round": {
+    "date": "2026-09-15",
+    "full_body_sources": "Original Gemini outputs were 3584x4800 and JPEG encoded, including an early misnamed .png; final PNGs are cropped to 3582x4776, not full-frame upscales. Native generation size does not certify every repaired pixel as native Gemini detail.",
+    "local_repairs": "Earlier crop repairs were generated at high resolution and fitted/masked into body sources. Final resumed repair used built-in imagegen at 1586x992, fitted to the 1600x1000 target crop before feathered masking. Only a localized lower-back region changed.",
+    "final_back_changed_pixel_bbox": [
+      1404,
+      1750,
+      2176,
+      2074
+    ],
+    "unchanged_outside_bbox": true,
+    "inspection_basis": "Final PNGs, native-size crops and 200% button crops, product images, approximate garment-width matched fabric regions, source metadata and ZIP byte comparison.",
+    "historical_correction": "Previous curated low-resolution back attribution is preserved in status_history as what that earlier task could establish. This continuation recovered its built-in-imagegen history; provenance is now based on saved task records and source files, not inferred from appearance.",
+    "2026_09_16": {
+      "four_other_images_unchanged": true,
+      "back_method": "Original-pixel smooth-mask additive RGB grade, no resizing or generated pixels pasted.",
+      "max_actual_channel_delta_rgb": [
+        6,
+        3,
+        5
+      ],
+      "sampled_neck_hair_trousers_unchanged": true,
+      "sampled_background_difference_from_front_rgb_levels": "0–2, uncalibrated; not a physical color-temperature claim.",
+      "complete_folder_relocated": true,
+      "artifact_hashes_preserved_during_move": true
+    }
+  },
+  "status_history": [
+    {
+      "as_of": "2026-09-14",
+      "status_note": "Updated 2026-09-14 after the counterparty's second response (feedback round 3). Moments 1, 2, 4 and 5 filled; moment 3 carries our own picks plus a still-open 背面 A/B choice. THE RECORD NOW HAS A THREE-ROUND REJECTION CHAIN ON ONE DETAIL — v1 omitted the side cinches entirely, v2/v3 rendered them with the wrong shape, and v4 found that the back also had the wrong COLLAR TYPE the whole time. That chain, with what was believed and corrected at each step, is the part of this record that no portfolio and no synthetic brief could contain. 19 rejections, all ours; the counterparty's three are of delivered sets and live in feedback[] — see rejections_note and _schema_note defect 5. \n\nADDED 2026-09-14 (late): inputs[] originally described only the day-one material, so the two artefacts the counterparty supplied WITH their feedback existed nowhere but inside verbatim message text. They are now first-class inputs in-10 and in-11 with the wave they arrived in — see inputs_note. Client-supplied evidence arriving mid-project is part of the trajectory and belongs in inputs, not only in the quote that mentions it. \n\nUPDATED 2026-09-14 (round 4, and the record's most valuable turn). The counterparty rejected the v4 back view on the same complaint for the fourth time. The cause was found by MEASURING the fabric rather than looking at it, and it is not a back-view problem at all: the rib relief is 3x too deep in every frame in the set. The four-round chain now reads: v1 omitted the side gathering; v2/v3 rendered it with the wrong shape; v4 found the collar was the wrong TYPE; v5 found that none of those was the reason and the fabric had been wrong throughout. That chain — four confident, correct, insufficient fixes before the real cause — is the thing this corpus exists to hold, and no portfolio or synthetic brief could contain it. NOTE the project is now blocked on a billing cap, so the corrected spec has never been rendered. \n\nUPDATED 2026-09-14 (v5, full rebuild). All nine frames regenerated on the measured fabric spec plus the previously-deferred 1.06:1 leg ratio. Two negative results recorded and both narrow rules this project had just learned: a magnified exemplar did NOT fix a global surface property the way it fixed a localised feature, and the rib metric that diagnosed the fault does NOT generalise to per-frame QA. The delivery is measurably better and measurably not matched, and is described that way rather than as solved. \n\nUPDATED 2026-09-14 (late): the operator assembled a curated five-image UNWATERMARKED set outside this pipeline and saved it beside the submission. Recorded under deliverables with a new provenance_checks_this_round field, because authorship was mixed and had to be tested: the front is verifiably our 09-10 master with a local button repair, the back matches nothing generated here, and the outdoor three are 09-10 masters per the operator's own notes. Two facts are flagged rather than smoothed over: four of the five frames predate the measured fabric correction that this project spent four rounds finding, and the back is 1086x1448 against a stated 4K requirement. The operator's own 说明.txt already states the second one.",
+      "selection": "COOL SET: alt-29 (正面, button pass) + alt-26 or alt-27 (背面) · WARM SET: the same frames graded · 外景: alt-10, alt-11, alt-13 (shared, unchanged since v1)",
+      "selection_note": "Still all ours. Two changes this round. (1) The 背面 choice is deliberately NOT made — 版本A (alt-19) and 版本B (alt-23) are both delivered, because the counterparty asked for two versions and the difference between them is a matter of degree that only they can settle. This is the first OPEN selection in the record. (2) The warm/cool split is not a selection between renders at all: both sets are the same two frames put through opposite channel transforms, so there is nothing to choose between them on garment grounds.",
+      "open_questions": [
+        "⚠️ FOUR OF THE FIVE SELECTED FRAMES PREDATE THE MEASURED FABRIC CORRECTION. Verified, not inferred: the selected front measures a rib signal of 50, identical to the 2026-09-10 master; the reference flatlay is 37 and the 09-14 rebuild is 42. The rib depth was the diagnosed cause of four consecutive rejections, so it is present in 01 and (per the 说明) in 03-05. The 09-14 rebuild also carried the corrected 1.06:1 leg ratio, which these frames do not. WHETHER THIS IS DELIBERATE IS NOT RECORDED — the operator may have preferred these compositions, or may not have reviewed the rebuild. Ask before sending; do not assume either way.",
+        "⚠️ THE BACK IS 1086x1448, roughly a ninth of the pixels of the other four and far below the brand's stated 4k清晰度 requirement. The operator's own 说明.txt states this plainly, declines to upscale or to claim native 4K, and leaves the decision open: re-run it through the CLI/API flow at full resolution, or ship the selected frame upscaled with an explicit note. Unresolved.",
+        "The 背面 A/B choice from the previous round is superseded — the operator selected a different back entirely.",
+        "Fur charm and unbranded accessories still ours and still unconfirmed.",
+        "No size specification, so 还原度 is still eyeball-judged.",
+        "The source folder is untracked but not gitignored in a repo with a GitHub remote — STILL UNFIXED across three records.",
+        "garment_diff.cjs is written and has still never been run."
+      ],
+      "outcome": {
+        "status": "in_progress",
+        "date": "2026-09-14",
+        "delivered": [
+          "Five 3584x4800 3:4 on-model frames, 3 外景 + 2 棚拍 with the studio pair split front and back, watermarked",
+          "A two-stage anchor/scene generator and a pick-and-stamp finaliser",
+          "A reference-reading extraction stage with a recorded error profile, plus structured feature specs for both SKUs and the model",
+          "A second delivery: 9 watermarked frames in two matched colour-temperature sets, zipped",
+          "A third delivery: corrected 棚拍背面 against the client-named back flatlay, plus a targeted button pass on 棚拍正面",
+          "A fourth delivery: all nine frames rebuilt on the measured fabric spec and the corrected 1.06:1 leg ratio (夏可_全套重出_2026-09-14.zip)"
+        ],
+        "converted": null,
+        "acceptance_evidence": "FOUR ROUNDS, FOUR REJECTIONS, NOTHING ACCEPTED. Rounds 2, 3 and 4 all objected to the same thing in nearly the same words. Rounds 2 and 3 were answered by fixing the specific detail named each time — the side gathering, then its shape, then the collar type — and each fix was correct and none of them was the cause. Round 4's rejection prompted measurement rather than inspection, which located the actual fault: the knit's relief is three times too deep across every frame delivered since v1. The corrected spec exists; no corrected images do, because the API project hit its spending cap the same day. v5 rebuilds all nine on the measured spec and has not been sent. Measured honestly it is BETTER, NOT MATCHED: front render 42 against a front-flatlay 37, back render 46 against a back-flatlay 17. Whether that closes a complaint that has been made four times is unknown.",
+        "client_satisfied": null,
+        "note": "`converted` stays null. Three rounds of engagement is still not a commission — if anything the escalation to a 负责人 makes the trial's stakes clearer without changing its status. Follow the _provenance_warning if they engage."
+      },
+      "provenance_checks": {
+        "what_was_verified": "The operator said the folder was 'generated elsewhere', so authorship of each frame was tested rather than assumed — the same discipline that caught the button-reference.png misattribution earlier in this record.",
+        "01_front": "IS our 2026-09-10 front master. RMSE 2.9% against it after matching dimensions, and an identical rib-relief reading of 50. The difference is the button repair, the 3:4 crop and JPEG encoding.",
+        "02_back": "NOT any frame generated in this pipeline. Compared against all five 09-14 backs and the earlier 09-14 batch: RMSE 10.3%-17.5%, far above the ~3% that indicates the same image. Produced outside this session and NOT ATTRIBUTABLE from here. Visually it is a clean full-body back on a light seamless with the folded-down collar, both side cinches and the arched hem all reading.",
+        "03_04_05": "Per the operator's 说明.txt, the 2026-09-10 outdoor masters with the same local button repair. Not independently diffed."
+      }
+    },
+    {
+      "as_of": "2026-09-15_final_local_release",
+      "status_note": "Updated 2026-09-15 after the low-resolution feedback revision, explicit Gemini API authorization, native-4K rebuild, usage-limit interruption and final local repair/package verification. Five watermark-free PNGs (3582x4776, exact 3:4; three outdoor, studio front/back) and a ZIP are now saved locally. Six technical gates and ten assistant-authored visual reviews report PASS against the final file hashes. This is local completion and internal review, NOT evidence of sending to the counterparty, client acceptance, engagement or measured 95% fidelity. Prior status, selection, unresolved questions and outcome are preserved in status_history[0].",
+      "selection": "alt-46: five final watermark-free 4K images, including the locally refined back; supersedes all earlier warm/cool A/B and mixed-resolution selections.",
+      "outcome": {
+        "status": "local_delivery_complete_awaiting_client_feedback",
+        "date": "2026-09-15",
+        "delivered": [
+          "Five 3584x4800 3:4 on-model frames, 3 外景 + 2 棚拍 with the studio pair split front and back, watermarked",
+          "A two-stage anchor/scene generator and a pick-and-stamp finaliser",
+          "A reference-reading extraction stage with a recorded error profile, plus structured feature specs for both SKUs and the model",
+          "A second delivery: 9 watermarked frames in two matched colour-temperature sets, zipped",
+          "A third delivery: corrected 棚拍背面 against the client-named back flatlay, plus a targeted button pass on 棚拍正面",
+          "A fourth delivery: all nine frames rebuilt on the measured fabric spec and the corrected 1.06:1 leg ratio (夏可_全套重出_2026-09-14.zip)",
+          "Final five-image watermark-free 4K folder and verified ZIP saved locally for the operator; counterparty delivery not confirmed."
+        ],
+        "converted": null,
+        "client_satisfied": null,
+        "acceptance_evidence": "No new counterparty acceptance evidence. The September 15 final artifact passes documented internal checks, with six automated file tests and ten assistant-authored visual judgments. No calibrated color/fidelity score is claimed. Earlier wording that no corrected images existed is superseded by the saved native-4K rebuild.",
+        "note": "Lead remains an inbound RFQ not confirmed engaged. File completion, internal QA, an operator continuation request and a Pro upgrade are not a commission or customer acceptance."
+      }
+    },
+    {
+      "date": "2026-09-16",
+      "status": "client_feedback_revision_v2_packaged",
+      "note": "Local package and record updated; no media committed; prior ZIP superseded, unpacked history retained."
+    },
+    {
+      "date": "2026-09-17",
+      "status": "iteration_documentation_verified",
+      "note": "Documented local repair sequence and rejected compositing states; rechecked current five-image and ZIP SHA-256 values before the requested record-only Git commit."
+    },
+    {
+      "date": "2026-09-18",
+      "status": "client_detail_feedback_revision_packaged",
+      "note": "Documented qualified positive feedback and remaining flaws; rebuilt five-image local ZIP; only latest archive retained."
+    },
+    {
+      "date": "2026-09-22",
+      "status": "minor_revision_packaged",
+      "note": "Two frames locally corrected; five-image ZIP verified; only newest ZIP retained. Client acceptance pending."
+    }
+  ],
+  "latest_artifact": {
+    "id": "lead-003-2026-09-22-final-minor-revision",
+    "storage": "Local-only Git-ignored sibling folder; paths relative to record directory.",
+    "relative_directory": "2026-09-10-lead-003-fashion-lookbook-set/夏可_4K五张_最终细修_2026-09-22/",
+    "images": [
+      {
+        "n": 1,
+        "file": "01-棚拍-正面.png",
+        "sha256": "3b00da56c80c42f5738454e4fdde023d18bfec3752e19a805de5a4f3914b25e7",
+        "unchanged": true,
+        "width": 3582,
+        "height": 4776
+      },
+      {
+        "n": 2,
+        "file": "02-棚拍-背面.png",
+        "width": 3582,
+        "height": 4776,
+        "sha256": "62bac5debe416fa7ba75dd111312896f2e4aabd7351d68ae5e99c2cb8612b1d3",
+        "source_sha256": "7e3595020602c5974331b431ae86075b2232e1202e14e31ec946c56f75f0b49a",
+        "changed_pixels": 541766,
+        "outside_regions_changed": 0,
+        "regions": [
+          [
+            1050,
+            950,
+            1536,
+            1200
+          ]
+        ]
+      },
+      {
+        "n": 3,
+        "file": "03-外景-街角店铺.png",
+        "sha256": "34194aa38500193869478fa4cc9385e15059f785206787ea3355f15047b27c35",
+        "unchanged": true,
+        "width": 3582,
+        "height": 4776
+      },
+      {
+        "n": 4,
+        "file": "04-外景-墙边光影.png",
+        "sha256": "9d2c2fc28d8853a49dad5f0932b14044634193e6ccb6ec2e568c20c2bd3d4ab0",
+        "unchanged": true,
+        "width": 3582,
+        "height": 4776
+      },
+      {
+        "n": 5,
+        "file": "05-外景-林荫人行道.png",
+        "width": 3582,
+        "height": 4776,
+        "sha256": "67a9dfa2460e810fb131ed72a350348d67eae8e0bac5ace403cde30c12bb542a",
+        "source_sha256": "314f2148348333cf56172d71e60e629293570d8cda134842778f8b45c55369e9",
+        "changed_pixels": 538578,
+        "outside_regions_changed": 0,
+        "regions": [
+          [
+            1300,
+            100,
+            1152,
+            1152
+          ],
+          [
+            1350,
+            3550,
+            1250,
+            1200
+          ]
+        ]
+      }
+    ],
+    "archive": {
+      "bytes": 140793251,
+      "sha256": "dc22a1444d6e953a86f936ac462e17f2f04439091b99b2ac4d9686c3ea16077e",
+      "utf8_filenames_verified": true,
+      "all_included_files_byte_identical_to_folder": true,
+      "relative_path": "2026-09-10-lead-003-fashion-lookbook-set/夏可_4K五张_最终细修_2026-09-22.zip"
+    },
+    "review": {
+      "status": "internal_review_complete_pending_client",
+      "report": "2026-09-10-lead-003-fashion-lookbook-set/夏可_4K五张_最终细修_2026-09-22/验收/review.json",
+      "report_sha256": "d46495842da5842b74adbe5d0edb8ff0a987a8655f02e295d659aeae7910ef2f",
+      "scope": "Only frames 02 and 05 locally edited; 01, 03, 04 byte-identical. Three built-in imagegen crops; back receives low-frequency color deltas only, preserving original fine texture geometry."
+    },
+    "generation_record": "2026-09-10-lead-003-fashion-lookbook-set/work/final-minor-2026-09-22/generated.json"
+  },
+  "artifact_history": [
+    {
+      "id": "lead-003-2026-09-15-final-4k",
+      "storage": "Local only, original project folder; identifying directory name deliberately omitted.",
+      "images": [
+        {
+          "file": "01-棚拍-正面.png",
+          "width": 3582,
+          "height": 4776,
+          "sha256": "9a6738b58bbd9242b80d513777060c868451a5f44e9fc9610901371a027d1fa9"
+        },
+        {
+          "file": "02-棚拍-背面.png",
+          "width": 3582,
+          "height": 4776,
+          "sha256": "bdd0850409c62da8bdd30ccabefc61cd2f837c95f4a4a359dc7d39129f049abd"
+        },
+        {
+          "file": "03-外景-街角店铺.png",
+          "width": 3582,
+          "height": 4776,
+          "sha256": "887e75f662fd0e560c0e6c7d4ef4da33084f0b2b9a64485ed1ff00908a5685cf"
+        },
+        {
+          "file": "04-外景-墙边光影.png",
+          "width": 3582,
+          "height": 4776,
+          "sha256": "95f22c894da9238400438e662dca7d9ee355c0cc7f6a64f7c305438748016f76"
+        },
+        {
+          "file": "05-外景-林荫人行道.png",
+          "width": 3582,
+          "height": 4776,
+          "sha256": "5b3a0593d2dcb0d8d95ff17b993140c91b1eebbe8e7b9578aa9c67bd3190198a"
+        }
+      ],
+      "archive": {
+        "bytes": 130022829,
+        "sha256": "f06d594ced0680fd6e4310494e1a157d655994f5686e82bf3c53d6dbe2a29dec",
+        "utf8_filenames_verified": true,
+        "all_included_files_byte_identical_to_folder": true
+      },
+      "review": {
+        "automated_gate_ids": [
+          "A01_manifest",
+          "A02_ratio",
+          "A03_4k",
+          "A04_unique",
+          "A05_zip",
+          "A06_review_binding"
+        ],
+        "automated_result": "PASS",
+        "visual_review_ids": [
+          "M01_shotlist",
+          "M02_back",
+          "M03_fabric",
+          "M04_trousers",
+          "M05_buttons",
+          "M06_colour",
+          "M07_identity_skin",
+          "M08_pose_proportions",
+          "M09_styling_artifacts",
+          "M10_native_detail"
+        ],
+        "visual_result": "PASS recorded by the assistant reviewer",
+        "gate_results_sha256": "3314a511819bcdc6ef5fb1abee9b2de3582d2bfc1aa315c6ce6ca8d5fb62bcb6",
+        "meaning": "Internal release eligibility only. Human/assistant-authored visual judgments are not automated measurements of product fidelity and do not prove customer acceptance."
+      }
+    },
+    {
+      "id": "lead-003-2026-09-16-final-4k",
+      "storage": "Local-only sibling folder; resolve relative locators from the directory containing this JSON.",
+      "images": [
+        {
+          "file": "01-棚拍-正面.png",
+          "width": 3582,
+          "height": 4776,
+          "sha256": "9a6738b58bbd9242b80d513777060c868451a5f44e9fc9610901371a027d1fa9"
+        },
+        {
+          "file": "02-棚拍-背面.png",
+          "width": 3582,
+          "height": 4776,
+          "sha256": "95063540e8415a1cc67a64fc1b1b44e75d8bbf1d694e2512c6b6f247cd424a4c"
+        },
+        {
+          "file": "03-外景-街角店铺.png",
+          "width": 3582,
+          "height": 4776,
+          "sha256": "887e75f662fd0e560c0e6c7d4ef4da33084f0b2b9a64485ed1ff00908a5685cf"
+        },
+        {
+          "file": "04-外景-墙边光影.png",
+          "width": 3582,
+          "height": 4776,
+          "sha256": "95f22c894da9238400438e662dca7d9ee355c0cc7f6a64f7c305438748016f76"
+        },
+        {
+          "file": "05-外景-林荫人行道.png",
+          "width": 3582,
+          "height": 4776,
+          "sha256": "5b3a0593d2dcb0d8d95ff17b993140c91b1eebbe8e7b9578aa9c67bd3190198a"
+        }
+      ],
+      "archive": {
+        "bytes": 134296848,
+        "sha256": "f3c53d49d6eb4f5a77dca02ffd1f56fe64ff22c90ef79f8c2cf98d55e8cfff31",
+        "utf8_filenames_verified": true,
+        "all_included_files_byte_identical_to_folder": true,
+        "relative_glob": "2026-09-10-lead-003-fashion-lookbook-set/*4K*2026-09-16.zip",
+        "cleanup_note": "Superseded ZIP removed after v2 verification per operator keep-only-latest preference; unpacked historical package remains."
+      },
+      "review": {
+        "automated_gate_ids": [
+          "A01_manifest",
+          "A02_ratio",
+          "A03_4k",
+          "A04_unique",
+          "A05_zip",
+          "A06_review_binding"
+        ],
+        "automated_result": "PASS",
+        "visual_review_ids": [
+          "M01_shotlist",
+          "M02_back",
+          "M03_fabric",
+          "M04_trousers",
+          "M05_buttons",
+          "M06_colour",
+          "M07_identity_skin",
+          "M08_pose_proportions",
+          "M09_styling_artifacts",
+          "M10_native_detail"
+        ],
+        "visual_result": "PASS recorded by the assistant reviewer",
+        "gate_results_sha256": "64f163e744bdcf876f863e443da2043bccaa10e2ddded1f2a971499eabed01be",
+        "meaning": "Internal release eligibility only. Human/assistant-authored visual judgments are not automated measurements of product fidelity and do not prove customer acceptance.",
+        "relocation_note": "Release-time gate results are preserved. Relocation changes path resolution, not image/archive bytes. Re-running old configs without remapping former paths and handling the subsequently updated project-record source hash can report stale or missing sources."
+      },
+      "relative_directory_glob": "2026-09-10-lead-003-fashion-lookbook-set/*4K*2026-09-16/",
+      "superseded_by": "lead-003-2026-09-16-tucked-matte-v2"
+    },
+    {
+      "id": "lead-003-2026-09-16-tucked-matte-v2",
+      "storage": "Local-only Git-ignored sibling folder; paths relative to record directory.",
+      "relative_directory": "2026-09-10-lead-003-fashion-lookbook-set/夏可_4K五张_塞衣摆哑光肤质_2026-09-16_v2/",
+      "images": [
+        {
+          "file": "01-棚拍-正面.png",
+          "width": 3582,
+          "height": 4776,
+          "sha256": "6c6813bce0bb6109979abc90fed0f44663bf2f3c0aaf905b7e4e364cf2c149ad"
+        },
+        {
+          "file": "02-棚拍-背面.png",
+          "width": 3582,
+          "height": 4776,
+          "sha256": "2c9a7c60f2f7ba85a915cb51fc384e5c40a29f5c4c4a20bb82a337db880ea6a7"
+        },
+        {
+          "file": "03-外景-街角店铺.png",
+          "width": 3582,
+          "height": 4776,
+          "sha256": "a346f1b3c32358afbcf675270dbd26efdc67384897450b8f04c412a53d4d65fa"
+        },
+        {
+          "file": "04-外景-墙边光影.png",
+          "width": 3582,
+          "height": 4776,
+          "sha256": "8242ebda40884dddc2500f399b9abd18369a73576365fac44f535618bc478317"
+        },
+        {
+          "file": "05-外景-林荫人行道.png",
+          "width": 3582,
+          "height": 4776,
+          "sha256": "a9069801a4ba6e2bc66782a7731b6e8e6904ba6919a91a7e55b2c773d56aedb6"
+        }
+      ],
+      "archive": {
+        "bytes": 150008935,
+        "sha256": "7ba2d9c404cd495f5df97f6f9ace10bf59266b53aec23a3a456c47598807676d",
+        "utf8_filenames_verified": true,
+        "all_included_files_byte_identical_to_folder": true,
+        "relative_path": "2026-09-10-lead-003-fashion-lookbook-set/夏可_4K五张_塞衣摆哑光肤质_2026-09-16_v2.zip",
+        "cleanup_note": "ZIP superseded and removed after September 18 verified replacement; unpacked package retained."
+      },
+      "review": {
+        "status": "internal_review_complete_pending_client",
+        "report": "2026-09-10-lead-003-fashion-lookbook-set/夏可_4K五张_塞衣摆哑光肤质_2026-09-16_v2/验收/review.json",
+        "scope": "Five native-4K sources retained; localized waist/skin composites. Pixels outside the two crop rectangles unchanged. No full-frame upscale. No client approval inferred."
+      },
+      "superseded_by": "lead-003-2026-09-18-waist-continuity-length"
+    },
+    {
+      "id": "lead-003-2026-09-18-waist-continuity-length",
+      "storage": "Local-only Git-ignored sibling folder; paths relative to record directory.",
+      "relative_directory": "2026-09-10-lead-003-fashion-lookbook-set/夏可_4K五张_腰部衔接裤长修订_2026-09-18/",
+      "images": [
+        {
+          "file": "01-棚拍-正面.png",
+          "width": 3582,
+          "height": 4776,
+          "sha256": "3b00da56c80c42f5738454e4fdde023d18bfec3752e19a805de5a4f3914b25e7"
+        },
+        {
+          "file": "02-棚拍-背面.png",
+          "width": 3582,
+          "height": 4776,
+          "sha256": "7e3595020602c5974331b431ae86075b2232e1202e14e31ec946c56f75f0b49a"
+        },
+        {
+          "file": "03-外景-街角店铺.png",
+          "width": 3582,
+          "height": 4776,
+          "sha256": "34194aa38500193869478fa4cc9385e15059f785206787ea3355f15047b27c35"
+        },
+        {
+          "file": "04-外景-墙边光影.png",
+          "width": 3582,
+          "height": 4776,
+          "sha256": "9d2c2fc28d8853a49dad5f0932b14044634193e6ccb6ec2e568c20c2bd3d4ab0"
+        },
+        {
+          "file": "05-外景-林荫人行道.png",
+          "width": 3582,
+          "height": 4776,
+          "sha256": "314f2148348333cf56172d71e60e629293570d8cda134842778f8b45c55369e9"
+        }
+      ],
+      "archive": {
+        "bytes": 152838590,
+        "sha256": "20ee4b1771ab4a0b3c5550e8e47d8e4929e2aefb400f8c241d9e09d050ab2832",
+        "all_included_files_byte_identical_to_folder": true,
+        "utf8_filenames_verified": true,
+        "relative_path": "2026-09-10-lead-003-fashion-lookbook-set/夏可_4K五张_腰部衔接裤长修订_2026-09-18.zip",
+        "cleanup_note": "Superseded ZIP removed after September 22 replacement verified; unpacked package retained."
+      },
+      "review": {
+        "status": "internal_review_complete_pending_client",
+        "report": "2026-09-10-lead-003-fashion-lookbook-set/夏可_4K五张_腰部衔接裤长修订_2026-09-18/验收/review.json",
+        "report_sha256": "81620ac8fe13c656a760073b24d0008fe65cccc00d739fb1d6d63811ef45bfb4",
+        "scope": "Five localized torso-continuity repairs, rear waistband rise and lower trouser extension; pixels above y1250 including all faces unchanged."
+      },
+      "superseded_by": "lead-003-2026-09-22-final-minor-revision"
+    }
+  ],
+  "local_artifacts": {
+    "relative_directory": "2026-09-10-lead-003-fashion-lookbook-set/",
+    "relative_to": "directory containing this JSON",
+    "git_policy": "Local-only. Covered by real-projects/.gitignore projects/*/. No source images, intermediate files, generated outputs or ZIPs are staged or committed.",
+    "latest_package_glob": "2026-09-10-lead-003-fashion-lookbook-set/夏可_4K五张_最终细修_2026-09-22/",
+    "latest_archive_glob": "2026-09-10-lead-003-fashion-lookbook-set/夏可_4K五张_最终细修_2026-09-22.zip",
+    "relocated_on": "2026-09-16",
+    "contents": "Complete former gallery project folder, including source/reference media, intermediate outputs, earlier packages, September 15 release, September 16 studio color adjustment and latest five-image release. Generation work saved outside the former folder is not included in this move.",
+    "historical_path_note": "Generation logs and packaged gate configurations are immutable historical snapshots and may contain former absolute paths. The local relocation note maps those paths. Their original files/hashes are preserved, not silently rewritten; this record’s relative locators are authoritative for current storage."
+  }
+}

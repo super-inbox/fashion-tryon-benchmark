@@ -1,0 +1,1312 @@
+{
+  "schema_version": "real-0.1",
+  "project_id": "2026-09-23-lead-006-fashion-main-aplus",
+  "client_id": "lead-006",
+  "category": "fashion_main_aplus",
+  "primary_intent": "generate",
+  "captured_date": "2026-09-23",
+  "provenance": {
+    "kind": "inbound_rfq_not_engaged",
+    "customer_data": false,
+    "redacted": true,
+    "captured_by": "Codex at operator request",
+    "commission_status": "not_engaged_confirmed_by_operator",
+    "classification_provisional": false,
+    "notes": "Operator confirmed this is an enquiry not yet formally commissioned. New pseudonymous lead ID assigned; linkage to any older client ID remains unknown. Exact operator request and original workbook remain in ignored local evidence. No client name, style number, absolute path or original filename included in this record."
+  },
+  "initial_query": "I dropped requirement into [local brief workbook], 请根据指令，参考以前我们做 服装的QA rubrics (resources/fashion-materials/axes.json 里面有relevant 的QA rubrics), 做主图 和 A+ 图各一张。",
+  "prospect_profile": {
+    "business": "Cross-border apparel, primarily dresses",
+    "source_message": "主要做跨境服装连衣裙",
+    "verbatim": true,
+    "is_client_speech": false,
+    "note": "Operator-described prospect business; this delivered sample is a top/trouser set, not a dress."
+  },
+  "commission_confirmation": {
+    "question": "这份需求是已委托的客户项目，还是尚未正式委托的试图询盘？若已有 client/lead 编号，也请注明。",
+    "answer": "这是 尚未正式委托的试图询盘",
+    "verbatim": true,
+    "is_client_speech": false,
+    "resolved": "inbound_rfq_not_engaged"
+  },
+  "initial_query_channel": "operator instruction in Codex referencing supplied client workbook",
+  "initial_query_verbatim": false,
+  "initial_query_attribution": {
+    "is_client_speech": false,
+    "note": "Original operator wording retained locally; public-safe record redacts filename only."
+  },
+  "brief_quotes": [
+    {
+      "locator": "Sheet1!I3",
+      "message": "要求：\n底色标黄2个动作为主图，无需换背景，白底图即可\n\n①每个色模特都需要露脸而且脸型一致\n①花型需和要求一致\n②生成模特图衣长需与要求一致\n③生成动作和要求动作一致，不要有差异\n④不要出现一些不协调—瑕疵的地方",
+      "verbatim": true,
+      "is_client_speech": "unresolved",
+      "note": "Exact supplied workbook cell. User describes workbook as client brief; individual author not independently confirmed."
+    },
+    {
+      "locator": "Sheet2!E3",
+      "message": "需要psd源文件，可以直接修改那种\n\n文案先暗中参考一样（后面修改）",
+      "verbatim": true,
+      "is_client_speech": "unresolved"
+    }
+  ],
+  "inputs": [
+    {
+      "id": "brief",
+      "kind": "spreadsheet",
+      "role": "client brief, product photographs, pose references, layouts and dimensions",
+      "provided": true,
+      "path": "2026-09-23-lead-006-fashion-main-aplus/inputs/brief.xlsx",
+      "sha256": "f431260543e548dfa8f82e64ac873515237eccfe858c9445e0c2925fd9631a14"
+    },
+    {
+      "id": "qa-rubric",
+      "kind": "rubric",
+      "role": "existing fashion QA; criteria rather than client acceptance",
+      "provided": true,
+      "path": "2026-09-23-lead-006-fashion-main-aplus/inputs/qa-rubric.json",
+      "sha256": "6f5bf56c80121591cfa789c18a229f188b11897e7550b47eea089a90f7ef0594"
+    },
+    {
+      "id": "top-reference",
+      "kind": "reference_image",
+      "role": "top-reference",
+      "provided": true,
+      "path": "2026-09-23-lead-006-fashion-main-aplus/references/top-reference.jpg"
+    },
+    {
+      "id": "trouser-reference",
+      "kind": "reference_image",
+      "role": "trouser-reference",
+      "provided": true,
+      "path": "2026-09-23-lead-006-fashion-main-aplus/references/trouser-reference.jpg"
+    },
+    {
+      "id": "length-reference",
+      "kind": "reference_image",
+      "role": "length-reference",
+      "provided": true,
+      "path": "2026-09-23-lead-006-fashion-main-aplus/references/length-reference.png"
+    },
+    {
+      "id": "pose-reference",
+      "kind": "reference_image",
+      "role": "pose-reference",
+      "provided": true,
+      "path": "2026-09-23-lead-006-fashion-main-aplus/references/pose-reference.png"
+    },
+    {
+      "id": "aplus-layout-reference",
+      "kind": "reference_image",
+      "role": "aplus-layout-reference",
+      "provided": true,
+      "path": "2026-09-23-lead-006-fashion-main-aplus/references/aplus-layout-reference.png"
+    }
+  ],
+  "constraints": {
+    "hard": [
+      "Workbook full brief: four colourways, six main/listing views each; selected highlighted poses use white background; face visible and consistent; matching print, length and requested pose.",
+      "Current operator scope: one main image and one A+ image.",
+      "A+ first module sizes 1464x600 and 600x450; editable PSD requested."
+    ],
+    "soft": [
+      "Daily casual A+ setting.",
+      "Follow first reference banner: standing model at left, central copy, seated model at right."
+    ],
+    "negative": [
+      "No unsupported client acceptance, pixel-perfect print, native 4K or fully separated photography-layer claims."
+    ]
+  },
+  "work_log": [
+    {
+      "step": 1,
+      "action": "Read supplied workbook XML, drawings, relationships and WPS cellImages; extracted media and contact sheet.",
+      "evidence": "2026-09-23-lead-006-fashion-main-aplus/inputs/brief-cells.json"
+    },
+    {
+      "step": 2,
+      "action": "Assistant selected first blue-grey/navy-white colourway, highlighted hand-on-waist/tote pose, and first A+ banner; selection announced to operator, not attributed to client."
+    },
+    {
+      "step": 3,
+      "action": "One built-in imagegen call generated main v1 using product, length and pose references. Requested larger native dimensions in prompt; tool produced 1024x1536."
+    },
+    {
+      "step": 4,
+      "action": "Second built-in imagegen call generated text-free A+ plate conditioned on main v1 and original garment/layout references.",
+      "evidence": "2026-09-23-lead-006-fashion-main-aplus/work/aplus-photography-plate.png"
+    },
+    {
+      "step": 5,
+      "action": "Native canvas layout added editable copy via ag-psd; desktop resized from generated plate to requested dimensions; mobile crop/reflow used same plate.",
+      "evidence": "2026-09-23-lead-006-fashion-main-aplus/work/build-aplus.cjs"
+    },
+    {
+      "step": 6,
+      "action": "Visual inspection in production turn; PSD structural readback; PNG dimensions checked; delivered original ZIP to operator."
+    },
+    {
+      "step": 7,
+      "action": "Retrospective capture rechecked original workbook hashes, both PSD text layers and ZIP contents. No generation, design correction or client-feedback invention during capture."
+    },
+    {
+      "date": "2026-09-24",
+      "stage": "v3_source_photo_compositing_qa",
+      "details": [
+        "Changed pipeline from generative print approximation to continuous remapping of photographed trouser panels.",
+        "QA caught and repaired pale source-background pickup, downsample aliasing, smoothing-erased neck binding and horizontal hem stretching introduced by changing scanline widths.",
+        "Kept maps, masks, scripts, rejected detail crops and final QA evidence in private revision archive. Intermediate prototypes were overwritten during iterative local editing; full intermediate frames were not all retained.",
+        "Packaged main, desktop/mobile A+ PNG and editable-text PSD, comparison boards, prompts/method and per-item QA.",
+        "No new image API request executed. High-resolution main is a mixed-source composite, not a native high-resolution model generation."
+      ]
+    },
+    {
+      "date": "2026-09-24",
+      "stage": "v4_native_hd_generation_and_final_qa",
+      "details": [
+        "Two explicitly authorized OpenAI image API edits returned requested native dimensions.",
+        "Preserved raw native files, prompts, hashes and maps. Rebuilt main on native base with no resize; pixels outside edit alpha are identical to API output.",
+        "Mapped original product-photo motifs; corrected shifted panel geometry and edge-clamping stretch. Kept rejected A+ first composite.",
+        "Checked final main, A+ master, desktop and mobile visually plus PSD text structure and ZIP integrity.",
+        "Internal image QA passed at delivery resolution; no customer approval or Photoshop edit/save test claimed."
+      ]
+    }
+  ],
+  "generation": {
+    "tool": "built-in imagegen",
+    "underlying_model": "not_reported_by_tool",
+    "calls": 2,
+    "generated_candidates": 2,
+    "regenerations": 0,
+    "prompt_file": "2026-09-23-lead-006-fashion-main-aplus/work/prompts.txt",
+    "all_known_candidates_preserved": true
+  },
+  "alternatives": [
+    {
+      "id": "main-v1",
+      "shown_to_operator": true,
+      "shown_to_client": null,
+      "made_but_not_shown": false,
+      "description": "First-colourway white-background full-body main image.",
+      "path": "2026-09-23-lead-006-fashion-main-aplus/deliverables/main.png"
+    },
+    {
+      "id": "aplus-plate-v1",
+      "shown_to_operator": true,
+      "shown_to_client": null,
+      "made_but_not_shown": false,
+      "description": "Text-free generated two-model living-room plate; intermediate, not a rejected alternative.",
+      "path": "2026-09-23-lead-006-fashion-main-aplus/work/aplus-photography-plate.png"
+    },
+    {
+      "id": "aplus-desktop-v1",
+      "shown_to_operator": true,
+      "shown_to_client": null,
+      "made_but_not_shown": false,
+      "description": "Plate with separately editable title, subtitle and badge.",
+      "path": "2026-09-23-lead-006-fashion-main-aplus/deliverables/aplus-desktop.png"
+    },
+    {
+      "id": "aplus-mobile-v1",
+      "shown_to_operator": true,
+      "shown_to_client": null,
+      "made_but_not_shown": false,
+      "description": "Single-model mobile reflow, same A+ concept.",
+      "path": "2026-09-23-lead-006-fashion-main-aplus/deliverables/aplus-mobile.png"
+    },
+    {
+      "id": "main-v2-a",
+      "shown_to_operator": true,
+      "shown_to_client": null,
+      "made_but_not_shown": false,
+      "description": "waist fixed; small print clusters still too dense",
+      "selected_for_operator_review": false,
+      "not_client_selection": true,
+      "path": "2026-09-23-lead-006-fashion-main-aplus/revisions/2026-09-24-v2/work/main-candidate-1.png",
+      "sha256": "d477eaf5962b8e30fe6f65aa61804b8a4573806a438f281f2897b73810906456"
+    },
+    {
+      "id": "main-v2-b",
+      "shown_to_operator": true,
+      "shown_to_client": null,
+      "made_but_not_shown": false,
+      "description": "best legibility among this round; exact print and top material remain unresolved",
+      "selected_for_operator_review": true,
+      "not_client_selection": true,
+      "path": "2026-09-23-lead-006-fashion-main-aplus/revisions/2026-09-24-v2/work/main-candidate-2.png",
+      "sha256": "b40b5ed2048c36d05e8ccb898dff73dcb9ab96a129907d31837570fe20bfd42b"
+    },
+    {
+      "id": "main-v2-c",
+      "shown_to_operator": true,
+      "shown_to_client": null,
+      "made_but_not_shown": false,
+      "description": "targeted fabric correction did not remove wave texture and changed print",
+      "selected_for_operator_review": false,
+      "not_client_selection": true,
+      "path": "2026-09-23-lead-006-fashion-main-aplus/revisions/2026-09-24-v2/work/main-candidate-3.png",
+      "sha256": "a8701312188152fd08be20d2ec6f8b32f930c6f5c6fdc1312690861ee6266c99"
+    },
+    {
+      "id": "main-v2-d",
+      "shown_to_operator": true,
+      "shown_to_client": null,
+      "made_but_not_shown": false,
+      "description": "fresh generation did not solve material; print less preferable than candidate b",
+      "selected_for_operator_review": false,
+      "not_client_selection": true,
+      "path": "2026-09-23-lead-006-fashion-main-aplus/revisions/2026-09-24-v2/work/main-candidate-4.png",
+      "sha256": "95e70d1ef48a8d4e3845761631afcd80568b21f5d2e4148e3b25fcabe4819e50"
+    },
+    {
+      "id": "aplus-v2-a",
+      "shown_to_operator": true,
+      "shown_to_client": null,
+      "made_but_not_shown": false,
+      "description": "foreground scale improved; wave texture and tight crown crop",
+      "selected_for_operator_review": false,
+      "not_client_selection": true,
+      "path": "2026-09-23-lead-006-fashion-main-aplus/revisions/2026-09-24-v2/work/aplus-plate-candidate-1.png",
+      "sha256": "238671906bf8cd73a30a9e7d3b54a364f378aa804b63b083ce16d372a85c4119"
+    },
+    {
+      "id": "aplus-v2-b",
+      "shown_to_operator": true,
+      "shown_to_client": null,
+      "made_but_not_shown": false,
+      "description": "surface edit did not reliably remove wave texture",
+      "selected_for_operator_review": false,
+      "not_client_selection": true,
+      "path": "2026-09-23-lead-006-fashion-main-aplus/revisions/2026-09-24-v2/work/aplus-plate-candidate-2.png",
+      "sha256": "59542d67859db618369d0dd34e12dd908ab65ecd6ab6b0244d642c1f2569af54"
+    },
+    {
+      "id": "aplus-v2-c",
+      "shown_to_operator": true,
+      "shown_to_client": null,
+      "made_but_not_shown": false,
+      "description": "selected composition with better headroom; material/print still not fully faithful",
+      "selected_for_operator_review": true,
+      "not_client_selection": true,
+      "path": "2026-09-23-lead-006-fashion-main-aplus/revisions/2026-09-24-v2/work/aplus-plate-candidate-3.png",
+      "sha256": "24f5f873b640b6e3fbb03c1383bea3c13dc04a78fb56bc5676d2094721997a83"
+    },
+    {
+      "id": "v3-local-review",
+      "shown_to_operator": true,
+      "shown_to_client": null,
+      "selected_for_operator_review": true,
+      "not_client_selection": true,
+      "description": "Original photographed print remapped onto V2 plates; broad false fabric waves reduced; collar restored; A+ editable typography retained. Native portrait resolution gate remains open."
+    },
+    {
+      "id": "main-v4-native-base",
+      "shown_to_operator": true,
+      "shown_to_client": null,
+      "description": "Native API image selected as photography base; generated print then replaced with source-photo mapping.",
+      "path": "2026-09-23-lead-006-fashion-main-aplus/revisions/2026-09-24-v4/work/main-native-base.png",
+      "sha256": "fc3388d627c7b58ec85ae1bb48633fdf6693f1a07496210b036e5e410dd5bc81",
+      "selected_for_operator_review": true,
+      "not_client_selection": true
+    },
+    {
+      "id": "aplus-v4-native-base",
+      "shown_to_operator": true,
+      "shown_to_client": null,
+      "description": "Native API image selected as photography base; generated print then replaced with source-photo mapping.",
+      "path": "2026-09-23-lead-006-fashion-main-aplus/revisions/2026-09-24-v4/work/aplus-native-base.png",
+      "sha256": "cf3e9e4d09309a7b03b1b6c9f31c5221f94936aff6da3e509409a0916a9fbcc8",
+      "selected_for_operator_review": true,
+      "not_client_selection": true
+    },
+    {
+      "id": "aplus-v4-map-initial",
+      "shown_to_operator": true,
+      "shown_to_client": null,
+      "description": "Initial remap retained stale panel geometry and spilled print onto skin and sofa.",
+      "path": "2026-09-23-lead-006-fashion-main-aplus/revisions/2026-09-24-v4/work/aplus-rejected-edge-misalignment.png",
+      "sha256": "ed6a7e8920f6e25dc9c7d3a824bbe0243f52f1578d2b9c59557c4e5352f84d7c",
+      "selected_for_operator_review": false
+    }
+  ],
+  "selection": {
+    "chosen": null,
+    "chosen_rationale": null,
+    "rationale_given": false,
+    "notes": "Assistant production choice only; no operator/client alternative selection recorded."
+  },
+  "rejections": [
+    {
+      "option_id": "main-v1",
+      "date": "2026-09-24",
+      "rejected_by": "client_relayed_by_operator",
+      "reason_verbatim": "这些花全部模糊在一起了，希望能帮我还原碎花，高清图, 我这边想解决碎花还原问题",
+      "verbatim": "unconfirmed",
+      "rationale_given": true,
+      "reason_class": "floral_print_fidelity",
+      "note": "Exact excerpt of operator-supplied feedback file; preserves unusual wording rather than correcting it."
+    },
+    {
+      "option_id": "main-v1",
+      "date": "2026-09-24",
+      "rejected_by": "client_relayed_by_operator",
+      "reason_verbatim": "这个也没有按照参考做",
+      "verbatim": "unconfirmed",
+      "rationale_given": true,
+      "reason_class": "waist_styling_reference_mismatch",
+      "note": "Exact excerpt of operator-supplied feedback file; preserves unusual wording rather than correcting it."
+    },
+    {
+      "option_id": "aplus-desktop-v1",
+      "date": "2026-09-24",
+      "rejected_by": "client_relayed_by_operator",
+      "reason_verbatim": "想要和参考这样有层次感，你这边的不能有什么错误，就是很中规中矩",
+      "verbatim": "unconfirmed",
+      "rationale_given": true,
+      "reason_class": "typographic_hierarchy",
+      "note": "Exact excerpt of operator-supplied feedback file; preserves unusual wording rather than correcting it."
+    },
+    {
+      "option_id": "aplus-desktop-v1",
+      "date": "2026-09-24",
+      "rejected_by": "client_relayed_by_operator",
+      "reason_verbatim": "这边的人可以不用全身，让整个画面有层次感",
+      "verbatim": "unconfirmed",
+      "rationale_given": true,
+      "reason_class": "composition_depth",
+      "note": "Exact excerpt of operator-supplied feedback file; preserves unusual wording rather than correcting it."
+    },
+    {
+      "option_id": "main-v2-a",
+      "date": "2026-09-24",
+      "rejected_by": "assistant_internal_qa",
+      "reason_ours": "waist fixed; small print clusters still too dense",
+      "reason_class": "fidelity_or_composition",
+      "rationale_given": true
+    },
+    {
+      "option_id": "main-v2-c",
+      "date": "2026-09-24",
+      "rejected_by": "assistant_internal_qa",
+      "reason_ours": "targeted fabric correction did not remove wave texture and changed print",
+      "reason_class": "fidelity_or_composition",
+      "rationale_given": true
+    },
+    {
+      "option_id": "main-v2-d",
+      "date": "2026-09-24",
+      "rejected_by": "assistant_internal_qa",
+      "reason_ours": "fresh generation did not solve material; print less preferable than candidate b",
+      "reason_class": "fidelity_or_composition",
+      "rationale_given": true
+    },
+    {
+      "option_id": "aplus-v2-a",
+      "date": "2026-09-24",
+      "rejected_by": "assistant_internal_qa",
+      "reason_ours": "foreground scale improved; wave texture and tight crown crop",
+      "reason_class": "fidelity_or_composition",
+      "rationale_given": true
+    },
+    {
+      "option_id": "aplus-v2-b",
+      "date": "2026-09-24",
+      "rejected_by": "assistant_internal_qa",
+      "reason_ours": "surface edit did not reliably remove wave texture",
+      "reason_class": "fidelity_or_composition",
+      "rationale_given": true
+    },
+    {
+      "option_id": "aplus-v4-map-initial",
+      "date": "2026-09-24",
+      "rejected_by": "assistant_internal_qa",
+      "reason_ours": "Native regeneration moved garment edges. Initial mapping spilled outside new silhouette; corrected with new panel bounds and observed cloth/occlusion mask.",
+      "reason_class": "local_edit_integrity",
+      "rationale_given": true
+    }
+  ],
+  "feedback": [
+    {
+      "capture_id": "2026-09-24-client-feedback-1",
+      "round": 1,
+      "date": "2026-09-24",
+      "message": "client feedback:\nproblem 1: 这些花全部模糊在一起了，希望能帮我还原碎花，高清图, 我这边想解决碎花还原问题 (image-1, image-2)\nproblem 2: 这个也没有按照参考做 (image-3)\nproblem 3: 关于文字排版:想要和参考这样有层次感，你这边的不能有什么错误，就是很中规中矩  (image-4, image-5)\nproblem 4: 这边的人可以不用全身，让整个画面有层次感  (image-6)\n",
+      "verbatim": "unconfirmed",
+      "source_file_verbatim": true,
+      "is_client_speech": true,
+      "relayed_by": "operator via local feedback file",
+      "attribution_note": "Operator identifies this as client feedback. File content is preserved byte-for-byte; the client exact phrasing versus operator transcription has not been separately confirmed. English problem numbering belongs to the supplied file.",
+      "evidence": "2026-09-23-lead-006-fashion-main-aplus/client-feedback/feedback.txt",
+      "evidence_images": [
+        "2026-09-23-lead-006-fashion-main-aplus/client-feedback/image-1.png",
+        "2026-09-23-lead-006-fashion-main-aplus/client-feedback/image-2.png",
+        "2026-09-23-lead-006-fashion-main-aplus/client-feedback/image-3.png",
+        "2026-09-23-lead-006-fashion-main-aplus/client-feedback/image-4.png",
+        "2026-09-23-lead-006-fashion-main-aplus/client-feedback/image-5.png",
+        "2026-09-23-lead-006-fashion-main-aplus/client-feedback/image-6.png"
+      ],
+      "changed": [
+        "Reworked white botanical print using client close-up; still not exact.",
+        "Changed main front hem styling to waist tuck based on annotated reference.",
+        "Changed A+ to large foreground thigh crop plus seated midground model.",
+        "Rebuilt A+ with script and serif type hierarchy; editable desktop/mobile PSDs."
+      ],
+      "invariants": [
+        "First selected colourway and broad model identity.",
+        "White main-image background and hand-on-waist/tote pose.",
+        "Original V1 files and package preserved."
+      ],
+      "input_version": "v1",
+      "output_version": "v2-review",
+      "remaining_issues": [
+        "Exact floral fidelity unresolved.",
+        "Native main resolution remains 1024x1536.",
+        "Unwanted wave-like top texture persists."
+      ]
+    }
+  ],
+  "operator_instructions": [
+    {
+      "message": "do a real project capture of this client brief -> work -> QA -> deliverables.",
+      "verbatim": true,
+      "is_client_speech": false,
+      "changed": [
+        "Captured trajectory and artifacts."
+      ],
+      "invariants": [
+        "Delivered imagery and original ZIP remain byte-identical."
+      ]
+    },
+    {
+      "date": "2026-09-24",
+      "message": "then please iteration, and make sure it passes client feedback and general QA rubric.",
+      "verbatim": true,
+      "is_client_speech": false,
+      "followup_confirmation": "好的 都确认.",
+      "interpretation": "Operator approved local source-photo compositing and proposed image API method. More specific API upload approval was requested after automatic approval rejected that call; no API upload took place."
+    },
+    {
+      "date": "2026-09-24",
+      "message": "允许将本项目产品参考图、模特图及提示词发送至 **OpenAI 图像 API**，继续生成原生高清版本",
+      "verbatim": true,
+      "is_client_speech": false,
+      "effect": "Explicit content-and-destination authorization resolved previous upload approval block."
+    }
+  ],
+  "preference_memory": {
+    "scope": "client",
+    "accepted_signals": [],
+    "rejected_signals": [
+      "Blended illegible small floral motifs",
+      "Untucked waist presentation unlike marked pose reference",
+      "Flat conventional typography",
+      "All-full-body A+ composition lacking scale hierarchy"
+    ],
+    "notes": "New signals come from client-attributed feedback file; precise original speech not independently confirmed. No accepted signals recorded."
+  },
+  "project_state": {
+    "locked_invariants": [
+      "One selected colourway, one main and one A+ concept for this turn.",
+      "Source product owns construction, print and hue; pose reference owns stance only."
+    ],
+    "latest_version": "v4-native-hd",
+    "client_acceptance": "v1_changes_requested_v4_not_reviewed",
+    "full_workbook_job_complete": false
+  },
+  "quality_gates": {
+    "overall": "internal_visual_review_with_open_fidelity_and_acceptance_gates",
+    "reviewer": "assistant internal QA",
+    "checks": [
+      {
+        "gate": "source_integrity",
+        "status": "verified",
+        "evidence": "Project workbook and workbook used for generation have identical SHA-256.",
+        "source_sha256": "f431260543e548dfa8f82e64ac873515237eccfe858c9445e0c2925fd9631a14"
+      },
+      {
+        "gate": "scope",
+        "status": "verified_for_operator_scope",
+        "evidence": "One first-colourway main image and one A+ first-banner concept, with desktop/mobile outputs. Full four-colourway 24-image brief and remaining A+ modules are not completed."
+      },
+      {
+        "gate": "garment_fidelity",
+        "status": "qualitative_review_only",
+        "evidence": "Production-turn visual inspection noted split V neckline, neck band, central pleat, long sleeves, relaxed tunic, navy/white botanical trousers. No garment measurements or pixel-exact motif correspondence established."
+      },
+      {
+        "gate": "exact_pose",
+        "status": "partial_verification",
+        "evidence": "Broad hand-on-waist, opposite hand holding tote and standing stance match selected reference. Brief asks no action differences; exact joint/foot coordinates and body lean were not measured."
+      },
+      {
+        "gate": "hem_length_and_fit",
+        "status": "qualitative_review_only",
+        "evidence": "Garment covers hips and trousers reach ankles. No source-to-body landmark ratio or buyer threshold obtained; no quantitative pass asserted."
+      },
+      {
+        "gate": "pattern_and_colour",
+        "status": "qualitative_review_only",
+        "evidence": "Slate blue-grey top and navy/white sprig trousers visually retained. Exact print topology, flower positions, calibrated colour and physical-product acceptance not verified."
+      },
+      {
+        "gate": "face_hands_lighting",
+        "status": "qualitative_review_only",
+        "evidence": "Production-turn assistant viewed main, generated A+ plate and final layouts. Same apparent model identity, visible faces, plausible hands and coherent scene light; no independent buyer review or objective identity metric."
+      },
+      {
+        "gate": "main_white_background",
+        "status": "visual_white_only",
+        "evidence": "Background reads white with contact shadows; uniform RGB 255 background was not independently enforced."
+      },
+      {
+        "gate": "delivered_dimensions",
+        "status": "verified",
+        "evidence": "main 1024x1536; A+ desktop 1464x600; mobile 600x450. Main prompt requested 2048x3072 if possible, but native delivered image is 1024x1536, with no upscale or 4K claim. Workbook main-image dimensions unspecified."
+      },
+      {
+        "gate": "editable_psd",
+        "status": "structurally_verified",
+        "evidence": "PSD readback confirms desktop 4 editable text layers and mobile 5 editable text layers, correct canvas sizes. Photography is raster; no separate editable model/background masks. Photoshop open/edit/resave not tested."
+      },
+      {
+        "gate": "copy_reference",
+        "status": "documented_deviation_pending_client_review",
+        "evidence": "SWEATER SET changed to LOUNGE SET by assistant to avoid unsupported coarse-knit implication. Reference asked initially similar copy; this editorial change was not explicitly client-approved. No fabric-performance claims added."
+      },
+      {
+        "gate": "mobile_layout",
+        "status": "documented_adaptation",
+        "evidence": "Desktop has two model views; mobile reflows to single standing model plus copy instead of shrinking full banner."
+      },
+      {
+        "gate": "delivery_zip",
+        "status": "verified",
+        "evidence": "7 entries, CRC intact, every member SHA-256 matches current original deliverable."
+      },
+      {
+        "gate": "client_acceptance",
+        "status": "unknown",
+        "evidence": "No client selection, rejection, revision request or acceptance was received. Operator request to capture is not approval."
+      }
+    ],
+    "evidence": "2026-09-23-lead-006-fashion-main-aplus/qa/quality-gates.json",
+    "psd_evidence": "2026-09-23-lead-006-fashion-main-aplus/qa/psd-checks.json",
+    "archive_evidence": "2026-09-23-lead-006-fashion-main-aplus/qa/archive-checks.json",
+    "historical_note": "V1 internal checks are retained as history. Subsequent client feedback rejects print, waist styling, typography and composition; they do not establish buyer acceptance.",
+    "latest_revision": {
+      "version": "v4-native-hd",
+      "date": "2026-09-24",
+      "rubric": "resources/fashion-materials/axes.json v1.0",
+      "overall": "internal_visual_qa_pass_at_delivery_resolution",
+      "client_acceptance": null,
+      "checks": [
+        {
+          "id": "feedback.print",
+          "status": "internal_visual_pass",
+          "evidence": "print-comparison.jpg; detail-qa.jpg; source map coordinates",
+          "scope": "Real photographed flower/leaf shapes transferred; no generative redraw in mapped panels. Placement follows a 2D warp and is not a claim of physically exact on-body print positioning."
+        },
+        {
+          "id": "feedback.hd",
+          "status": "internal_visual_pass",
+          "evidence": "Actual native API outputs 2048x3072 and 2928x1200; final detail-qa.jpg",
+          "scope": "Native base replaced interpolated portrait. Source photo contributes real print detail; no whole-image upscale used."
+        },
+        {
+          "id": "feedback.waist",
+          "status": "internal_visual_pass",
+          "evidence": "main full view and HAND / WAIST crop",
+          "scope": "Front tucked, elastic waist visible, original hand-on-waist/tote pose retained; client interpretation not yet confirmed."
+        },
+        {
+          "id": "feedback.typography",
+          "status": "internal_visual_pass",
+          "evidence": "desktop and mobile PNG; psd-checks.json",
+          "scope": "Script accent, larger serif headline, subtitle, gold label; no visible clipping. Text layers parsed. Photoshop edit/save not tested."
+        },
+        {
+          "id": "feedback.composition",
+          "status": "internal_visual_pass",
+          "evidence": "desktop 1464x600 and mobile 600x450 PNG",
+          "scope": "Large cropped foreground figure, smaller seated background figure, central text. Mobile uses one enlarged figure and separate text area."
+        },
+        {
+          "id": "garment.neckline_cuffs_pleat",
+          "status": "internal_visual_pass",
+          "evidence": "detail-qa.jpg and full views",
+          "scope": "Notched neck with narrow band, central pleat, plain full sleeves; smoothing-induced lost collar repaired."
+        },
+        {
+          "id": "garment.hem_length_fit",
+          "status": "internal_visual_pass",
+          "evidence": "HEMS crop and main full view",
+          "scope": "Full-length wide trousers, complete feet; front tuck intentionally hides top hem per client pose reference. Back construction not visible."
+        },
+        {
+          "id": "garment.fabric",
+          "status": "internal_visual_pass",
+          "evidence": "Native collar/jersey crop, both final frames and original product top",
+          "scope": "Regenerated tops match fine heather jersey appearance; broad decorative wave texture no longer present. Both frames rechecked together."
+        },
+        {
+          "id": "garment.colour",
+          "status": "internal_visual_pass",
+          "evidence": "main and A+ side-by-side against reference",
+          "scope": "Slate blue top and navy-white trousers consistent visually; no calibrated colour measurement claimed."
+        },
+        {
+          "id": "garment.hardware_closures_layers",
+          "status": "internal_visual_pass",
+          "evidence": "full views",
+          "scope": "No invented garment buttons, zip, belt, drawstring, logo or inner layer visible."
+        },
+        {
+          "id": "model.pose_proportion_hands_face_hair",
+          "status": "internal_visual_pass",
+          "evidence": "main/A+ full views and HAND crop",
+          "scope": "Relaxed full-length studio and seated lifestyle poses; visible finger articulation and consistent identity/hair reviewed at native dimensions; no obvious anatomy defects."
+        },
+        {
+          "id": "photography.lighting_temperature_framing",
+          "status": "internal_visual_pass",
+          "evidence": "main/A+ full views",
+          "scope": "White studio and deliberate warm-neutral lifestyle setting; shadows coherent visually, headroom retained; main face and feet fully in frame."
+        },
+        {
+          "id": "commerce.sku_local_edit_integrity",
+          "status": "internal_visual_pass",
+          "evidence": "detail-qa.jpg; desktop and mobile",
+          "scope": "New geometry rechecked: panels remapped, source edge stretching and A+ skin/sofa spill corrected. Same garment hue, construction and print source across frames."
+        },
+        {
+          "id": "commerce.resolution_delivery",
+          "status": "internal_visual_pass",
+          "evidence": "PNG headers, native API files and PSD structural readback",
+          "scope": "Main 2048x3072, A+ master 2928x1200, desktop 1464x600 and mobile 600x450. No photo upscaling. PSD text structure verified; Photoshop edit/save not exercised."
+        },
+        {
+          "id": "scope.front_back_video",
+          "status": "not_applicable",
+          "evidence": "Original scope: one main + one A+",
+          "scope": "Back views, extra colourways, full 24-image order and video continuity are outside this trial."
+        }
+      ],
+      "method": "OpenAI Image API gpt-image-2 high quality: native 2048x3072 main and 2928x1200 A+ plates, followed by original product-photo print mapping and independent PSD text.",
+      "api": "Both authorized requests completed; actual output dimensions verified.",
+      "limitations": [
+        "Internal visual review is distinct from client acceptance.",
+        "2D source-photo mapping preserves motif shapes but does not prove physically exact on-body placement or calibrated colour.",
+        "PSD text parsed successfully; Photoshop edit/save not tested.",
+        "Back views, other colourways and full 24-image order outside this trial."
+      ],
+      "psd_structure": {
+        "master_text_layers": 4,
+        "desktop_text_layers": 4,
+        "mobile_text_layers": 5,
+        "photoshop_edit_save_test": false
+      }
+    }
+  },
+  "deliverables": [
+    {
+      "path": "2026-09-23-lead-006-fashion-main-aplus/deliverables/aplus-desktop.png",
+      "bytes": 1400823,
+      "sha256": "ddc71cc579efbff047938246496fb2acbe9a0809b912e49750037c3df87ebe0e",
+      "dimensions": [
+        1464,
+        600
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "2026-09-23-lead-006-fashion-main-aplus/deliverables/aplus-desktop.psd",
+      "bytes": 5177530,
+      "sha256": "4cf2de7304b1a9bbbf0187e5c47eef2906364dbdd08aade85e20bfe3c58df353"
+    },
+    {
+      "path": "2026-09-23-lead-006-fashion-main-aplus/deliverables/aplus-mobile.png",
+      "bytes": 244142,
+      "sha256": "4bb9bbd13cc4ae5b5d501ed388046560ba3f64810b9e9872cb1bf22211d04c82",
+      "dimensions": [
+        600,
+        450
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "2026-09-23-lead-006-fashion-main-aplus/deliverables/aplus-mobile.psd",
+      "bytes": 940396,
+      "sha256": "8e29cf4ae4f11528af1ecf5fb6e5ff7e91551c5c87681fb5c6faf709461ba9c3"
+    },
+    {
+      "path": "2026-09-23-lead-006-fashion-main-aplus/deliverables/delivery-original.zip",
+      "bytes": 7518664,
+      "sha256": "6b729c1b46b38fd843cff1e78e121a302f41c6c87accef8b6558902c10a17f5f"
+    },
+    {
+      "path": "2026-09-23-lead-006-fashion-main-aplus/deliverables/main.png",
+      "bytes": 1717872,
+      "sha256": "77f85a6714269251e15530c206d5ddca8552b905ad2d937989fc32495f887cdc",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "2026-09-23-lead-006-fashion-main-aplus/deliverables/production-notes-original.md",
+      "bytes": 1480,
+      "sha256": "2754230dfdbedbe18f40fe99973e5c7b73b21390e7ca349928b505223d3329e1"
+    },
+    {
+      "path": "2026-09-23-lead-006-fashion-main-aplus/deliverables/prompts-original.txt",
+      "bytes": 3954,
+      "sha256": "95541a5c2b13629135f398037b4ce3be5fc8952a1c8ec7f7f87f7b9eef660fca"
+    }
+  ],
+  "artifact_manifest": "2026-09-23-lead-006-fashion-main-aplus/manifest.json",
+  "outcome": {
+    "status": "internal_visual_qa_pass_at_delivery_resolution",
+    "client_satisfied": null,
+    "notes": "Native-resolution gate resolved. Final source-print composites and A+ layout visually checked against feedback and applicable fashion rubric. Customer acceptance remains unknown."
+  },
+  "reusable_lessons": [
+    "Trace embedded Excel/WPS images through relationships instead of reading cell text alone.",
+    "Separate product, length, pose and layout reference authority.",
+    "Prompt size request does not establish actual delivered native resolution.",
+    "Editable text PSD can be verified structurally while photography remains raster.",
+    "Preserve internal review evidence and unverified strict pose/print gates separately from client acceptance.",
+    "A general internal visual review missed the buyer priority: individual small flowers must remain recognizable when zoomed.",
+    "Explicit print closeups improve separability but do not enforce exact motif transfer.",
+    "Repeated generative texture edits can preserve the rejected surface and disturb better print; preserve candidates and report an open QA gate instead of declaring success.",
+    "Source-photo print mapping preserves discrete motifs better than repeated generative approximation, but requires explicit occlusion and edge QA.",
+    "Mapping full panel width to the shrinking silhouette at a curved hem stretches motifs; extrapolate panel boundaries through the hem and use a separate silhouette mask.",
+    "Separately report export dimensions, model base native dimensions and source texture dimensions.",
+    "Native-resolution regeneration can preserve the pose broadly while shifting garment edges enough to invalidate previous texture masks; rerun silhouette and occlusion QA after regenerating."
+  ],
+  "_schema_note": "Extends real-0.1 with checks, artifact hashes and source attribution. No to_brief.py conversion used; known class/rejection preservation limitations remain.",
+  "revision_deliveries": [
+    {
+      "date": "2026-09-24",
+      "version": "v2-review",
+      "status": "prepared_for_operator_review_with_open_quality_gates",
+      "tool": "built-in imagegen",
+      "generated_candidates": 7,
+      "underlying_model": "not_exposed_by_tool",
+      "selected_main": "main-v2-b",
+      "selected_aplus_plate": "aplus-v2-c",
+      "qa": {
+        "print_fidelity": "partial_improvement_not_passed",
+        "waist_styling": "revised_per_annotation_pending_client_confirmation",
+        "typography": "revised_script_serif_hierarchy",
+        "aplus_composition": "revised_foreground_crop_and_midground_seated_model",
+        "native_main_resolution": "1024x1536_higher_resolution_not_achieved",
+        "top_texture": "unwanted_wave_texture_persists_not_passed",
+        "desktop_dimensions": [
+          1464,
+          600
+        ],
+        "mobile_dimensions": [
+          600,
+          450
+        ],
+        "psd_text_layers": {
+          "desktop": 4,
+          "mobile": 5
+        },
+        "photoshop_edit_test": "not_performed",
+        "client_v2_acceptance": null
+      },
+      "manifest": "2026-09-23-lead-006-fashion-main-aplus/revisions/2026-09-24-v2/manifest.json",
+      "deliverables": [
+        {
+          "path": "2026-09-23-lead-006-fashion-main-aplus/revisions/2026-09-24-v2/deliverables/aplus-desktop-v2.png",
+          "bytes": 1361193,
+          "sha256": "897b3adb2b6c08ca36966da71c64bb087e9c3975e963bfdd5322a47ce15e9d19",
+          "dimensions": [
+            1464,
+            600
+          ]
+        },
+        {
+          "path": "2026-09-23-lead-006-fashion-main-aplus/revisions/2026-09-24-v2/deliverables/aplus-desktop-v2.psd",
+          "bytes": 5216553,
+          "sha256": "c5ed87ec3fa9b6491efe174205d9146bc55d2f5defcf9b8488c05eb8933cf6a4"
+        },
+        {
+          "path": "2026-09-23-lead-006-fashion-main-aplus/revisions/2026-09-24-v2/deliverables/aplus-mobile-v2.png",
+          "bytes": 262575,
+          "sha256": "3324aee4f915b1c312805ade0384f906f2aaedd8c4b9d8a8bb922f5a7ad8f980",
+          "dimensions": [
+            600,
+            450
+          ]
+        },
+        {
+          "path": "2026-09-23-lead-006-fashion-main-aplus/revisions/2026-09-24-v2/deliverables/aplus-mobile-v2.psd",
+          "bytes": 984164,
+          "sha256": "5c490137638bb47b4f42acc0bcec40ac444a7661b18dfeb8d9365a99a11d4494"
+        },
+        {
+          "path": "2026-09-23-lead-006-fashion-main-aplus/revisions/2026-09-24-v2/deliverables/main-v2.png",
+          "bytes": 1964693,
+          "sha256": "b40b5ed2048c36d05e8ccb898dff73dcb9ab96a129907d31837570fe20bfd42b",
+          "dimensions": [
+            1024,
+            1536
+          ]
+        },
+        {
+          "path": "2026-09-23-lead-006-fashion-main-aplus/revisions/2026-09-24-v2/deliverables/print-comparison.jpg",
+          "bytes": 179887,
+          "sha256": "c4287f88495eb2a1e47356c0118b7374368a98cd0cf61657f7609e54225b31bc",
+          "dimensions": [
+            1080,
+            620
+          ]
+        },
+        {
+          "path": "2026-09-23-lead-006-fashion-main-aplus/revisions/2026-09-24-v2/deliverables/prompts.txt",
+          "bytes": 8361,
+          "sha256": "344711cf94deaed102b06bb6ffa8c793fd85fc08968a7d84fc8f21523e076ffb"
+        },
+        {
+          "path": "2026-09-23-lead-006-fashion-main-aplus/revisions/2026-09-24-v2/deliverables/review-notes.md",
+          "bytes": 2427,
+          "sha256": "b530bdc6685219218fa0e169cc89db9d014d40abb05ce78d94938a8c27847f13"
+        },
+        {
+          "path": "2026-09-23-lead-006-fashion-main-aplus/revisions/2026-09-24-v2/deliverables/review-package.zip",
+          "bytes": 7936331,
+          "sha256": "3a37157a59d56bd2544511df3fb44c42d82f2dede94f91cd8abf655ecb65a813"
+        }
+      ],
+      "notes": "Print detail board reviewed visually. No upscale, pixel-exact transfer, fully passed QA or client acceptance claimed."
+    },
+    {
+      "date": "2026-09-24",
+      "version": "v3-local-review",
+      "status": "local_visual_revision_ready_native_main_resolution_open",
+      "method": "Local OpenCV/Pillow source-photo compositing on previous built-in imagegen plates; no new API generation performed",
+      "qa": {
+        "version": "v3-local-review",
+        "date": "2026-09-24",
+        "rubric": "resources/fashion-materials/axes.json v1.0",
+        "overall": "local_visual_revision_ready_native_main_resolution_open",
+        "client_acceptance": null,
+        "checks": [
+          {
+            "id": "feedback.print",
+            "status": "internal_visual_pass",
+            "evidence": "print-comparison.jpg; detail-qa.jpg; source map coordinates",
+            "scope": "Real photographed flower/leaf shapes transferred; no generative redraw in mapped panels. Placement follows a 2D warp and is not a claim of physically exact on-body print positioning."
+          },
+          {
+            "id": "feedback.hd",
+            "status": "partial",
+            "evidence": "2048x3072 main composite; original product photo 4480x6720",
+            "scope": "Print has source photo detail. Model base remains interpolated from 1024x1536; native high-resolution portrait generation not completed."
+          },
+          {
+            "id": "feedback.waist",
+            "status": "internal_visual_pass",
+            "evidence": "main full view and HAND / WAIST crop",
+            "scope": "Front tucked, elastic waist visible, original hand-on-waist/tote pose retained; client interpretation not yet confirmed."
+          },
+          {
+            "id": "feedback.typography",
+            "status": "internal_visual_pass",
+            "evidence": "desktop and mobile PNG; psd-checks.json",
+            "scope": "Script accent, larger serif headline, subtitle, gold label; no visible clipping. Text layers parsed. Photoshop edit/save not tested."
+          },
+          {
+            "id": "feedback.composition",
+            "status": "internal_visual_pass",
+            "evidence": "desktop 1464x600 and mobile 600x450 PNG",
+            "scope": "Large cropped foreground figure, smaller seated background figure, central text. Mobile uses one enlarged figure and separate text area."
+          },
+          {
+            "id": "garment.neckline_cuffs_pleat",
+            "status": "internal_visual_pass",
+            "evidence": "detail-qa.jpg and full views",
+            "scope": "Notched neck with narrow band, central pleat, plain full sleeves; smoothing-induced lost collar repaired."
+          },
+          {
+            "id": "garment.hem_length_fit",
+            "status": "internal_visual_pass",
+            "evidence": "HEMS crop and main full view",
+            "scope": "Full-length wide trousers, complete feet; front tuck intentionally hides top hem per client pose reference. Back construction not visible."
+          },
+          {
+            "id": "garment.fabric",
+            "status": "internal_visual_pass_with_limit",
+            "evidence": "main/A+ final and original top reference",
+            "scope": "Broad invented wave texture reduced; photographed fine grain applied locally. Not a physical weave-level reproduction; narrow inherited collar/sleeve details remain from base."
+          },
+          {
+            "id": "garment.colour",
+            "status": "internal_visual_pass",
+            "evidence": "main and A+ side-by-side against reference",
+            "scope": "Slate blue top and navy-white trousers consistent visually; no calibrated colour measurement claimed."
+          },
+          {
+            "id": "garment.hardware_closures_layers",
+            "status": "internal_visual_pass",
+            "evidence": "full views",
+            "scope": "No invented garment buttons, zip, belt, drawstring, logo or inner layer visible."
+          },
+          {
+            "id": "model.pose_proportion_hands_face_hair",
+            "status": "internal_visual_pass",
+            "evidence": "main/A+ full views and HAND crop",
+            "scope": "Natural weight shift and seated pose; no obvious extra digits/limbs; consistent model/hair; facial base detail limited by original resolution."
+          },
+          {
+            "id": "photography.lighting_temperature_framing",
+            "status": "internal_visual_pass",
+            "evidence": "main/A+ full views",
+            "scope": "White studio and deliberate warm-neutral lifestyle setting; shadows coherent visually, headroom retained; main face and feet fully in frame."
+          },
+          {
+            "id": "commerce.sku_local_edit_integrity",
+            "status": "internal_visual_pass",
+            "evidence": "detail-qa.jpg; desktop and mobile",
+            "scope": "Same outfit across outputs; corrected introduced pale edge pickup, aliasing, obscured collar and stretched hem mapping. Final seam/occlusion crops rechecked."
+          },
+          {
+            "id": "commerce.resolution_delivery",
+            "status": "partial",
+            "evidence": "PNG dimensions and PSD structural readback",
+            "scope": "A+ exact requested dimensions, main 2048x3072 composite. Native high-res main still open; no unconditional listing-ready declaration."
+          },
+          {
+            "id": "scope.front_back_video",
+            "status": "not_applicable",
+            "evidence": "Original scope: one main + one A+",
+            "scope": "Back views, extra colourways, full 24-image order and video continuity are outside this trial."
+          }
+        ],
+        "method": "Local OpenCV/Pillow source-photo compositing on previous built-in imagegen plates; no new API generation performed",
+        "api": "Not executed: automatic approval rejected upload; specific content/destination consent pending",
+        "psd_structure": {
+          "desktop_text_layers": 4,
+          "mobile_text_layers": 5,
+          "photoshop_edit_save_test": false
+        }
+      },
+      "new_generated_candidates": 0,
+      "manifest": "2026-09-23-lead-006-fashion-main-aplus/revisions/2026-09-24-v3/manifest.json",
+      "deliverables": [
+        {
+          "path": "2026-09-23-lead-006-fashion-main-aplus/revisions/2026-09-24-v3/deliverables/aplus-desktop-v3.png",
+          "bytes": 1326096,
+          "sha256": "4f98960d6efda526b27dc71a68ae86363b9e9c5e88367163c1ccead509bfb755",
+          "dimensions": [
+            1464,
+            600
+          ]
+        },
+        {
+          "path": "2026-09-23-lead-006-fashion-main-aplus/revisions/2026-09-24-v3/deliverables/aplus-desktop-v3.psd",
+          "bytes": 5204238,
+          "sha256": "2c0e8dfc9d69c1a1658a49017cccece9c9160900c3f5c78752be36376a5e2c4f"
+        },
+        {
+          "path": "2026-09-23-lead-006-fashion-main-aplus/revisions/2026-09-24-v3/deliverables/aplus-mobile-v3.png",
+          "bytes": 249320,
+          "sha256": "6c257d052e5e7d17255d590787c1c66251209c700ecf62d8e801f47ab5f81762",
+          "dimensions": [
+            600,
+            450
+          ]
+        },
+        {
+          "path": "2026-09-23-lead-006-fashion-main-aplus/revisions/2026-09-24-v3/deliverables/aplus-mobile-v3.psd",
+          "bytes": 982590,
+          "sha256": "34f60b8d2b312fd3c58c3fb783b6ee01e7f2a76e082bf2b0330011bf9146bd5d"
+        },
+        {
+          "path": "2026-09-23-lead-006-fashion-main-aplus/revisions/2026-09-24-v3/deliverables/delivery-manifest.json",
+          "bytes": 1717,
+          "sha256": "528abd9e64a6a8408c5287e0b8ce1337bfbb623433bf0792439e2211238ee681"
+        },
+        {
+          "path": "2026-09-23-lead-006-fashion-main-aplus/revisions/2026-09-24-v3/deliverables/detail-qa.jpg",
+          "bytes": 249481,
+          "sha256": "aed39c6ebf62973ce7b52a039dd2141d6cc2b6338a20b5bffc92a89d73e2bd46",
+          "dimensions": [
+            1000,
+            1000
+          ]
+        },
+        {
+          "path": "2026-09-23-lead-006-fashion-main-aplus/revisions/2026-09-24-v3/deliverables/main-v3.png",
+          "bytes": 4569847,
+          "sha256": "4972884dbad69089ca6ffc53fbf431580b3d8fd5d1f02044713c246668dba86e",
+          "dimensions": [
+            2048,
+            3072
+          ]
+        },
+        {
+          "path": "2026-09-23-lead-006-fashion-main-aplus/revisions/2026-09-24-v3/deliverables/method-prompts.txt",
+          "bytes": 9749,
+          "sha256": "dfc06f962366b6aaeeead15590434fe90644f09e46b13d461261f523ceb9f0e7"
+        },
+        {
+          "path": "2026-09-23-lead-006-fashion-main-aplus/revisions/2026-09-24-v3/deliverables/print-comparison.jpg",
+          "bytes": 487134,
+          "sha256": "228e600b68dd19f2c853a474e02ede03b9933429b18e35acacd6769f33660d98",
+          "dimensions": [
+            1350,
+            890
+          ]
+        },
+        {
+          "path": "2026-09-23-lead-006-fashion-main-aplus/revisions/2026-09-24-v3/deliverables/qa.json",
+          "bytes": 7714,
+          "sha256": "37cc1a0033d70f98904c38aeb559405ecb979e93ee5ba68478a6e8dcae554bd8"
+        },
+        {
+          "path": "2026-09-23-lead-006-fashion-main-aplus/revisions/2026-09-24-v3/deliverables/review-notes.md",
+          "bytes": 2411,
+          "sha256": "f91617b35b6f75f3716b9b84d8bb2ff4f275ee80ef2e575619d4df0cc2da2a4b"
+        },
+        {
+          "path": "2026-09-23-lead-006-fashion-main-aplus/revisions/2026-09-24-v3/deliverables/review-package.zip",
+          "bytes": 11193455,
+          "sha256": "81b5913bdc42ef4b52b0337bb67b848401f1237672a7746e0eb66eed039c3f9c"
+        }
+      ],
+      "client_acceptance": null
+    },
+    {
+      "date": "2026-09-24",
+      "version": "v4-native-hd",
+      "status": "internal_visual_qa_pass_at_delivery_resolution",
+      "method": "OpenAI Image API gpt-image-2 high quality: native 2048x3072 main and 2928x1200 A+ plates, followed by original product-photo print mapping and independent PSD text.",
+      "qa": {
+        "version": "v4-native-hd",
+        "date": "2026-09-24",
+        "rubric": "resources/fashion-materials/axes.json v1.0",
+        "overall": "internal_visual_qa_pass_at_delivery_resolution",
+        "client_acceptance": null,
+        "checks": [
+          {
+            "id": "feedback.print",
+            "status": "internal_visual_pass",
+            "evidence": "print-comparison.jpg; detail-qa.jpg; source map coordinates",
+            "scope": "Real photographed flower/leaf shapes transferred; no generative redraw in mapped panels. Placement follows a 2D warp and is not a claim of physically exact on-body print positioning."
+          },
+          {
+            "id": "feedback.hd",
+            "status": "internal_visual_pass",
+            "evidence": "Actual native API outputs 2048x3072 and 2928x1200; final detail-qa.jpg",
+            "scope": "Native base replaced interpolated portrait. Source photo contributes real print detail; no whole-image upscale used."
+          },
+          {
+            "id": "feedback.waist",
+            "status": "internal_visual_pass",
+            "evidence": "main full view and HAND / WAIST crop",
+            "scope": "Front tucked, elastic waist visible, original hand-on-waist/tote pose retained; client interpretation not yet confirmed."
+          },
+          {
+            "id": "feedback.typography",
+            "status": "internal_visual_pass",
+            "evidence": "desktop and mobile PNG; psd-checks.json",
+            "scope": "Script accent, larger serif headline, subtitle, gold label; no visible clipping. Text layers parsed. Photoshop edit/save not tested."
+          },
+          {
+            "id": "feedback.composition",
+            "status": "internal_visual_pass",
+            "evidence": "desktop 1464x600 and mobile 600x450 PNG",
+            "scope": "Large cropped foreground figure, smaller seated background figure, central text. Mobile uses one enlarged figure and separate text area."
+          },
+          {
+            "id": "garment.neckline_cuffs_pleat",
+            "status": "internal_visual_pass",
+            "evidence": "detail-qa.jpg and full views",
+            "scope": "Notched neck with narrow band, central pleat, plain full sleeves; smoothing-induced lost collar repaired."
+          },
+          {
+            "id": "garment.hem_length_fit",
+            "status": "internal_visual_pass",
+            "evidence": "HEMS crop and main full view",
+            "scope": "Full-length wide trousers, complete feet; front tuck intentionally hides top hem per client pose reference. Back construction not visible."
+          },
+          {
+            "id": "garment.fabric",
+            "status": "internal_visual_pass",
+            "evidence": "Native collar/jersey crop, both final frames and original product top",
+            "scope": "Regenerated tops match fine heather jersey appearance; broad decorative wave texture no longer present. Both frames rechecked together."
+          },
+          {
+            "id": "garment.colour",
+            "status": "internal_visual_pass",
+            "evidence": "main and A+ side-by-side against reference",
+            "scope": "Slate blue top and navy-white trousers consistent visually; no calibrated colour measurement claimed."
+          },
+          {
+            "id": "garment.hardware_closures_layers",
+            "status": "internal_visual_pass",
+            "evidence": "full views",
+            "scope": "No invented garment buttons, zip, belt, drawstring, logo or inner layer visible."
+          },
+          {
+            "id": "model.pose_proportion_hands_face_hair",
+            "status": "internal_visual_pass",
+            "evidence": "main/A+ full views and HAND crop",
+            "scope": "Relaxed full-length studio and seated lifestyle poses; visible finger articulation and consistent identity/hair reviewed at native dimensions; no obvious anatomy defects."
+          },
+          {
+            "id": "photography.lighting_temperature_framing",
+            "status": "internal_visual_pass",
+            "evidence": "main/A+ full views",
+            "scope": "White studio and deliberate warm-neutral lifestyle setting; shadows coherent visually, headroom retained; main face and feet fully in frame."
+          },
+          {
+            "id": "commerce.sku_local_edit_integrity",
+            "status": "internal_visual_pass",
+            "evidence": "detail-qa.jpg; desktop and mobile",
+            "scope": "New geometry rechecked: panels remapped, source edge stretching and A+ skin/sofa spill corrected. Same garment hue, construction and print source across frames."
+          },
+          {
+            "id": "commerce.resolution_delivery",
+            "status": "internal_visual_pass",
+            "evidence": "PNG headers, native API files and PSD structural readback",
+            "scope": "Main 2048x3072, A+ master 2928x1200, desktop 1464x600 and mobile 600x450. No photo upscaling. PSD text structure verified; Photoshop edit/save not exercised."
+          },
+          {
+            "id": "scope.front_back_video",
+            "status": "not_applicable",
+            "evidence": "Original scope: one main + one A+",
+            "scope": "Back views, extra colourways, full 24-image order and video continuity are outside this trial."
+          }
+        ],
+        "method": "OpenAI Image API gpt-image-2 high quality: native 2048x3072 main and 2928x1200 A+ plates, followed by original product-photo print mapping and independent PSD text.",
+        "api": "Both authorized requests completed; actual output dimensions verified.",
+        "limitations": [
+          "Internal visual review is distinct from client acceptance.",
+          "2D source-photo mapping preserves motif shapes but does not prove physically exact on-body placement or calibrated colour.",
+          "PSD text parsed successfully; Photoshop edit/save not tested.",
+          "Back views, other colourways and full 24-image order outside this trial."
+        ],
+        "psd_structure": {
+          "master_text_layers": 4,
+          "desktop_text_layers": 4,
+          "mobile_text_layers": 5,
+          "photoshop_edit_save_test": false
+        }
+      },
+      "new_api_generations": 2,
+      "model": "gpt-image-2",
+      "quality": "high",
+      "native_main_dimensions": [
+        2048,
+        3072
+      ],
+      "native_aplus_dimensions": [
+        2928,
+        1200
+      ],
+      "manifest": "2026-09-23-lead-006-fashion-main-aplus/revisions/2026-09-24-v4/manifest.json",
+      "deliverables": [
+        {
+          "path": "2026-09-23-lead-006-fashion-main-aplus/revisions/2026-09-24-v4/deliverables/aplus-master-v4.png",
+          "bytes": 5063984,
+          "sha256": "d003eec52fe66a3429a3275797548d1816e6df2f74fb3597cd38d50a0ffca479",
+          "dimensions": [
+            2928,
+            1200
+          ]
+        },
+        {
+          "path": "2026-09-23-lead-006-fashion-main-aplus/revisions/2026-09-24-v4/deliverables/aplus-master-v4.psd",
+          "bytes": 21139906,
+          "sha256": "537f391f783aa031307d5daae785f368b869422a07b97f8d4907879e9376d1ec"
+        },
+        {
+          "path": "2026-09-23-lead-006-fashion-main-aplus/revisions/2026-09-24-v4/deliverables/aplus-mobile-v4.png",
+          "bytes": 275203,
+          "sha256": "6546c9199839c5eb0d7e464dc78575c90fe99848b1d548a8c1d591784a58d94e",
+          "dimensions": [
+            600,
+            450
+          ]
+        },
+        {
+          "path": "2026-09-23-lead-006-fashion-main-aplus/revisions/2026-09-24-v4/deliverables/aplus-mobile-v4.psd",
+          "bytes": 994200,
+          "sha256": "c88d99e6b69a9e13730dbaae78fadd2d22bacc6769c34d05ccf4cac00e014ff4"
+        },
+        {
+          "path": "2026-09-23-lead-006-fashion-main-aplus/revisions/2026-09-24-v4/deliverables/aplus-v4.png",
+          "bytes": 1392774,
+          "sha256": "920e4229651840815d3129e1ea8554b8e35db10ae173161928918f7f8b829aba",
+          "dimensions": [
+            1464,
+            600
+          ]
+        },
+        {
+          "path": "2026-09-23-lead-006-fashion-main-aplus/revisions/2026-09-24-v4/deliverables/aplus-v4.psd",
+          "bytes": 5294391,
+          "sha256": "6d7e2ddab359a1ffe6c2bf57769b21c58a56ec84170a45779a9b67172370b721"
+        },
+        {
+          "path": "2026-09-23-lead-006-fashion-main-aplus/revisions/2026-09-24-v4/deliverables/detail-qa.jpg",
+          "bytes": 529724,
+          "sha256": "53289029ab3a6916eda356303e568f9a27152f568ee8418354282472775e8531",
+          "dimensions": [
+            1300,
+            1330
+          ]
+        },
+        {
+          "path": "2026-09-23-lead-006-fashion-main-aplus/revisions/2026-09-24-v4/deliverables/main-v4.png",
+          "bytes": 6705428,
+          "sha256": "6d3297f18338f885d374d9db8e13146ca44d5921c60c83c69361847640374386",
+          "dimensions": [
+            2048,
+            3072
+          ]
+        },
+        {
+          "path": "2026-09-23-lead-006-fashion-main-aplus/revisions/2026-09-24-v4/deliverables/manifest.json",
+          "bytes": 2084,
+          "sha256": "6d1dcacdfafd5be23a9dd729e1316a0fa0e46a2c140fdcef107129b9545176db"
+        },
+        {
+          "path": "2026-09-23-lead-006-fashion-main-aplus/revisions/2026-09-24-v4/deliverables/print-comparison.jpg",
+          "bytes": 491790,
+          "sha256": "71f45228752f5c1090413183a4733badaf562066c18766f0538e2d098b0d1142",
+          "dimensions": [
+            1350,
+            900
+          ]
+        },
+        {
+          "path": "2026-09-23-lead-006-fashion-main-aplus/revisions/2026-09-24-v4/deliverables/qa.json",
+          "bytes": 9427,
+          "sha256": "26301ab38c2f11f2fadd85499198cab51f68c0cc771f1925026aa05097090e26"
+        },
+        {
+          "path": "2026-09-23-lead-006-fashion-main-aplus/revisions/2026-09-24-v4/deliverables/v4-delivery.zip",
+          "bytes": 33636584,
+          "sha256": "db498e5ebfa82cacb5f03565ffe68f1d3154bbc2ff89920242729d9ab877316a"
+        },
+        {
+          "path": "2026-09-23-lead-006-fashion-main-aplus/revisions/2026-09-24-v4/deliverables/本轮修改与QA.md",
+          "bytes": 2380,
+          "sha256": "56070c4d752675a9546308fc65bc2d700045b3964c170560c48e8a402613b609"
+        },
+        {
+          "path": "2026-09-23-lead-006-fashion-main-aplus/revisions/2026-09-24-v4/deliverables/生成提示词与制作方法.txt",
+          "bytes": 2450,
+          "sha256": "c1ec2d0ef192ee3cf829b808652c3bd559d516d1ffb74aedfecc855b826457af"
+        }
+      ],
+      "client_acceptance": null
+    }
+  ]
+}

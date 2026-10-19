@@ -1,0 +1,5 @@
+给了模特和人台图换衣 正面和背面2张图
+
+注意衣服和模特 不同角度的效果，服装的材质。另外 我们有QA rubrics for fashion ai that you can build QA gates, iterate until it passes the gates.
+
+

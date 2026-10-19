@@ -1,0 +1,257 @@
+{
+ "_comment": "Fashion Ecommerce Visual QA v1 — plus the five-axis generation model it checks. Every rubric item below was earned: it is a defect a real buyer or a real internal review actually caught, on a real apparel job. Nothing is here because it sounded like a good check. `evidence` on each item says how it was found and how many separate feedback rounds it survived.",
+ "version": "1.0",
+ "supersedes": "0.1 (2026-09-21) — that version documented generation axes only. The QA rubric is now the centrepiece; the axes describe how a frame is built, the rubric describes how it is judged.",
+ "updated": "2026-09-21",
+ "scope": "on-model apparel imagery for e-commerce listings. Video items are marked.",
+
+ "why_this_exists": {
+  "claim": "The most valuable thing to come out of the apparel work is not a delivered image. It is that one womenswear buyer, over seven rounds of detailed feedback, defined what fashion production QA actually is.",
+  "consequence": "Feedback stops being 'fix the image' and becomes feedback → rubric → evaluation → pipeline modification. A defect that is only fixed is paid for once and learned from never.",
+  "what_a_volume_buyer_asks": "not 'can you make a beautiful image' but 'can you produce listing-ready images at batch, reliably'. This rubric is the difference between answering those two questions."
+ },
+
+ "headline_finding": {
+  "_comment": "Counting which defect classes survived the most rounds is itself the result. Two classes dominate, and neither is what a demo would optimise for.",
+  "colour_consistency": {"rounds_it_survived": 4, "note": "colour temperature between frames, garment hue under changed lighting, and colour continuity across a local edit. The single most persistent class."},
+  "one_structural_garment_detail": {"rounds_it_survived": 3, "note": "a small side-seam gather on the hem band. Took three rounds — presence, then shape, then position — and was only settled when the buyer's own detail photograph was fed directly as a reference."},
+  "lesson": "Both are consistency failures, not beauty failures. A single frame can pass every aesthetic judgement and still fail the set."
+ },
+
+ "qa_rubric": {
+
+  "garment_fidelity": {
+   "_priority": "The buyer ranked 款式不还原 / 货不对版 as 重中之重, above everything else. Fidelity outranks attractiveness and it is not close.",
+   "items": {
+    "领口 neckline / collar": {
+     "check": "collar type and how it sits — a turn-down collar folds down and lies flat; a stand-up band does not fold",
+     "observed_failures": ["a turn-down polo collar rendered as a stand-up mock/mandarin band across the upper back"],
+     "evidence": "buyer feedback, round 3",
+     "note": "hair had to be swept forward so the back collar was exposed at all — the frame must show the detail under review"
+    },
+    "袖口 cuffs": {
+     "check": "contrast bands, ribbing, closure present and correct",
+     "observed_failures": ["named in the pre-generation extraction field list"],
+     "evidence": "extraction spec"
+    },
+    "下摆 hem / 衣长 length": {
+     "check": "hem shape and garment length; arched vs horizontal hemlines are a common silent swap",
+     "observed_failures": ["hemline rendered nearly horizontal when the garment's is strongly arched", "garment length wrong outright", "a pointed buttoned hem tab flattened into a plain straight ribbed hem", "hem artifacts at full resolution"],
+     "evidence": "buyer feedback rounds 3 and 7; and a separate garment-on-model job where the tab was absent in three consecutive takes"
+    },
+    "褶皱 gathers / drape": {
+     "check": "gathers must match in PRESENCE, SHAPE and POSITION — all three are separately wrong-able",
+     "observed_failures": ["gathers missing", "rendered as a long vertical ruched column instead of a short horizontal cinch on the hem band", "spread across the whole lower back instead of small tight knots at the two side seams", "hallucinated hardware — drawstring ties and a belt — invented out of the gather language"],
+     "evidence": "buyer feedback rounds 1, 2 and 3 — ⭐ the most rounds any single detail took",
+     "what_finally_worked": "feeding the buyer's own close-up detail photograph directly as a second image. The detail was ~200px inside a 4000px-wide flatlay and did not survive downsampling of the full frame.",
+     "mechanism_worth_keeping": "the hem band is knitted straight and reads curved on the body because the gathers lift it at the seams"
+    },
+    "图案 print / pattern": {
+     "check": "print layout and placement across front, back and side",
+     "observed_failures": ["a large flower appeared inside a torso crop that had none", "a grey artifact introduced into a printed flower"],
+     "evidence": "internal QA on an apparel image test, at native resolution"
+    },
+    "材质 fabric / texture": {
+     "check": "weave and knit direction continuous, especially across any composited region",
+     "observed_failures": ["vertical knit texture failed to line up above and below a locally-edited waist", "garment texture mismatch reported by the client on a video job"],
+     "evidence": "buyer feedback round 8; client feedback on a separate video test"
+    },
+    "色差 colour deviation": {
+     "check": "garment hue holds across frames and under lighting changes. Brightness may move; HUE may not.",
+     "observed_failures": ["front and back frames too different in colour", "colour deviation above and below a local edit", "garment colour shifting with illumination"],
+     "evidence": "buyer feedback rounds 5 and 8",
+     "buyer_wording_worth_keeping": "lighting will make a garment brighter, but the hue must not change much"
+    },
+    "logo / hardware": {
+     "check": "no invented hardware, no third-party mark. Both directions fail.",
+     "observed_failures": ["ties and a belt hallucinated where the garment has none"],
+     "evidence": "buyer feedback round 3",
+     "cross_reference": "clearance.md — a template was rejected for a visible third-party logo on the garment"
+    },
+    "closures / countable details": {
+     "check": "count them. Buttons, buckles, visible seams.",
+     "observed_failures": ["buttons degrading under zoom", "button count changing between takes"],
+     "evidence": "buyer feedback round 3; a separate job where nine buttons rendered as seven",
+     "buyer_criterion": "⭐ it need not be pixel-identical, but it must not fall apart when zoomed to a reasonable degree — a ZOOM-ROBUSTNESS criterion, distinct from correctness at thumbnail size",
+     "technique_that_worked": "a targeted pass — crop the chest, re-render only that, composite back with a feathered paste — after whole-frame re-renders kept disturbing already-accepted areas"
+    },
+    "inner layer / layering": {
+     "check": "no inner garment from the reference survives into the output",
+     "observed_failures": ["the reference model's camisole carried through; the placket read open and the product looked worn over underwear — the take was unusable, not 'close'"],
+     "evidence": "a garment-on-model job, the most common single cause of discarded takes there",
+     "fix": "upstream. Choose references whose own top is a single layer, or shoot on a dress form. Prompt negatives alone are unreliable."
+    },
+    "silhouette / fit": {
+     "check": "the product's own fit, not the reference garment's",
+     "observed_failures": ["a relaxed boxy garment returning fitted, because the reference model wore a fitted one"],
+     "evidence": "a garment-on-model job; named in the tool's prompt explicitly rather than left to inference",
+     "why_expensive": "it changes the two measurements a sourcing buyer checks, and the image looks good, so nobody flags it"
+    }
+   }
+  },
+
+  "model": {
+   "items": {
+    "body proportion": {
+     "check": "leg and torso proportion, especially in back views; waistband height affects it directly",
+     "observed_failures": ["the back view of the trousers read short and the proportion looked worse than the front"],
+     "evidence": "buyer feedback round 8",
+     "fix_applied": "raised the rear waistband and lengthened the lower hems",
+     "note": "the buyer's vocabulary for this is a 55/45 body-proportion split. ⚠️ Numeric proportion work belongs in code after the model, not in the prompt."
+    },
+    "pose": {
+     "check": "relaxed, and different across the set",
+     "observed_failures": ["arms straight at the sides, feet parallel, blank expression", "poses too similar across a set"],
+     "evidence": "the buyer's written rejection standard, declared before any work was shown",
+     "accepted_vocabulary": ["walking", "hand to hair", "leaning", "weight on one leg", "ankles crossed", "glance off-lens"],
+     "note": "the pose must also EXPOSE the detail under review — a back pose was rebuilt square-on with the bag held away from the hip so both side seams sat unobstructed"
+    },
+    "hands": {"check": "count and articulation", "observed_failures": ["extra or misplaced limbs named as a rejection class in a video brief"], "evidence": "an apparel video brief's acceptance criteria"},
+    "face": {
+     "check": "skin reads as skin — texture present, not plastic",
+     "observed_failures": ["oily facial highlights, raised twice", "over-smoothed / obvious AI texture", "identity not resembling the target", "heavy plastic appearance on a video job", "the client's own summary of a video: it reads fake"],
+     "evidence": "buyer feedback rounds 5 and 7; the buyer's written standard; confirmed negative feedback on two further jobs",
+     "buyer_wording_worth_keeping": "don't make it too smooth — add slight texture so it reads as a real person",
+     "⛔ likeness": "if a pose or likeness reference was a photograph of a real person, the output carries that face. Legal, not quality. Confirm the reference was synthetic before anything goes external."
+    },
+    "hair": {
+     "check": "styling constant across the set, and not obscuring the detail under review",
+     "observed_failures": ["hair down and loose in one frame of six while the rest had an updo — inherited silently from that frame's pose reference"],
+     "evidence": "a garment-on-model job",
+     "note": "⭐ the frame that broke that set passed every garment check. Hair is the canonical case of the non-garment layer travelling with the pose reference."
+    }
+   }
+  },
+
+  "photography": {
+   "items": {
+    "lighting": {
+     "check": "light on the subject agrees with light in the scene",
+     "observed_failures": ["person and background lighting disagreed and the composite read false"],
+     "evidence": "confirmed client feedback on an apparel image test"
+    },
+    "color temperature": {
+     "check": "one temperature across a set, or matched sets by construction",
+     "observed_failures": ["two studio frames came back one cool and one warm, inconsistent with the front", "a back frame's backdrop and garment temperature diverged from its front companion"],
+     "evidence": "buyer feedback rounds 2 and 6 — the class that recurred most",
+     "⭐ what_finally_worked": "render on a NEUTRAL seamless, then derive the warm and cool versions by one identical channel transform. The pair then matches by construction rather than by luck. Deliver both sets and let the buyer choose."
+    },
+    "camera angle / framing": {
+     "check": "framing holds for the whole frame or clip; nothing important leaves the frame",
+     "observed_failures": ["VIDEO: a push-in drifted to knee height by ~7s", "VIDEO: feet cropped at the end of a clip"],
+     "evidence": "internal rejections on a video job",
+     "note": "the full-length front frame is the one a buyer judges length and ease from — it must actually be full length"
+    },
+    "background consistency": {
+     "check": "backgrounds differ across a set deliberately, and match where they should",
+     "observed_failures": ["identical or near-identical backgrounds across a set"],
+     "evidence": "the buyer's written rejection standard",
+     "rule": "a different angle, light and prop placement in one location counts as different. The same frame twice does not.",
+     "accepted": "environmental outdoor framing where architecture carries 30-45% of the frame; a bright light-neutral seamless for studio rather than a warm greige"
+    },
+    "front/back consistency": {
+     "check": "the front and back frames must read as one shoot of one garment",
+     "observed_failures": ["front and back differed too much in colour and the garment did not read as the same product", "a corrected front was combined with an unrelated lower-resolution back"],
+     "evidence": "buyer feedback rounds 5 and 6",
+     "⚠️ process_trap": "this failed once not from generation but from ASSEMBLY — pairing a good front with a stale back. Rebuild the pair together."
+    }
+   }
+  },
+
+  "commerce": {
+   "items": {
+    "主图 / required frames": {
+     "check": "the set answers the questions a listing must answer — front, back, full-length for length and ease, three-quarter for side-visible structure, one lifestyle",
+     "failure": "two frames answering the same question means the set is short by one"
+    },
+    "正背面 front and back": {
+     "check": "both present, matched, and each showing what only it can show",
+     "note": "the back frame carried the most defects across this job by a wide margin, and it is the frame most easily deprioritised"
+    },
+    "SKU consistency": {
+     "check": "one garment reads as one garment across every frame and every SKU variant",
+     "observed_failures": ["garment product inconsistent between frames"],
+     "evidence": "buyer feedback round 5"
+    },
+    "可上架程度 listing-readiness": {
+     "check": "delivered at the agreed resolution and aspect ratio, retouched, ready to upload without further work",
+     "observed_failures": ["a revision delivered at ~1086x1448 when native 4K was the standard, and reintroduced concealed details — failed internal review and was superseded"],
+     "evidence": "internal review, round 5",
+     "⭐ verify_at_delivery_resolution": "the final high-resolution pass is a GENERATION, not a resize. It can add a design feature that does not exist — a medium crop came back with an exposed leg where the preview showed no slit. Approve at preview if you like; verify the garment at delivery resolution."
+    },
+    "accessory persistence": {
+     "check": "VIDEO — accessories present for the whole clip",
+     "observed_failures": ["a bag disappeared ~2s into a clip; in the next take it was gone by ~3s"],
+     "evidence": "internal rejections on a video job"
+    },
+    "local-edit integrity": {
+     "check": "after any localised repair, colour and texture must be continuous across the seam",
+     "observed_failures": ["colour deviation and mismatched knit texture above and below a repaired waist, across five images"],
+     "evidence": "buyer feedback round 8",
+     "note": "⚠️ this defect class is CREATED by the fix for another one. Targeted re-rendering avoids disturbing accepted areas, and introduces a seam. Check the seam every time."
+    }
+   }
+  }
+ },
+
+ "the_loop": {
+  "_comment": "The discipline the rubric exists to support.",
+  "steps": ["feedback", "rubric", "evaluation", "pipeline modification"],
+  "anti_pattern": "feedback → fix the image. The defect is paid for once and learned from never.",
+  "worked_examples": [
+   "a request to 'understand distinct features' became a directed reference-reading pass over 纽扣 / 领口 / 面料 / 袖口 / 侧面 / 裤子纽扣 / 版型, run BEFORE prompting, with its ranked output wired back into every generation prompt as a verified-detail checklist",
+   "a colour-temperature complaint became a construction change — neutral render plus one channel transform — rather than a re-roll",
+   "a repeated detail miss became an input change: feed the buyer's own detail photograph as a second image, because the detail did not survive downsampling"
+  ],
+  "invariant_discipline": "when a fix is scoped to one frame, leave the others byte-identical. On one round the other four delivered frames were untouched on purpose; on another, a known-wrong description was deliberately NOT corrected mid-set because changing it would have pulled a regenerated frame away from four already accepted."
+ },
+
+ "acceptance_checks": {
+  "measure_by_ratio_never_by_pixels": {
+   "length": "(hem_y - shoulder_y) / (hip_y - shoulder_y)",
+   "width_at_bust": "garment_width_at_bust / body_width_at_bust",
+   "rule": "both against pose landmarks. Ratios survive crop and camera distance; pixel measurements do not."
+  },
+  "never_measure_output_against_source": "A garment on a dress form and a garment on a person share no landmark, no scale and no pose. Any proportion computed between them measures the dress form.",
+  "get_the_threshold_first": "If a buyer names a measured acceptance criterion, obtain the number before generating. A threshold invented from the images measures nothing.",
+  "count_discrete_details": "Counting beats measuring for anything discrete.",
+  "zoom_robustness": "Detail must survive reasonable magnification, not merely read correctly at thumbnail size.",
+  "verify_at_delivery_resolution": "See commerce.可上架程度."
+ },
+
+ "buyer_rejection_taxonomy": {
+  "_comment": "Seven classes from a womenswear label's own AI-imaging standard, written down BEFORE any work was shown — the one case on file where the preference model could have been populated at moment one. The ordering is the finding.",
+  "classes": [
+   {"rank": 1, "zh": "款式不还原 / 货不对版", "en": "the garment is not the garment", "buyer_weight": "marked 重中之重", "rubric_section": "garment_fidelity"},
+   {"rank": 2, "zh": "姿势呆板", "en": "stiff posing", "rubric_section": "model.pose"},
+   {"rank": 3, "zh": "脸和头发油、磨皮严重、AI痕迹严重", "en": "oily face and hair, over-smoothed, obvious AI", "rubric_section": "model.face"},
+   {"rank": 4, "zh": "头大 / 显胖 / 身材55分", "en": "head too large, reads heavy, poor proportion", "rubric_section": "model.body proportion"},
+   {"rank": 5, "zh": "色差", "en": "uneven skin tone, and drift between studio and outdoor", "rubric_section": "photography.color temperature"},
+   {"rank": 6, "zh": "季节搭配分明", "en": "season mismatch in styling", "rubric_section": "generation_axes.decorations_styling"},
+   {"rank": 7, "zh": "图片过于相似", "en": "images too similar", "rubric_section": "photography.background consistency"}
+  ]
+ },
+
+ "generation_axes": {
+  "_comment": "How a frame is BUILT. The rubric above is how it is JUDGED. Kept from v0.1.",
+  "governing_rule": {
+   "statement": "The garment reference owns every clothing property; the model reference owns pose, framing, lighting, background and body type, and NOTHING about the clothing.",
+   "source": "design-agent-v0/tools/model-swap — the tool's thesis, fixed from its first commit",
+   "corollary": "A pose reference silently carries hair, jewellery, sleeve break, shoe and nail colour. Unless an axis owns them, nothing does."
+  },
+  "axes": {
+   "garment": {"owns": "every clothing property", "extraction_fields": ["纽扣", "领口", "面料", "袖口", "侧面", "裤子纽扣", "版型"], "spec_shape": ["type", "fit", "length", "bust", "button_count", "button_colour", "cuffs", "hem", "must_preserve[]"], "worked_example": "design-agent-v0/tools/model-swap/spec.example.json"},
+   "model_appearance": {"owns": "face, hair colour and structure, complexion, body type", "reference_shape": "front, left and right three-quarter headshots plus one close portrait — headshots only, so no body proportion is implied"},
+   "pose_expression": {"owns": "pose, framing, crop, gaze", "rule": "one distinct reference per take, and record which reference fed which output"},
+   "setting_lighting": {"owns": "background, scene, light quality and direction", "treatments": ["studio_product", "flat_lay", "editorial_luxe", "street", "lifestyle_cozy", "board", "on_model"], "source": "derived from template-fashion-ecommerce family naming — see nano-templates.json"},
+   "decorations_styling": {"owns": "hair styling, jewellery, watch, shoes, bag, nails, sleeve break", "why_separate": "it travels silently with the pose reference; see model.hair"}
+  }
+ },
+
+ "provenance_rules": {
+  "⛔ no client or lead imagery": "Every apparel job behind this rubric is either customer_data or an inbound RFQ that never engaged, and in every case the garments are someone else's products. Findings only.",
+  "⛔ never copy a string out of a source record": "Those records carry garment style numbers printed on hangtags, archive filenames and counterparty-named directories. A style number re-identifies a brand that was deliberately redacted. Paraphrase; never paste.",
+  "⛔ no success-rate or delivered-outcome claim": "One job is qualified-positive and still in revision; two carry explicit negative client verdicts. This is a method rubric, not a track record.",
+  "counterparties are unnamed here on purpose": "Sources are described by role. This applies to the large prospect named in the source discussion as well — it is not written down here."
+ }
+}

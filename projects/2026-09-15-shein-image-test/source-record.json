@@ -1,0 +1,1497 @@
+{
+  "schema_version": "real-0.1",
+  "project_id": "2026-09-15-lead-005-fashion-ecommerce-test",
+  "client_id": "lead-005",
+  "category": "fashion_ecommerce_test",
+  "primary_intent": "generate",
+  "provenance": {
+    "kind": "inbound_rfq_not_engaged",
+    "customer_data": false,
+    "redacted": true,
+    "captured_by": "assistant at operator request",
+    "commission_status": "unconfirmed",
+    "classification_provisional": true,
+    "notes": "External image test described by operator as a client ask; no explicit commission/engagement confirmation in available conversation. Conservatively use lead class, not a claim that engagement was affirmatively declined. Operator asked about commission status, exact wording and existing identity during capture; no answer available at write time.",
+    "redaction_note": "Client/project labels, named prior case, absolute paths and branded archive names omitted from committed text. Private asset directory mapping remains in ignored local key. Brazil, specifications and garment details retained because they define the work. No monetary figures or contract/contact information are included. 2026-09-18 feedback contains no client name, contact or monetary figure and is retained as relayed, including lowercase a."
+  },
+  "initial_query": "巴西AI出图\\\n出图规格：3:4比例，4K分辨率（3584×4800），含精修可直接上架。",
+  "initial_query_channel": "operator relay in task conversation; original channel unknown",
+  "initial_query_verbatim": "unconfirmed",
+  "inputs": [
+    {
+      "id": "A-garment",
+      "kind": "reference_image",
+      "role": "garment",
+      "provided": true,
+      "note": "Front, back and side determine construction and print layout."
+    },
+    {
+      "id": "A-identity",
+      "kind": "reference_image",
+      "role": "identity",
+      "provided": true,
+      "note": "Portrait determines model identity."
+    },
+    {
+      "id": "A-pose",
+      "kind": "reference_image",
+      "role": "pose",
+      "provided": true,
+      "note": "Five pose/crop references per style."
+    },
+    {
+      "id": "A-styling",
+      "kind": "reference_image",
+      "role": "styling",
+      "provided": true,
+      "note": "Accessory/clothing presentation reference, not identity authority."
+    },
+    {
+      "id": "A-scene",
+      "kind": "reference_image",
+      "role": "scene",
+      "provided": true,
+      "note": "Outdoor background and light references."
+    },
+    {
+      "id": "B-garment",
+      "kind": "reference_image",
+      "role": "garment",
+      "provided": true,
+      "note": "Front, back and side determine construction and print layout."
+    },
+    {
+      "id": "B-identity",
+      "kind": "reference_image",
+      "role": "identity",
+      "provided": true,
+      "note": "Portrait determines model identity."
+    },
+    {
+      "id": "B-pose",
+      "kind": "reference_image",
+      "role": "pose",
+      "provided": true,
+      "note": "Five pose/crop references per style."
+    },
+    {
+      "id": "B-styling",
+      "kind": "reference_image",
+      "role": "styling",
+      "provided": true,
+      "note": "Accessory/clothing presentation reference, not identity authority."
+    },
+    {
+      "id": "B-scene",
+      "kind": "reference_image",
+      "role": "scene",
+      "provided": true,
+      "note": "Outdoor background and light references."
+    }
+  ],
+  "constraints": {
+    "hard": [
+      "Two styles, five views each, ten final images (operator production scope).",
+      "Brief specifies 3:4 and explicit 3584×4800, refined and listing-ready.",
+      "Operator subsequently requires Gemini native 4K; no interpolated enlargement labeled native.",
+      "Preserve garment construction, major print count/order, model identity, shot crop and styling."
+    ],
+    "soft": [
+      "Photographic outdoor lighting, natural skin and thin smooth printed fabric."
+    ],
+    "negative": [
+      "No invented garment panels, motifs or extra accessories.",
+      "No exposed slit introduced into a crop that previously showed continuous skirt.",
+      "No client-acceptance claim from internal QA alone."
+    ]
+  },
+  "alternatives": [
+    {
+      "id": "preview:A01-v2",
+      "description": "A01 preview candidate",
+      "shown_to_client": null,
+      "made_but_not_shown": null,
+      "visibility_note": "Client exposure not evidenced; final selected sets were delivered to operator. Internal candidates were not separately delivered as client options.",
+      "selected_by_internal_pipeline": false,
+      "artifact": {
+        "local_asset_key": "project-media",
+        "relative_path": "work/round2/A01-v2.png",
+        "sha256": "6a9cd8b8a66fa0ed60d65cf790f58084bcc96940fbde247456b4f4567ab3ccd1"
+      },
+      "internal_disposition": "superseded; individual rationale not fully recoverable"
+    },
+    {
+      "id": "preview:A01-v3",
+      "description": "A01 preview candidate",
+      "shown_to_client": null,
+      "made_but_not_shown": null,
+      "visibility_note": "Client exposure not evidenced; final selected sets were delivered to operator. Internal candidates were not separately delivered as client options.",
+      "selected_by_internal_pipeline": true,
+      "artifact": {
+        "local_asset_key": "project-media",
+        "relative_path": "work/round2/A01-v3.png",
+        "sha256": "f71920eb75144d555ca734501ed957d739a43eed0e5f2aa49ba1ad3c4234aa1c"
+      },
+      "internal_disposition": "selected"
+    },
+    {
+      "id": "preview:A02-v2",
+      "description": "A02 preview candidate",
+      "shown_to_client": null,
+      "made_but_not_shown": null,
+      "visibility_note": "Client exposure not evidenced; final selected sets were delivered to operator. Internal candidates were not separately delivered as client options.",
+      "selected_by_internal_pipeline": false,
+      "artifact": {
+        "local_asset_key": "project-media",
+        "relative_path": "work/round2/A02-v2.png",
+        "sha256": "68a064a85aa16034f0076077e57611b9104ad4d59a4ce8889075ac80d7cecd8f"
+      },
+      "internal_disposition": "superseded; individual rationale not fully recoverable"
+    },
+    {
+      "id": "preview:A02-v3",
+      "description": "A02 preview candidate",
+      "shown_to_client": null,
+      "made_but_not_shown": null,
+      "visibility_note": "Client exposure not evidenced; final selected sets were delivered to operator. Internal candidates were not separately delivered as client options.",
+      "selected_by_internal_pipeline": true,
+      "artifact": {
+        "local_asset_key": "project-media",
+        "relative_path": "work/round2/A02-v3.png",
+        "sha256": "709c17d20a6f6de8f87fa40fe143e32960ba1ce04417772a5040ecf4e5e1ab94"
+      },
+      "internal_disposition": "selected"
+    },
+    {
+      "id": "preview:A03-v2",
+      "description": "A03 preview candidate",
+      "shown_to_client": null,
+      "made_but_not_shown": null,
+      "visibility_note": "Client exposure not evidenced; final selected sets were delivered to operator. Internal candidates were not separately delivered as client options.",
+      "selected_by_internal_pipeline": false,
+      "artifact": {
+        "local_asset_key": "project-media",
+        "relative_path": "work/round2/A03-v2.png",
+        "sha256": "b1394ba8d350e27cf1bccc0311383f34b089611650851269caeb8eededd8e349"
+      },
+      "internal_disposition": "superseded; individual rationale not fully recoverable"
+    },
+    {
+      "id": "preview:A03-v3",
+      "description": "A03 preview candidate",
+      "shown_to_client": null,
+      "made_but_not_shown": null,
+      "visibility_note": "Client exposure not evidenced; final selected sets were delivered to operator. Internal candidates were not separately delivered as client options.",
+      "selected_by_internal_pipeline": false,
+      "artifact": {
+        "local_asset_key": "project-media",
+        "relative_path": "work/round2/A03-v3.png",
+        "sha256": "7c9b09289508d36c03f65e1d3b4fcbfd02cb415743b61a783605a47136a56785"
+      },
+      "internal_disposition": "superseded; individual rationale not fully recoverable"
+    },
+    {
+      "id": "preview:A03-v4",
+      "description": "A03 preview candidate",
+      "shown_to_client": null,
+      "made_but_not_shown": null,
+      "visibility_note": "Client exposure not evidenced; final selected sets were delivered to operator. Internal candidates were not separately delivered as client options.",
+      "selected_by_internal_pipeline": false,
+      "artifact": {
+        "local_asset_key": "project-media",
+        "relative_path": "work/round2/A03-v4.png",
+        "sha256": "0003ae32dc3d068d6aac7bb5fbe47b077a9895e31c59c58311b22ebb757a9db3"
+      },
+      "internal_disposition": "superseded; individual rationale not fully recoverable"
+    },
+    {
+      "id": "preview:A03-v5",
+      "description": "A03 preview candidate",
+      "shown_to_client": null,
+      "made_but_not_shown": null,
+      "visibility_note": "Client exposure not evidenced; final selected sets were delivered to operator. Internal candidates were not separately delivered as client options.",
+      "selected_by_internal_pipeline": true,
+      "artifact": {
+        "local_asset_key": "project-media",
+        "relative_path": "work/round2/A03-v5.png",
+        "sha256": "c91f59cff8401e2acefbca20e30748f8f0a6419d363cd79717d94adb744d85f4"
+      },
+      "internal_disposition": "selected"
+    },
+    {
+      "id": "preview:A03-waist-v3",
+      "description": "A03 preview candidate",
+      "shown_to_client": null,
+      "made_but_not_shown": null,
+      "visibility_note": "Client exposure not evidenced; final selected sets were delivered to operator. Internal candidates were not separately delivered as client options.",
+      "selected_by_internal_pipeline": false,
+      "artifact": {
+        "local_asset_key": "project-media",
+        "relative_path": "work/round2/A03-waist-v3.png",
+        "sha256": "c8ac748f9dea6eb1c53bae13333dee0a8e50784f41f8ac50b98c9be7307ab001"
+      },
+      "internal_disposition": "superseded; individual rationale not fully recoverable"
+    },
+    {
+      "id": "preview:A03-waist-v4",
+      "description": "A03 preview candidate",
+      "shown_to_client": null,
+      "made_but_not_shown": null,
+      "visibility_note": "Client exposure not evidenced; final selected sets were delivered to operator. Internal candidates were not separately delivered as client options.",
+      "selected_by_internal_pipeline": false,
+      "artifact": {
+        "local_asset_key": "project-media",
+        "relative_path": "work/round2/A03-waist-v4.png",
+        "sha256": "d9ea8478710248566a01de90fbedb4a2456d4745d367f7382260eb449d18395c"
+      },
+      "internal_disposition": "superseded; individual rationale not fully recoverable"
+    },
+    {
+      "id": "preview:A04-v2",
+      "description": "A04 preview candidate",
+      "shown_to_client": null,
+      "made_but_not_shown": null,
+      "visibility_note": "Client exposure not evidenced; final selected sets were delivered to operator. Internal candidates were not separately delivered as client options.",
+      "selected_by_internal_pipeline": false,
+      "artifact": {
+        "local_asset_key": "project-media",
+        "relative_path": "work/round2/A04-v2.png",
+        "sha256": "a3be4506d0dd3183bf150cb15bfa1cf80405184c1c77afc32c390e2248f2e157"
+      },
+      "internal_disposition": "superseded; individual rationale not fully recoverable"
+    },
+    {
+      "id": "preview:A04-v3",
+      "description": "A04 preview candidate",
+      "shown_to_client": null,
+      "made_but_not_shown": null,
+      "visibility_note": "Client exposure not evidenced; final selected sets were delivered to operator. Internal candidates were not separately delivered as client options.",
+      "selected_by_internal_pipeline": true,
+      "artifact": {
+        "local_asset_key": "project-media",
+        "relative_path": "work/round2/A04-v3.png",
+        "sha256": "69b3d3db4c22fe5c85b7904fd24be2da23ade497fe516ba0c1af1dd7b9436d21"
+      },
+      "internal_disposition": "selected"
+    },
+    {
+      "id": "preview:A05-v2",
+      "description": "A05 preview candidate",
+      "shown_to_client": null,
+      "made_but_not_shown": null,
+      "visibility_note": "Client exposure not evidenced; final selected sets were delivered to operator. Internal candidates were not separately delivered as client options.",
+      "selected_by_internal_pipeline": false,
+      "artifact": {
+        "local_asset_key": "project-media",
+        "relative_path": "work/round2/A05-v2.png",
+        "sha256": "09ae20836975d6dbef249eb7fc2259a26c8a5bc52508346b9f2921c4c30cbd35"
+      },
+      "internal_disposition": "superseded; individual rationale not fully recoverable"
+    },
+    {
+      "id": "preview:A05-v3",
+      "description": "A05 preview candidate",
+      "shown_to_client": null,
+      "made_but_not_shown": null,
+      "visibility_note": "Client exposure not evidenced; final selected sets were delivered to operator. Internal candidates were not separately delivered as client options.",
+      "selected_by_internal_pipeline": true,
+      "artifact": {
+        "local_asset_key": "project-media",
+        "relative_path": "work/round2/A05-v3.png",
+        "sha256": "7cc2b9b3b71664b733257d9966d95107f1acbdc093cd4ba471e2cb8f7b819bb0"
+      },
+      "internal_disposition": "selected"
+    },
+    {
+      "id": "preview:B01-v2",
+      "description": "B01 preview candidate",
+      "shown_to_client": null,
+      "made_but_not_shown": null,
+      "visibility_note": "Client exposure not evidenced; final selected sets were delivered to operator. Internal candidates were not separately delivered as client options.",
+      "selected_by_internal_pipeline": false,
+      "artifact": {
+        "local_asset_key": "project-media",
+        "relative_path": "work/round2/B01-v2.png",
+        "sha256": "2bc76412ec804913b556118a9484e1c770cf35ef815d515d4e9aa50bea6265ee"
+      },
+      "internal_disposition": "superseded; individual rationale not fully recoverable"
+    },
+    {
+      "id": "preview:B01-v3",
+      "description": "B01 preview candidate",
+      "shown_to_client": null,
+      "made_but_not_shown": null,
+      "visibility_note": "Client exposure not evidenced; final selected sets were delivered to operator. Internal candidates were not separately delivered as client options.",
+      "selected_by_internal_pipeline": true,
+      "artifact": {
+        "local_asset_key": "project-media",
+        "relative_path": "work/round2/B01-v3.png",
+        "sha256": "abaf43ea770f9b818f4e9d9d932b263c1a0a0ee7b7e793cc4d0e8786b9a0d6b3"
+      },
+      "internal_disposition": "selected"
+    },
+    {
+      "id": "preview:B02-v2",
+      "description": "B02 preview candidate",
+      "shown_to_client": null,
+      "made_but_not_shown": null,
+      "visibility_note": "Client exposure not evidenced; final selected sets were delivered to operator. Internal candidates were not separately delivered as client options.",
+      "selected_by_internal_pipeline": false,
+      "artifact": {
+        "local_asset_key": "project-media",
+        "relative_path": "work/round2/B02-v2.png",
+        "sha256": "cb1cb2905b56afa72c50144dc335f180a509f90d80561451761561f38261d84f"
+      },
+      "internal_disposition": "superseded; individual rationale not fully recoverable"
+    },
+    {
+      "id": "preview:B02-v3",
+      "description": "B02 preview candidate",
+      "shown_to_client": null,
+      "made_but_not_shown": null,
+      "visibility_note": "Client exposure not evidenced; final selected sets were delivered to operator. Internal candidates were not separately delivered as client options.",
+      "selected_by_internal_pipeline": false,
+      "artifact": {
+        "local_asset_key": "project-media",
+        "relative_path": "work/round2/B02-v3.png",
+        "sha256": "fd1073a99608ddfa7e9073a1ab462477fc0d13b5191e74d0c2a4166116e8b420"
+      },
+      "internal_disposition": "superseded; individual rationale not fully recoverable"
+    },
+    {
+      "id": "preview:B02-v4",
+      "description": "B02 preview candidate",
+      "shown_to_client": null,
+      "made_but_not_shown": null,
+      "visibility_note": "Client exposure not evidenced; final selected sets were delivered to operator. Internal candidates were not separately delivered as client options.",
+      "selected_by_internal_pipeline": true,
+      "artifact": {
+        "local_asset_key": "project-media",
+        "relative_path": "work/round2/B02-v4.png",
+        "sha256": "bb8a53e89a4806ee1d9b1f018af65d5e0be3b38675a0022774cb3bb565ce8925"
+      },
+      "internal_disposition": "selected"
+    },
+    {
+      "id": "preview:B03-v2",
+      "description": "B03 preview candidate",
+      "shown_to_client": null,
+      "made_but_not_shown": null,
+      "visibility_note": "Client exposure not evidenced; final selected sets were delivered to operator. Internal candidates were not separately delivered as client options.",
+      "selected_by_internal_pipeline": false,
+      "artifact": {
+        "local_asset_key": "project-media",
+        "relative_path": "work/round2/B03-v2.png",
+        "sha256": "548e3d283c0061658a709b22eca92fd7ba6c96f1c9f4f6a4756deba8a63bcee4"
+      },
+      "internal_disposition": "superseded; individual rationale not fully recoverable"
+    },
+    {
+      "id": "preview:B03-v3",
+      "description": "B03 preview candidate",
+      "shown_to_client": null,
+      "made_but_not_shown": null,
+      "visibility_note": "Client exposure not evidenced; final selected sets were delivered to operator. Internal candidates were not separately delivered as client options.",
+      "selected_by_internal_pipeline": true,
+      "artifact": {
+        "local_asset_key": "project-media",
+        "relative_path": "work/round2/B03-v3.png",
+        "sha256": "bc1c1f0e8ddd6b36ac57745c27a8d4d132ca437c3dcefb30fc5ec3a98d35f32e"
+      },
+      "internal_disposition": "selected"
+    },
+    {
+      "id": "preview:B04-v2",
+      "description": "B04 preview candidate",
+      "shown_to_client": null,
+      "made_but_not_shown": null,
+      "visibility_note": "Client exposure not evidenced; final selected sets were delivered to operator. Internal candidates were not separately delivered as client options.",
+      "selected_by_internal_pipeline": false,
+      "artifact": {
+        "local_asset_key": "project-media",
+        "relative_path": "work/round2/B04-v2.png",
+        "sha256": "b9fcd0c91de6a96904a93ac567246e76ad0052d2d14343129919d95502dd4924"
+      },
+      "internal_disposition": "superseded; individual rationale not fully recoverable"
+    },
+    {
+      "id": "preview:B04-v3",
+      "description": "B04 preview candidate",
+      "shown_to_client": null,
+      "made_but_not_shown": null,
+      "visibility_note": "Client exposure not evidenced; final selected sets were delivered to operator. Internal candidates were not separately delivered as client options.",
+      "selected_by_internal_pipeline": false,
+      "artifact": {
+        "local_asset_key": "project-media",
+        "relative_path": "work/round2/B04-v3.png",
+        "sha256": "cba50164b7e0a6986d24faae8148859f011fe625b05d0fd4563de43c82a01c2a"
+      },
+      "internal_disposition": "superseded; individual rationale not fully recoverable"
+    },
+    {
+      "id": "preview:B04-v4",
+      "description": "B04 preview candidate",
+      "shown_to_client": null,
+      "made_but_not_shown": null,
+      "visibility_note": "Client exposure not evidenced; final selected sets were delivered to operator. Internal candidates were not separately delivered as client options.",
+      "selected_by_internal_pipeline": true,
+      "artifact": {
+        "local_asset_key": "project-media",
+        "relative_path": "work/round2/B04-v4.png",
+        "sha256": "5fb5dc22c01f7480100390276b4e5be622939be237eb3c2f9cae65d4ce08eb23"
+      },
+      "internal_disposition": "selected"
+    },
+    {
+      "id": "preview:B05-v2",
+      "description": "B05 preview candidate",
+      "shown_to_client": null,
+      "made_but_not_shown": null,
+      "visibility_note": "Client exposure not evidenced; final selected sets were delivered to operator. Internal candidates were not separately delivered as client options.",
+      "selected_by_internal_pipeline": true,
+      "artifact": {
+        "local_asset_key": "project-media",
+        "relative_path": "work/round2/B05-v2.png",
+        "sha256": "15b171129692e544731975c80a29ca532989aade4dbece6cb55ee8384a54301e"
+      },
+      "internal_disposition": "selected"
+    },
+    {
+      "id": "native_4k:A01-4k-v1",
+      "description": "A01 native_4k candidate",
+      "shown_to_client": null,
+      "made_but_not_shown": null,
+      "visibility_note": "Client exposure not evidenced; final selected sets were delivered to operator. Internal candidates were not separately delivered as client options.",
+      "selected_by_internal_pipeline": true,
+      "artifact": {
+        "local_asset_key": "project-media",
+        "relative_path": "work/4k-conversion/raw/A01-4k-v1.jpg",
+        "sha256": "454071fc1b7e93e4a3a6a18c28fa7cee1cfbf7a1eecae72257ebaee222dcf498"
+      },
+      "internal_disposition": "selected"
+    },
+    {
+      "id": "native_4k:A02-4k-v1",
+      "description": "A02 native_4k candidate",
+      "shown_to_client": null,
+      "made_but_not_shown": null,
+      "visibility_note": "Client exposure not evidenced; final selected sets were delivered to operator. Internal candidates were not separately delivered as client options.",
+      "selected_by_internal_pipeline": false,
+      "artifact": {
+        "local_asset_key": "project-media",
+        "relative_path": "work/4k-conversion/raw/A02-4k-v1.jpg",
+        "sha256": "1e474ffea5fc1ecad6fcb5fd6420eb038d469082492cededf92466187acb52fa"
+      },
+      "internal_disposition": "rejected"
+    },
+    {
+      "id": "native_4k:A02-4k-v2",
+      "description": "A02 native_4k candidate",
+      "shown_to_client": null,
+      "made_but_not_shown": null,
+      "visibility_note": "Client exposure not evidenced; final selected sets were delivered to operator. Internal candidates were not separately delivered as client options.",
+      "selected_by_internal_pipeline": false,
+      "artifact": {
+        "local_asset_key": "project-media",
+        "relative_path": "work/4k-conversion/raw/A02-4k-v2.jpg",
+        "sha256": "a3c0c10095ee19a7bed18b450737098fd66fed62f8a339af72e1ed2bfa1b22a4"
+      },
+      "internal_disposition": "rejected"
+    },
+    {
+      "id": "native_4k:A02-4k-v3",
+      "description": "A02 native_4k candidate",
+      "shown_to_client": null,
+      "made_but_not_shown": null,
+      "visibility_note": "Client exposure not evidenced; final selected sets were delivered to operator. Internal candidates were not separately delivered as client options.",
+      "selected_by_internal_pipeline": true,
+      "artifact": {
+        "local_asset_key": "project-media",
+        "relative_path": "work/4k-conversion/raw/A02-4k-v3.jpg",
+        "sha256": "a2ba960628b2e94a7e509ef634287c7f09eabeb7d83d4dfb882b82e52c466617"
+      },
+      "internal_disposition": "selected"
+    },
+    {
+      "id": "native_4k:A03-4k-v1",
+      "description": "A03 native_4k candidate",
+      "shown_to_client": null,
+      "made_but_not_shown": null,
+      "visibility_note": "Client exposure not evidenced; final selected sets were delivered to operator. Internal candidates were not separately delivered as client options.",
+      "selected_by_internal_pipeline": true,
+      "artifact": {
+        "local_asset_key": "project-media",
+        "relative_path": "work/4k-conversion/raw/A03-4k-v1.jpg",
+        "sha256": "6bd60f3aa483a592cebeda0442f283f5489f89fdc6dca00c271644514a78ad52"
+      },
+      "internal_disposition": "selected"
+    },
+    {
+      "id": "native_4k:A04-4k-v1",
+      "description": "A04 native_4k candidate",
+      "shown_to_client": null,
+      "made_but_not_shown": null,
+      "visibility_note": "Client exposure not evidenced; final selected sets were delivered to operator. Internal candidates were not separately delivered as client options.",
+      "selected_by_internal_pipeline": true,
+      "artifact": {
+        "local_asset_key": "project-media",
+        "relative_path": "work/4k-conversion/raw/A04-4k-v1.jpg",
+        "sha256": "5478f24536d0f192d0489617f05208ee777ec7a334c14315890fd351132d1e3b"
+      },
+      "internal_disposition": "selected"
+    },
+    {
+      "id": "native_4k:A05-4k-v1",
+      "description": "A05 native_4k candidate",
+      "shown_to_client": null,
+      "made_but_not_shown": null,
+      "visibility_note": "Client exposure not evidenced; final selected sets were delivered to operator. Internal candidates were not separately delivered as client options.",
+      "selected_by_internal_pipeline": true,
+      "artifact": {
+        "local_asset_key": "project-media",
+        "relative_path": "work/4k-conversion/raw/A05-4k-v1.jpg",
+        "sha256": "f78792d8c8962817dcc77af8e7ace5d8d13c7eca0f275654b9a969abd612c11b"
+      },
+      "internal_disposition": "selected"
+    },
+    {
+      "id": "native_4k:B01-4k-v1",
+      "description": "B01 native_4k candidate",
+      "shown_to_client": null,
+      "made_but_not_shown": null,
+      "visibility_note": "Client exposure not evidenced; final selected sets were delivered to operator. Internal candidates were not separately delivered as client options.",
+      "selected_by_internal_pipeline": false,
+      "artifact": {
+        "local_asset_key": "project-media",
+        "relative_path": "work/4k-conversion/raw/B01-4k-v1.jpg",
+        "sha256": "c238220da9932d93f5e2da78620d7940f6c668deb2738bbd9f80fe527155b482"
+      },
+      "internal_disposition": "rejected"
+    },
+    {
+      "id": "native_4k:B01-4k-v2",
+      "description": "B01 native_4k candidate",
+      "shown_to_client": null,
+      "made_but_not_shown": null,
+      "visibility_note": "Client exposure not evidenced; final selected sets were delivered to operator. Internal candidates were not separately delivered as client options.",
+      "selected_by_internal_pipeline": true,
+      "artifact": {
+        "local_asset_key": "project-media",
+        "relative_path": "work/4k-conversion/raw/B01-4k-v2.jpg",
+        "sha256": "9f0d66bb741dd2424c25b08fce6ac9978f65a9062221fd345e2db06173773627"
+      },
+      "internal_disposition": "selected"
+    },
+    {
+      "id": "native_4k:B02-4k-v1",
+      "description": "B02 native_4k candidate",
+      "shown_to_client": null,
+      "made_but_not_shown": null,
+      "visibility_note": "Client exposure not evidenced; final selected sets were delivered to operator. Internal candidates were not separately delivered as client options.",
+      "selected_by_internal_pipeline": true,
+      "artifact": {
+        "local_asset_key": "project-media",
+        "relative_path": "work/4k-conversion/raw/B02-4k-v1.jpg",
+        "sha256": "b1f8b2e986eecf96914bb5ef35c927dc84325906fe2ed070e1c06e7162346e33"
+      },
+      "internal_disposition": "selected"
+    },
+    {
+      "id": "native_4k:B03-4k-v1",
+      "description": "B03 native_4k candidate",
+      "shown_to_client": null,
+      "made_but_not_shown": null,
+      "visibility_note": "Client exposure not evidenced; final selected sets were delivered to operator. Internal candidates were not separately delivered as client options.",
+      "selected_by_internal_pipeline": true,
+      "artifact": {
+        "local_asset_key": "project-media",
+        "relative_path": "work/4k-conversion/raw/B03-4k-v1.jpg",
+        "sha256": "c987f9bf14cf6d4dcf0fad6fff6444fa20785b86f40e6eb2d10b4a365984f1d8"
+      },
+      "internal_disposition": "selected"
+    },
+    {
+      "id": "native_4k:B04-4k-v1",
+      "description": "B04 native_4k candidate",
+      "shown_to_client": null,
+      "made_but_not_shown": null,
+      "visibility_note": "Client exposure not evidenced; final selected sets were delivered to operator. Internal candidates were not separately delivered as client options.",
+      "selected_by_internal_pipeline": true,
+      "artifact": {
+        "local_asset_key": "project-media",
+        "relative_path": "work/4k-conversion/raw/B04-4k-v1.jpg",
+        "sha256": "7d8edb7b901afa301c30932262474033215d3854e31565fa9f5d4ccce656ca70"
+      },
+      "internal_disposition": "selected"
+    },
+    {
+      "id": "native_4k:B05-4k-v1",
+      "description": "B05 native_4k candidate",
+      "shown_to_client": null,
+      "made_but_not_shown": null,
+      "visibility_note": "Client exposure not evidenced; final selected sets were delivered to operator. Internal candidates were not separately delivered as client options.",
+      "selected_by_internal_pipeline": true,
+      "artifact": {
+        "local_asset_key": "project-media",
+        "relative_path": "work/4k-conversion/raw/B05-4k-v1.jpg",
+        "sha256": "840201a454f268af13027be84a97ed91f97b7a9cf5b4b3501fc96f2d84f53786"
+      },
+      "internal_disposition": "selected"
+    },
+    {
+      "id": "client_feedback_v2:A01-v1",
+      "shown_to_client": null,
+      "made_but_not_shown": null,
+      "description": "Native 4K revision candidate after first client-attributed feedback",
+      "artifact": {
+        "local_asset_key": "project-media",
+        "relative_path": "work/client-feedback-v2-2026-09-18/raw/A01-v1.jpg",
+        "sha256": "ef84c1cfa167ecb337689d5342bac5f44b5ffb3e5846dda296fc200b1099859c"
+      },
+      "selected_by_internal_pipeline": false,
+      "internal_disposition": "rejected",
+      "visibility_note": "Prepared for operator; client exposure/acceptance not confirmed."
+    },
+    {
+      "id": "client_feedback_v2:A01-v2",
+      "shown_to_client": null,
+      "made_but_not_shown": null,
+      "description": "Native 4K revision candidate after first client-attributed feedback",
+      "artifact": {
+        "local_asset_key": "project-media",
+        "relative_path": "work/client-feedback-v2-2026-09-18/raw/A01-v2.jpg",
+        "sha256": "5df1e29bad15d403dccd6765adb159be64ca30f915aa153c92f57e8a264ff076"
+      },
+      "selected_by_internal_pipeline": true,
+      "internal_disposition": "selected",
+      "visibility_note": "Prepared for operator; client exposure/acceptance not confirmed."
+    },
+    {
+      "id": "client_feedback_v2:A02-v2",
+      "shown_to_client": null,
+      "made_but_not_shown": null,
+      "description": "Native 4K revision candidate after first client-attributed feedback",
+      "artifact": {
+        "local_asset_key": "project-media",
+        "relative_path": "work/client-feedback-v2-2026-09-18/raw/A02-v2.jpg",
+        "sha256": "3bfc02a551e34a89349efce2fa87c4901932cdd82dc823b97979f245a87a4de6"
+      },
+      "selected_by_internal_pipeline": false,
+      "internal_disposition": "rejected",
+      "visibility_note": "Prepared for operator; client exposure/acceptance not confirmed."
+    },
+    {
+      "id": "client_feedback_v2:A02-v3",
+      "shown_to_client": null,
+      "made_but_not_shown": null,
+      "description": "Native 4K revision candidate after first client-attributed feedback",
+      "artifact": {
+        "local_asset_key": "project-media",
+        "relative_path": "work/client-feedback-v2-2026-09-18/raw/A02-v3.jpg",
+        "sha256": "a32dfa7712ac58dfa77f9b63ee876c3a7ec6d72be67601e3f8044565aabb05c0"
+      },
+      "selected_by_internal_pipeline": false,
+      "internal_disposition": "rejected",
+      "visibility_note": "Prepared for operator; client exposure/acceptance not confirmed."
+    },
+    {
+      "id": "client_feedback_v2:A02-v4",
+      "shown_to_client": null,
+      "made_but_not_shown": null,
+      "description": "Native 4K revision candidate after first client-attributed feedback",
+      "artifact": {
+        "local_asset_key": "project-media",
+        "relative_path": "work/client-feedback-v2-2026-09-18/raw/A02-v4.jpg",
+        "sha256": "dc69dad24046c9118200c5060eebcaff6db18f06bd363837419fe9f94e35e96f"
+      },
+      "selected_by_internal_pipeline": true,
+      "internal_disposition": "selected",
+      "visibility_note": "Prepared for operator; client exposure/acceptance not confirmed."
+    },
+    {
+      "id": "client_feedback_v2:A03-v2",
+      "shown_to_client": null,
+      "made_but_not_shown": null,
+      "description": "Native 4K revision candidate after first client-attributed feedback",
+      "artifact": {
+        "local_asset_key": "project-media",
+        "relative_path": "work/client-feedback-v2-2026-09-18/raw/A03-v2.jpg",
+        "sha256": "325c29bb426db12e2d5beb57f6c38a899f48c0db8701fa6bbaa0b5973185c030"
+      },
+      "selected_by_internal_pipeline": false,
+      "internal_disposition": "rejected",
+      "visibility_note": "Prepared for operator; client exposure/acceptance not confirmed."
+    },
+    {
+      "id": "client_feedback_v2:A03-v3",
+      "shown_to_client": null,
+      "made_but_not_shown": null,
+      "description": "Native 4K revision candidate after first client-attributed feedback",
+      "artifact": {
+        "local_asset_key": "project-media",
+        "relative_path": "work/client-feedback-v2-2026-09-18/raw/A03-v3.jpg",
+        "sha256": "59f29f7572239a1988470d9d1ab69b5951b276061cd5e09217876aadd2e68501"
+      },
+      "selected_by_internal_pipeline": true,
+      "internal_disposition": "selected",
+      "visibility_note": "Prepared for operator; client exposure/acceptance not confirmed."
+    },
+    {
+      "id": "client_feedback_v2:A04-v2",
+      "shown_to_client": null,
+      "made_but_not_shown": null,
+      "description": "Native 4K revision candidate after first client-attributed feedback",
+      "artifact": {
+        "local_asset_key": "project-media",
+        "relative_path": "work/client-feedback-v2-2026-09-18/raw/A04-v2.jpg",
+        "sha256": "0f0f56ddfe9e22588bca7f909c319f52eee7748e47cd3d84165239ce542fb678"
+      },
+      "selected_by_internal_pipeline": false,
+      "internal_disposition": "rejected",
+      "visibility_note": "Prepared for operator; client exposure/acceptance not confirmed."
+    },
+    {
+      "id": "client_feedback_v2:A04-v3",
+      "shown_to_client": null,
+      "made_but_not_shown": null,
+      "description": "Native 4K revision candidate after first client-attributed feedback",
+      "artifact": {
+        "local_asset_key": "project-media",
+        "relative_path": "work/client-feedback-v2-2026-09-18/raw/A04-v3.jpg",
+        "sha256": "4e776d5abad22beb838cde8b020fb45a0ae26d61b33b786fd219b3dad98d67e1"
+      },
+      "selected_by_internal_pipeline": true,
+      "internal_disposition": "selected",
+      "visibility_note": "Prepared for operator; client exposure/acceptance not confirmed."
+    },
+    {
+      "id": "client_feedback_v2:A05-v2",
+      "shown_to_client": null,
+      "made_but_not_shown": null,
+      "description": "Native 4K revision candidate after first client-attributed feedback",
+      "artifact": {
+        "local_asset_key": "project-media",
+        "relative_path": "work/client-feedback-v2-2026-09-18/raw/A05-v2.jpg",
+        "sha256": "1c7e1d51ab2d4ba44bca5896855cc5fc17b71090b17249899bb76168f5291282"
+      },
+      "selected_by_internal_pipeline": false,
+      "internal_disposition": "rejected",
+      "visibility_note": "Prepared for operator; client exposure/acceptance not confirmed."
+    },
+    {
+      "id": "client_feedback_v2:A05-v3",
+      "shown_to_client": null,
+      "made_but_not_shown": null,
+      "description": "Native 4K revision candidate after first client-attributed feedback",
+      "artifact": {
+        "local_asset_key": "project-media",
+        "relative_path": "work/client-feedback-v2-2026-09-18/raw/A05-v3.jpg",
+        "sha256": "c5cceef991160f0c4f5d1b4b6bd68a259dd15a14f212356f5c29627a5f6475c1"
+      },
+      "selected_by_internal_pipeline": true,
+      "internal_disposition": "selected",
+      "visibility_note": "Prepared for operator; client exposure/acceptance not confirmed."
+    },
+    {
+      "id": "client_feedback_v2:B01-v2",
+      "shown_to_client": null,
+      "made_but_not_shown": null,
+      "description": "Native 4K revision candidate after first client-attributed feedback",
+      "artifact": {
+        "local_asset_key": "project-media",
+        "relative_path": "work/client-feedback-v2-2026-09-18/raw/B01-v2.jpg",
+        "sha256": "d79df1e8af365a9b279d93377db73fa3123d35967250b290fdec3897659683d0"
+      },
+      "selected_by_internal_pipeline": false,
+      "internal_disposition": "rejected",
+      "visibility_note": "Prepared for operator; client exposure/acceptance not confirmed."
+    },
+    {
+      "id": "client_feedback_v2:B01-v3",
+      "shown_to_client": null,
+      "made_but_not_shown": null,
+      "description": "Native 4K revision candidate after first client-attributed feedback",
+      "artifact": {
+        "local_asset_key": "project-media",
+        "relative_path": "work/client-feedback-v2-2026-09-18/raw/B01-v3.jpg",
+        "sha256": "dad9cf37ef2761243c2c732148378e4182f0f6900e75c78905bfe6def63976c6"
+      },
+      "selected_by_internal_pipeline": true,
+      "internal_disposition": "selected",
+      "visibility_note": "Prepared for operator; client exposure/acceptance not confirmed."
+    },
+    {
+      "id": "client_feedback_v2:B02-v2",
+      "shown_to_client": null,
+      "made_but_not_shown": null,
+      "description": "Native 4K revision candidate after first client-attributed feedback",
+      "artifact": {
+        "local_asset_key": "project-media",
+        "relative_path": "work/client-feedback-v2-2026-09-18/raw/B02-v2.jpg",
+        "sha256": "7fb33817ff07956a54236ebb09324b26bc074b8c851d9c5953f07597822f5745"
+      },
+      "selected_by_internal_pipeline": false,
+      "internal_disposition": "rejected",
+      "visibility_note": "Prepared for operator; client exposure/acceptance not confirmed."
+    },
+    {
+      "id": "client_feedback_v2:B02-v3",
+      "shown_to_client": null,
+      "made_but_not_shown": null,
+      "description": "Native 4K revision candidate after first client-attributed feedback",
+      "artifact": {
+        "local_asset_key": "project-media",
+        "relative_path": "work/client-feedback-v2-2026-09-18/raw/B02-v3.jpg",
+        "sha256": "86084ddc54977d7af314838474bda31399be89e58c6f3c26f1dcea4f183734b4"
+      },
+      "selected_by_internal_pipeline": true,
+      "internal_disposition": "selected",
+      "visibility_note": "Prepared for operator; client exposure/acceptance not confirmed."
+    },
+    {
+      "id": "client_feedback_v2:B03-v1",
+      "shown_to_client": null,
+      "made_but_not_shown": null,
+      "description": "Native 4K revision candidate after first client-attributed feedback",
+      "artifact": {
+        "local_asset_key": "project-media",
+        "relative_path": "work/client-feedback-v2-2026-09-18/raw/B03-v1.jpg",
+        "sha256": "9b9ab46d3f786b30fc07dd2d8efa7171ac8cca590e1e9d28c8d7a422f0a89940"
+      },
+      "selected_by_internal_pipeline": false,
+      "internal_disposition": "rejected",
+      "visibility_note": "Prepared for operator; client exposure/acceptance not confirmed."
+    },
+    {
+      "id": "client_feedback_v2:B03-v2",
+      "shown_to_client": null,
+      "made_but_not_shown": null,
+      "description": "Native 4K revision candidate after first client-attributed feedback",
+      "artifact": {
+        "local_asset_key": "project-media",
+        "relative_path": "work/client-feedback-v2-2026-09-18/raw/B03-v2.jpg",
+        "sha256": "575eb7200d897c243b92f188d4e89e2477de67f6583eeec8c98f8bd1b40cb910"
+      },
+      "selected_by_internal_pipeline": true,
+      "internal_disposition": "selected",
+      "visibility_note": "Prepared for operator; client exposure/acceptance not confirmed."
+    },
+    {
+      "id": "client_feedback_v2:B04-v2",
+      "shown_to_client": null,
+      "made_but_not_shown": null,
+      "description": "Native 4K revision candidate after first client-attributed feedback",
+      "artifact": {
+        "local_asset_key": "project-media",
+        "relative_path": "work/client-feedback-v2-2026-09-18/raw/B04-v2.jpg",
+        "sha256": "a4eeff3831b4d6357190c5eb488eb9ee1d97623458ad2b07364e2cabe4bde735"
+      },
+      "selected_by_internal_pipeline": false,
+      "internal_disposition": "rejected",
+      "visibility_note": "Prepared for operator; client exposure/acceptance not confirmed."
+    },
+    {
+      "id": "client_feedback_v2:B04-v3",
+      "shown_to_client": null,
+      "made_but_not_shown": null,
+      "description": "Native 4K revision candidate after first client-attributed feedback",
+      "artifact": {
+        "local_asset_key": "project-media",
+        "relative_path": "work/client-feedback-v2-2026-09-18/raw/B04-v3.jpg",
+        "sha256": "5cbcfd8922a35b8b5d51265567001e44061040a87aa4792104de3301e4a4c451"
+      },
+      "selected_by_internal_pipeline": false,
+      "internal_disposition": "rejected",
+      "visibility_note": "Prepared for operator; client exposure/acceptance not confirmed."
+    },
+    {
+      "id": "client_feedback_v2:B04-v4",
+      "shown_to_client": null,
+      "made_but_not_shown": null,
+      "description": "Native 4K revision candidate after first client-attributed feedback",
+      "artifact": {
+        "local_asset_key": "project-media",
+        "relative_path": "work/client-feedback-v2-2026-09-18/raw/B04-v4.jpg",
+        "sha256": "259b824350fd4520a85812a247d88d5d03504e69bb44fd6d4181c194624fd32b"
+      },
+      "selected_by_internal_pipeline": true,
+      "internal_disposition": "selected",
+      "visibility_note": "Prepared for operator; client exposure/acceptance not confirmed."
+    },
+    {
+      "id": "client_feedback_v2:B05-v2",
+      "shown_to_client": null,
+      "made_but_not_shown": null,
+      "description": "Native 4K revision candidate after first client-attributed feedback",
+      "artifact": {
+        "local_asset_key": "project-media",
+        "relative_path": "work/client-feedback-v2-2026-09-18/raw/B05-v2.jpg",
+        "sha256": "aa31c15df0fd6d96afebadbd8feb2b3e6424d9ba99833620ce7c14bcf738714c"
+      },
+      "selected_by_internal_pipeline": true,
+      "internal_disposition": "selected",
+      "visibility_note": "Prepared for operator; client exposure/acceptance not confirmed."
+    }
+  ],
+  "selection": {
+    "chosen": null,
+    "chosen_rationale": null,
+    "rationale_given": false,
+    "note": "No external client selection recorded; A and B are required styles, not competing options."
+  },
+  "rejections": [
+    {
+      "option_id": "native_4k:A02-4k-v1",
+      "rejected_by": "assistant_internal_qa",
+      "reason_verbatim": null,
+      "rationale_given": false,
+      "reason_ours": "Added a large cream flower inside a torso crop.",
+      "reason_class": "product_or_crop_regression",
+      "note": "Not client speech or taste feedback."
+    },
+    {
+      "option_id": "native_4k:A02-4k-v2",
+      "rejected_by": "assistant_internal_qa",
+      "reason_verbatim": null,
+      "rationale_given": false,
+      "reason_ours": "Introduced a grey artifact in the lower orange flower.",
+      "reason_class": "product_or_crop_regression",
+      "note": "Not client speech or taste feedback."
+    },
+    {
+      "option_id": "native_4k:B01-4k-v1",
+      "rejected_by": "assistant_internal_qa",
+      "reason_verbatim": null,
+      "rationale_given": false,
+      "reason_ours": "Introduced exposed leg in a medium crop whose preview had no visible slit.",
+      "reason_class": "product_or_crop_regression",
+      "note": "Not client speech or taste feedback."
+    },
+    {
+      "option_id": null,
+      "rejected_by": "client_via_operator",
+      "reason_verbatim": "AI图片测试反馈：人物都a的不像，然后人物和背景的光影有点假",
+      "verbatim": "unconfirmed",
+      "rationale_given": true,
+      "reason_class": "person_resemblance_and_lighting_realism",
+      "scope_note": "Negative feedback on image test; no image IDs, ranked alternatives or formal whole-pack rejection identified. Reason class is our indexing label; lowercase a remains uninterpreted.",
+      "feedback_round": 1
+    },
+    {
+      "option_id": "client_feedback_v2:A01-v1",
+      "rejected_by": "assistant_internal_qa",
+      "reason_verbatim": null,
+      "rationale_given": false,
+      "reason_ours": "Retained old elongated face, brown eyes and bright studio-like beauty rendering; insufficient correction.",
+      "reason_class": "revision_quality_gate",
+      "note": "Internal rejection, not additional client speech."
+    },
+    {
+      "option_id": "client_feedback_v2:B03-v1",
+      "rejected_by": "assistant_internal_qa",
+      "reason_verbatim": null,
+      "rationale_given": false,
+      "reason_ours": "Retained glossy generic face and sunlit backdrop with isolated bright person; insufficient correction.",
+      "reason_class": "revision_quality_gate",
+      "note": "Internal rejection, not additional client speech."
+    },
+    {
+      "option_id": "client_feedback_v2:A02-v2",
+      "rejected_by": "assistant_internal_qa",
+      "reason_verbatim": null,
+      "rationale_given": false,
+      "reason_ours": "Wrong sleeveless short dress and print redesign",
+      "reason_class": "revision_quality_gate",
+      "note": "Internal rejection, not additional client speech."
+    },
+    {
+      "option_id": "client_feedback_v2:A02-v3",
+      "rejected_by": "assistant_internal_qa",
+      "reason_verbatim": null,
+      "rationale_given": false,
+      "reason_ours": "Missing chest motifs, altered print and hair",
+      "reason_class": "revision_quality_gate",
+      "note": "Internal rejection, not additional client speech."
+    },
+    {
+      "option_id": "client_feedback_v2:A03-v2",
+      "rejected_by": "assistant_internal_qa",
+      "reason_verbatim": null,
+      "rationale_given": false,
+      "reason_ours": "Front birds incorrectly on rear skirt",
+      "reason_class": "revision_quality_gate",
+      "note": "Internal rejection, not additional client speech."
+    },
+    {
+      "option_id": "client_feedback_v2:A04-v2",
+      "rejected_by": "assistant_internal_qa",
+      "reason_verbatim": null,
+      "rationale_given": false,
+      "reason_ours": "Wrong full-length crop",
+      "reason_class": "revision_quality_gate",
+      "note": "Internal rejection, not additional client speech."
+    },
+    {
+      "option_id": "client_feedback_v2:A05-v2",
+      "rejected_by": "assistant_internal_qa",
+      "reason_verbatim": null,
+      "rationale_given": false,
+      "reason_ours": "Wrong short-sleeve garment, print and model",
+      "reason_class": "revision_quality_gate",
+      "note": "Internal rejection, not additional client speech."
+    },
+    {
+      "option_id": "client_feedback_v2:B01-v2",
+      "rejected_by": "assistant_internal_qa",
+      "reason_verbatim": null,
+      "rationale_given": false,
+      "reason_ours": "Full-length instead of medium crop",
+      "reason_class": "revision_quality_gate",
+      "note": "Internal rejection, not additional client speech."
+    },
+    {
+      "option_id": "client_feedback_v2:B02-v2",
+      "rejected_by": "assistant_internal_qa",
+      "reason_verbatim": null,
+      "rationale_given": false,
+      "reason_ours": "Full head instead of lower-lip crop",
+      "reason_class": "revision_quality_gate",
+      "note": "Internal rejection, not additional client speech."
+    },
+    {
+      "option_id": "client_feedback_v2:B04-v2",
+      "rejected_by": "assistant_internal_qa",
+      "reason_verbatim": null,
+      "rationale_given": false,
+      "reason_ours": "Full-length instead of detail crop",
+      "reason_class": "revision_quality_gate",
+      "note": "Internal rejection, not additional client speech."
+    },
+    {
+      "option_id": "client_feedback_v2:B04-v3",
+      "rejected_by": "assistant_internal_qa",
+      "reason_verbatim": null,
+      "rationale_given": false,
+      "reason_ours": "Wrong halter construction, print and handbag",
+      "reason_class": "revision_quality_gate",
+      "note": "Internal rejection, not additional client speech."
+    }
+  ],
+  "feedback": [
+    {
+      "round": 1,
+      "captured_date": "2026-09-18",
+      "message": "AI图片测试反馈：人物都a的不像，然后人物和背景的光影有点假",
+      "verbatim": "unconfirmed",
+      "is_client_speech": true,
+      "relayed_by": "operator",
+      "attribution_note": "Recorded byte-for-byte as supplied by operator as image-test feedback, including lowercase a. Client attribution is explicit; direct-client wording exactness and message completeness have not been separately confirmed. Do not silently correct or interpret a.",
+      "changed": [],
+      "invariants": [
+        "Existing images and archives remain unchanged."
+      ],
+      "input_version": null,
+      "input_version_note": "Feedback applies to this image test; exact viewed files/version not specified. Do not assume it addresses only the native 4K pack.",
+      "output_version": null,
+      "action": "record_only_no_iteration",
+      "operator_instruction": "please record in the real project capture json file for this project. No need to iterate."
+    }
+  ],
+  "preference_memory": {
+    "scope": "client",
+    "accepted_signals": [],
+    "rejected_signals": [
+      {
+        "feedback_round": 1,
+        "message": "AI图片测试反馈：人物都a的不像，然后人物和背景的光影有点假",
+        "is_client_speech": true,
+        "verbatim": "unconfirmed",
+        "note": "Client-attributed concern about people/resemblance and artificial-looking lighting of people and background; no causal diagnosis supplied."
+      }
+    ],
+    "note": "Client-attributed negative signal now recorded; accepted_signals remains empty. Internal QA decisions and operator tool choice are not client preferences."
+  },
+  "project_state": {
+    "locked_invariants": [
+      "5 A + 5 B views",
+      "Product geometry and major print placement",
+      "Native 3584×4800 final files"
+    ],
+    "open_questions": [
+      "Commission status and existing pseudonymous client identity",
+      "Whether original brief wording is direct client text",
+      "Exact image files/version reviewed by client",
+      "Exactness/completeness of relayed feedback and meaning of lowercase a",
+      "Final client acceptance and project closure"
+    ],
+    "working_assumptions": [
+      "B wearer-left slit follows styling reference; source side photo does not clearly establish the same side. Medium crops keep slit outside frame."
+    ]
+  },
+  "deliverables": [
+    {
+      "type": "preview_images",
+      "count": 10,
+      "formats": [
+        "PNG"
+      ],
+      "dimensions": [
+        1086,
+        1448
+      ],
+      "archive_status": "old ZIPs removed after 4K replacement; source images retained"
+    },
+    {
+      "type": "native_4k_images",
+      "count": 10,
+      "formats": [
+        "JPEG"
+      ],
+      "dimensions": [
+        3584,
+        4800
+      ],
+      "native_model": "gemini-3-pro-image-preview",
+      "processing": "Original native JPEG bytes; no resize or recompression",
+      "manifest": [
+        {
+          "id": "A01",
+          "sha256": "454071fc1b7e93e4a3a6a18c28fa7cee1cfbf7a1eecae72257ebaee222dcf498",
+          "dimensions": [
+            3584,
+            4800
+          ],
+          "review_notes_ours": "Full front, complete boots and hem; bird/flower order retained; clear face, fingers and waist cutouts."
+        },
+        {
+          "id": "A02",
+          "sha256": "a2ba960628b2e94a7e509ef634287c7f09eabeb7d83d4dfb882b82e52c466617",
+          "dimensions": [
+            3584,
+            4800
+          ],
+          "review_notes_ours": "Side torso crop retained; v1 added large flower and v2 damaged orange flower rejected. v3 preserves intact orange flower, bare waist and hand."
+        },
+        {
+          "id": "A03",
+          "sha256": "6bd60f3aa483a592cebeda0442f283f5489f89fdc6dca00c271644514a78ad52",
+          "dimensions": [
+            3584,
+            4800
+          ],
+          "review_notes_ours": "Rear three-quarter; plain blue upper back, natural bare waist strip without mannequin seam; rear floral columns retained."
+        },
+        {
+          "id": "A04",
+          "sha256": "5478f24536d0f192d0489617f05208ee777ec7a334c14315890fd351132d1e3b",
+          "dimensions": [
+            3584,
+            4800
+          ],
+          "review_notes_ours": "Front torso crop, keyhole tie, birds and flower sequence intact; hip hand remains clear."
+        },
+        {
+          "id": "A05",
+          "sha256": "f78792d8c8962817dcc77af8e7ace5d8d13c7eca0f275654b9a969abd612c11b",
+          "dimensions": [
+            3584,
+            4800
+          ],
+          "review_notes_ours": "Dynamic head-to-knee crop, no added hem or boots; one large cream flower pair remains partly cropped."
+        },
+        {
+          "id": "B01",
+          "sha256": "9f0d66bb741dd2424c25b08fce6ac9978f65a9062221fd345e2db06173773627",
+          "dimensions": [
+            3584,
+            4800
+          ],
+          "review_notes_ours": "Front medium crop; v1 unwanted exposed leg rejected. v2 preserves continuous skirt, halter and pineapple layout."
+        },
+        {
+          "id": "B02",
+          "sha256": "b1f8b2e986eecf96914bb5ef35c927dc84325906fe2ed070e1c06e7162346e33",
+          "dimensions": [
+            3584,
+            4800
+          ],
+          "review_notes_ours": "Cropped full outfit; wearer-left slit and boots retained, gathered handbag and printed hem intact."
+        },
+        {
+          "id": "B03",
+          "sha256": "c987f9bf14cf6d4dcf0fad6fff6444fa20785b86f40e6eb2d10b4a365984f1d8",
+          "dimensions": [
+            3584,
+            4800
+          ],
+          "review_notes_ours": "Full front; wearer-left slit, crossed halter, pineapple sequence and full boots retained."
+        },
+        {
+          "id": "B04",
+          "sha256": "7d8edb7b901afa301c30932262474033215d3854e31565fa9f5d4ccce656ca70",
+          "dimensions": [
+            3584,
+            4800
+          ],
+          "review_notes_ours": "Torso crop; continuous skirt with no exposed leg, narrow crossed straps, clean waist edge and hand."
+        },
+        {
+          "id": "B05",
+          "sha256": "840201a454f268af13027be84a97ed91f97b7a9cf5b4b3501fc96f2d84f53786",
+          "dimensions": [
+            3584,
+            4800
+          ],
+          "review_notes_ours": "Rear three-quarter; bare back with crossed narrow straps, no rear panel or bow; clear handbag and boots."
+        }
+      ]
+    }
+  ],
+  "outcome": {
+    "status": "revised_v2_pack_prepared_for_operator_client_acceptance_pending",
+    "notes": "After the record-only request, operator explicitly authorized regeneration using the same feedback. Ten native 4K revisions completed and packaged with internal review and hash checks on 2026-09-18. No new client verdict recorded; prior pack retained.",
+    "client_satisfied": null
+  },
+  "captured_date": "2026-09-17",
+  "initial_query_attribution": {
+    "is_client_speech": "unresolved",
+    "relayed_by": "operator",
+    "note": "Chinese brief block copied exactly as available in the operator message, including backslash/newline. Whether it is exact client-authored wording or operator formulation is unconfirmed. English production instructions are separate."
+  },
+  "feedback_note": "Client-attributed negative feedback was relayed on 2026-09-18. Preserved exactly as supplied, without normalizing a or inventing a mechanism. Earlier operational instructions remain separately attributed. No revision was requested from the assistant; operator explicitly requested recording only.",
+  "operator_instructions": [
+    {
+      "sequence": 1,
+      "message": "has the current generated images passed quality gates? if not you need to regenerate. Except for the 4K gate. as I can confirm with client first then we can do the 4K resolution",
+      "verbatim": true,
+      "is_client_speech": false,
+      "changed": [
+        "Reworked preview images; 4K gate temporarily deferred."
+      ],
+      "invariants": [
+        "Ten prescribed views",
+        "Product and crop fidelity"
+      ]
+    },
+    {
+      "sequence": 2,
+      "message": "please zip the 10 images into a non-4K pack so I will send to client for review.",
+      "verbatim": true,
+      "is_client_speech": false,
+      "changed": [
+        "Packaged ten previews; actual client sending/review not confirmed."
+      ],
+      "invariants": [
+        "Ten prescribed views",
+        "Product and crop fidelity"
+      ]
+    },
+    {
+      "sequence": 3,
+      "message": "okay, let's convert the images to 4K, discard the old zip and regenerate the zip.",
+      "verbatim": true,
+      "is_client_speech": false,
+      "changed": [
+        "Started final-resolution stage; replaced old ZIPs after verification."
+      ],
+      "invariants": [
+        "Ten prescribed views",
+        "Product and crop fidelity"
+      ]
+    },
+    {
+      "sequence": 4,
+      "message": "Gemini native 4K.",
+      "verbatim": true,
+      "is_client_speech": false,
+      "changed": [
+        "Used gemini-3-pro-image-preview, imageSize 4K, aspectRatio 3:4."
+      ],
+      "invariants": [
+        "Ten prescribed views",
+        "Product and crop fidelity"
+      ]
+    },
+    {
+      "sequence": 5,
+      "message": "raised the cap and please proceed.",
+      "verbatim": true,
+      "is_client_speech": false,
+      "changed": [
+        "Resumed after provider spending-cap failure."
+      ],
+      "invariants": [
+        "Ten prescribed views",
+        "Product and crop fidelity"
+      ]
+    },
+    {
+      "sequence": 6,
+      "date": "2026-09-18",
+      "message": "请参考这个反馈，生成新版的结果并打包：AI图片测试反馈：人物都a的不像，然后人物和背景的光影有点假",
+      "verbatim": true,
+      "is_client_speech": false,
+      "note": "Operator now authorizes iteration; repeated client feedback is already recorded in feedback round 1, not a second client response. Supersedes prior record-only instruction prospectively.",
+      "changed": [
+        "Generated ten revised native 4K images with original model references prioritized and shared diffuse daylight",
+        "Rejected identity/light carryover, garment redesign and crop failures",
+        "Packaged ten reviewed JPEGs; prior delivery retained"
+      ],
+      "invariants": [
+        "Two styles and five broad shot types each",
+        "Native 3584x4800",
+        "Major garment construction/print",
+        "Client acceptance remains unknown"
+      ]
+    }
+  ],
+  "operator_context": {
+    "is_client_speech": false,
+    "summary": "Operator requested applying lessons from an earlier fashion case, keeping intermediate/output files inside the dated project folder, and recording this ask with the capture skill before committing and pushing JSON."
+  },
+  "quality_gates": {
+    "reported_status": "PASS",
+    "reviewer": "assistant internal QA",
+    "checks": {
+      "exact_10_unique_images": "PASS",
+      "5_views_per_style": "PASS",
+      "exact_3584x4800_RGB_JPEG": "PASS",
+      "native_Gemini_4K_metadata_and_hashes": "PASS",
+      "approved_preview_comparison": "PASS",
+      "native_pixel_spot_checks": "PASS"
+    },
+    "limitations": [
+      "Explicit client dimensions 3584x4800 used; nominal 3:4, not mathematically exact 3:4.",
+      "Visual QA covers major motif count/layout, construction, styling, anatomy, crop and representative native-size detail. It is not pixel-perfect print reproduction or colour-chart certification.",
+      "B wearer-left slit follows styling reference, as in preview.",
+      "Delivered JPEGs are byte-for-byte native model outputs; no resizing, resampling or recompression."
+    ],
+    "archive": {
+      "entries": 10,
+      "bytes": 92873278,
+      "sha256": "e435883a960c7dc91238595bd58aa16e9bc205cd4c092cf7bb61fb99eefd1a6d",
+      "all_entry_hashes_match": true
+    },
+    "note": "Historical internal QA result from 2026-09-16, not independent client validation. Subsequent 2026-09-18 client-attributed feedback reports issues with people and lighting; internal PASS did not establish client acceptance. No new visual review or regeneration performed on feedback capture."
+  },
+  "reusable_lessons": [
+    "Native 4K regeneration is another generative edit and must reopen visual fidelity gates; higher pixel count did not prevent added motifs or exposed skin.",
+    "Cropped views need explicit negative constraints tied to what is visible in that view, rather than a full-garment prompt that pulls off-frame details into the crop.",
+    "Exact 3584×4800 and mathematical 3:4 differ; preserve explicit pixels and disclose nominal ratio.",
+    "Internal PASS and delivery to operator do not establish client approval.",
+    "Subsequent client-attributed feedback can contradict internal visual PASS: preserve both with dates and attribution instead of rewriting the internal result as client approval or inventing a diagnosis.",
+    "For identity/light revision, conditioning on a rejected full image retained its rejected face and glamour light. Fresh original-reference pilots improved the direction, but garment/crop drift required separate corrections. This is an observed workflow change, not an isolated causal experiment."
+  ],
+  "_status_note": "Initial retrospective capture on 2026-09-17; updated 2026-09-18 with first client-attributed negative feedback. Selection intentionally remains empty: no chosen image or alternative stated. No image iteration performed. Existing internal QA PASS is historical evidence, not client acceptance. Retained candidate inventory is not a guarantee of all historical outputs. On 2026-09-18 a subsequent explicit operator request authorized iteration; completed V2 with ten images and recorded rejected candidates. The original record-only request and first client feedback remain in history.",
+  "_provenance_warning": "lead-005 is provisional pending commission and identity confirmation. If commissioned, assign next free client id, update local key and index, and preserve this initial relay rather than overwrite it.",
+  "_schema_note": "Custom attribution, operator_instructions, artifact inventory, quality_gates and provenance uncertainty fields extend real-0.1. to_brief.py does not preserve all these fields and has known class/rejection issues; no converter or protocol change made.",
+  "revision_deliveries": [
+    {
+      "date": "2026-09-18",
+      "version": "client_feedback_v2",
+      "count": 10,
+      "format": "JPEG",
+      "dimensions": [
+        3584,
+        4800
+      ],
+      "model": "gemini-3-pro-image-preview",
+      "native_4k": true,
+      "archive_check": {
+        "status": "PASS",
+        "entries": 10,
+        "bytes": 89771983,
+        "sha256": "bff5a423d7bd87ed06f3151ed66b7685eedc279d27303331af854f25bf8e4a77",
+        "all_entry_hashes_match": true
+      },
+      "internal_review_scope": [
+        "Qualitative model-reference resemblance for visible faces",
+        "Coherent soft natural light across person, dress and environment",
+        "Major garment construction and print placement",
+        "Required broad shot types; adapted poses, not pixel-identical replication",
+        "Native-size skin/print/hand detail spot checks and ground contact",
+        "Exact dimensions and archive hash validation separately enforced"
+      ],
+      "limitations": [
+        "Internal visual review is not client acceptance, biometric identity verification or guaranteed real-camera appearance.",
+        "Cropped torso views cannot establish full facial resemblance. Profile views offer limited identity evidence.",
+        "Lighting was intentionally changed to soft overcast daylight; background terrain/composition and some hand poses vary from old delivery.",
+        "A front views have minor natural hair overlap over one chest motif; major product structure/print remains reviewable.",
+        "No colour chart or pixel-perfect print certification."
+      ],
+      "selected_images": [
+        {
+          "id": "A01",
+          "sha256": "5df1e29bad15d403dccd6765adb159be64ca30f915aa153c92f57e8a264ff076",
+          "source": "A01-v2.jpg",
+          "review_notes_ours": "Full front, grey-green eyes and facial proportions closer to original portrait; less glossy skin. Soft overcast hills match subject; full boots grounded. Long sleeves, waist openings and paired print sequence retained. Some hair overlaps upper left chest motif.",
+          "identity_scope": "visible_face_qualitative_reference_comparison"
+        },
+        {
+          "id": "A02",
+          "sha256": "dc69dad24046c9118200c5060eebcaff6db18f06bd363837419fe9f94e35e96f",
+          "source": "A02-v4.jpg",
+          "review_notes_ours": "Three-quarter torso detail; long sleeves, tied keyhole, cutout and correct bird/flower order restored. Re-lit whole scene to diffuse daylight. Hands on hips adapted from original pose; full face not assessable.",
+          "identity_scope": "not_assessable_full_face_cropped"
+        },
+        {
+          "id": "A03",
+          "sha256": "59f29f7572239a1988470d9d1ab69b5951b276061cd5e09217876aadd2e68501",
+          "source": "A03-v3.jpg",
+          "review_notes_ours": "Rear three-quarter; two incorrect rear birds removed. Plain blue upper back, bare waist strip, paired flower columns and hem retained. Profile and ground contact visually coherent; full frontal identity not assessable from profile.",
+          "identity_scope": "profile_only"
+        },
+        {
+          "id": "A04",
+          "sha256": "4e776d5abad22beb838cde8b020fb45a0ae26d61b33b786fd219b3dad98d67e1",
+          "source": "A04-v3.jpg",
+          "review_notes_ours": "Tight frontal torso with hip hand. Chest flowers, birds, cream and orange flowers retained; no full-length crop. Diffuse skin/fabric/background light coherent. Full face not assessable; hair partly overlaps chest print.",
+          "identity_scope": "not_assessable_full_face_cropped"
+        },
+        {
+          "id": "A05",
+          "sha256": "c5cceef991160f0c4f5d1b4b6bd68a259dd15a14f212356f5c29627a5f6475c1",
+          "source": "A05-v3.jpg",
+          "review_notes_ours": "Face-visible medium dynamic stance, no boots/hem; original portrait eye colour and facial proportions improved. Long sleeves and principal print sequence restored; hand holds skirt naturally; hair partly overlaps chest.",
+          "identity_scope": "visible_face_qualitative_reference_comparison"
+        },
+        {
+          "id": "B01",
+          "sha256": "dad9cf37ef2761243c2c732148378e4182f0f6900e75c78905bfe6def63976c6",
+          "source": "B01-v3.jpg",
+          "review_notes_ours": "Face-visible medium view, subdued skin highlights and eye/nose/lip proportions closer to portrait; continuous skirt in crop with no invented leg wedge. Shared diffuse daylight with meadow.",
+          "identity_scope": "visible_face_qualitative_reference_comparison"
+        },
+        {
+          "id": "B02",
+          "sha256": "86084ddc54977d7af314838474bda31399be89e58c6f3c26f1dcea4f183734b4",
+          "source": "B02-v3.jpg",
+          "review_notes_ours": "Lower-lip-to-boots detail with hand behind hip and bag. Wearer-left slit, full hem and boots retained; soft contact shadows in grass. Full face not assessable.",
+          "identity_scope": "not_assessable_full_face_cropped"
+        },
+        {
+          "id": "B03",
+          "sha256": "575eb7200d897c243b92f188d4e89e2477de67f6583eeec8c98f8bd1b40cb910",
+          "source": "B03-v2.jpg",
+          "review_notes_ours": "Full front; original identity reference used directly, less doll-like gloss; matched diffuse meadow illumination and grounded boots. Major pineapples, leaves, red flowers, halter and slit retained.",
+          "identity_scope": "visible_face_qualitative_reference_comparison"
+        },
+        {
+          "id": "B04",
+          "sha256": "259b824350fd4520a85812a247d88d5d03504e69bb44fd6d4181c194624fd32b",
+          "source": "B04-v4.jpg",
+          "review_notes_ours": "Tight torso view; rejected redesigned dress replaced with accurate crossed patterned halter, cutouts and pineapple/floral layout. Both hands now hold bag at centre; reviewed fingers. Full face cropped out.",
+          "identity_scope": "not_assessable_full_face_cropped"
+        },
+        {
+          "id": "B05",
+          "sha256": "aa31c15df0fd6d96afebadbd8feb2b3e6424d9ba99833620ce7c14bcf738714c",
+          "source": "B05-v2.jpg",
+          "review_notes_ours": "Rear three-quarter; bare back and crossing narrow straps, no bow/panel. Natural profile, hands and bag; ground contact under diffuse meadow light.",
+          "identity_scope": "profile_only"
+        }
+      ],
+      "client_acceptance": null
+    }
+  ]
+}

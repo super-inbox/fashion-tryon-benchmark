@@ -1,0 +1,42 @@
+# Fashion try-on benchmark
+
+Eight real-world fashion image requests copied from `agentic-adhoc/design-agent-v0/eval/real-projects/projects`, with original brief images and embedded-reference documents. The older cardigan inputs were recovered from `curify-gtm/client_VC_portfolio/fashion-model-08-28`.
+
+## Get the complete inputs
+
+Binary inputs use Git LFS, including the 308 MB original A+ workbook. Install Git LFS before cloning:
+
+```sh
+git lfs install
+git clone https://github.com/super-inbox/fashion-tryon-benchmark.git
+cd fashion-tryon-benchmark
+git lfs pull
+python3 scripts/verify_inputs.py
+```
+
+A source-code ZIP or clone without LFS may contain pointers instead of images. The verifier detects this.
+
+## Cases
+
+| Example | Source classification | Input files |
+| --- | --- | --- |
+| [Cardigan model swap](projects/2026-08-28-client-006-fashion-model-swap/README.md) | client | 14 |
+| [Five-image fashion lookbook](projects/2026-09-10-lead-003-fashion-lookbook-set/README.md) | lead | 41 |
+| [Brazil ecommerce styles A and B](projects/2026-09-15-shein-image-test/README.md) | lead | 24 |
+| [Printed/plaid garment swap](projects/2026-09-21-shein-image-plaid/README.md) | unclassified_source_assets | 6 |
+| [Fashion main image and A+](projects/2026-09-23-lead-006-fashion-main-aplus/README.md) | lead | 8 |
+| [Suit from design and fabric references](projects/2026-09-26-dayang-suit-image-test/README.md) | unclassified_source_assets | 11 |
+| [Loungewear model image](projects/2026-10-06-loungewear-model-image/README.md) | lead | 42 |
+| [Kidswear front/back outfit swap](projects/2026-10-15-kidswear-mannequin-outfit-swap/README.md) | unclassified_source_assets | 7 |
+
+## Reproduce a request
+
+Read the case README, original brief and source-record.json where supplied. Pass the original garment/model/pose/scene references according to their assigned roles. Open XLSX, DOCX and PDF briefs in a compatible viewer: embedded images, cell positions and formatting are part of the request. Do not use generated historical outputs as input references. Save new runs under an ignored `outputs/` directory, recording model/version, prompt, input hashes, seed where supported, and output hashes.
+
+This is an input benchmark, not a claim of deterministic image regeneration or client-approved ground truth. The original client/lead classification and quote attribution are preserved. Asset-only cases remain unclassified. Missing garment measurement sheets are not reconstructed or fabricated.
+
+## Scope and provenance
+
+`manifest.json` records every copied source file, byte count and SHA-256. Copies are byte-identical; caches and a duplicate workbook are omitted. Historical source-record paths are retained as evidence; current input paths are listed in the manifest and case README. Revision history is context only; revision attachments and previous generated deliverables are not included in this initial-request corpus.
+
+Fashion videos/OOTD, garment colour retouching, wedding imagery and product-only jeans exports are outside this image try-on selection. No client-key mappings or contact/contract files are included. Client-provided and third-party materials retain their existing rights; this repository does not grant a new asset licence. Public upload of the brief images was explicitly authorized by the operator on 2026-10-19.

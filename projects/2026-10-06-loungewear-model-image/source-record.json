@@ -1,0 +1,651 @@
+{
+  "schema_version": "real-0.1",
+  "project_id": "2026-10-06-lead-009-loungewear-model-image",
+  "client_id": "lead-009",
+  "category": "fashion_loungewear_model_images",
+  "primary_intent": "generate",
+  "captured_date": "2026-10-07",
+  "provenance": {
+    "kind": "inbound_rfq_not_engaged",
+    "customer_data": false,
+    "redacted": true,
+    "captured_by": "Codex at operator request",
+    "classification_provisional": true,
+    "commission_status": "Unknown. Operator calls this a client ask; paid/formal engagement not established. Clarification requested during capture; no answer at capture time.",
+    "notes": "Real external brief and feedback, not synthetic. Provisional lead classification prevents asserting commissioned customer data. Retrospective capture from this conversation, supplied files and QA notes. Existing asset folder retained; pseudonymous record ID does not rename it. Only this structured record is newly committed; existing published client-brief material is not changed."
+  },
+  "initial_query": "I dropped a client ask into projects/家居服模特图 inside agentic-adhoc repo, with 生图要求.txt, model-image.png, \"拍摄\" which contains the target product, \"参考图\" that contains reference images.\nGiven our QA rubrics on generating ai fashion images. plan carefully on the generation workflow, extracting product features, generating the ai fashion image with the 生图要求 that matches the reference.",
+  "initial_query_channel": "Operator in Codex referencing supplied client brief",
+  "initial_query_verbatim": true,
+  "initial_query_attribution": {
+    "is_client_speech": false
+  },
+  "brief_quotes": [
+    {
+      "message": "先生成一张图，可以先生成1080p，然后转成4k.\n参考图的目录下 是参考图   场景也可以用这种床上的景\n要做的宽松一点\n衣服在“拍摄”目录下，请注意衣服的颜色、图案、领口、袖口、下身，以及上下身的结合效果。\n",
+      "verbatim": true,
+      "is_client_speech": "unresolved",
+      "note": "Exact supplied brief file; operator identified it as client ask, individual author not independently established."
+    }
+  ],
+  "inputs": [
+    {
+      "path": "2026-10-06-loungewear-model-image/client-brief/生图要求.txt",
+      "role": "Original brief",
+      "sha256": "0e0ac24c84f81ebb24482f34f6a45943203c45b7dc123dec8c1680638a385f6e",
+      "availability": "local evidence; not added by this capture"
+    },
+    {
+      "path": "2026-10-06-loungewear-model-image/client-brief/model-image.png",
+      "role": "Model appearance, not clothes",
+      "sha256": "ebbe3f987badfb797841ac0afbe47e20e5b816d6226fab40877aa0743be2e86c",
+      "availability": "local evidence; not added by this capture"
+    },
+    {
+      "path": "2026-10-06-loungewear-model-image/client-brief/拍摄/",
+      "count": 11,
+      "role": "Product photographs; construction, print, color and fabric authority"
+    },
+    {
+      "path": "2026-10-06-loungewear-model-image/client-brief/参考图/",
+      "count": 29,
+      "role": "Bedroom setting and pose references, not product authority"
+    },
+    {
+      "path": "2026-10-06-loungewear-model-image/feedback-v1/feedback-text.txt",
+      "role": "Revision wording",
+      "sha256": "a3b3cf6d8324fd65953ebc750f1ad9a05568788b1d6e5c79260fe4437c0d4ff9",
+      "availability": "local evidence; not added by this capture"
+    },
+    {
+      "path": "2026-10-06-loungewear-model-image/feedback-v1/defect-1.png",
+      "role": "Sleeve/cuff arrow",
+      "sha256": "617108ec8110993ee51fb6f5812a7277794ffbd15b5fbfb64f52ce86cc8be201",
+      "availability": "local evidence; not added by this capture"
+    },
+    {
+      "path": "2026-10-06-loungewear-model-image/feedback-v1/defect-2.png",
+      "role": "Pocket/fabric detail",
+      "sha256": "8c314584bc5c0f8bb01a77f037d8f69f4dd8fbe40a19d58b2f6ec93caf6bf958",
+      "availability": "local evidence; not added by this capture"
+    },
+    {
+      "path": "2026-10-06-loungewear-model-image/feedback-v1/发箍-2.jpg",
+      "role": "Chosen brown bear-ear headband reference",
+      "sha256": "7bc95fe122f2ce67fbe18acbbdf79d74e251cf800eec94991fc2834a91bcf850",
+      "availability": "local evidence; not added by this capture"
+    },
+    {
+      "path": "2026-10-06-loungewear-model-image/feedback-v1/",
+      "role": "Also includes pink headband reference and three standing pose examples; pink headband not selected"
+    },
+    {
+      "path": "2026-10-06-loungewear-model-image/feedback-v2/Weixin Image_20261006214931_59_110.jpg",
+      "role": "Feedback-v2 original product / annotated pocket evidence / conversation screenshot",
+      "sha256": "3b6cfcfa1d6d361f11059e55922b28ef8bf1db6a56560c974c74b1d133f06555",
+      "availability": "local evidence; not added by this capture"
+    },
+    {
+      "path": "2026-10-06-loungewear-model-image/feedback-v2/Weixin Image_20261006214951_60_110.png",
+      "role": "Feedback-v2 original product / annotated pocket evidence / conversation screenshot",
+      "sha256": "0ab9d7f010a787a8ed13d3ce0bbbbe91383ef2f2c886532ab7b6f9dbe2d6427f",
+      "availability": "local evidence; not added by this capture"
+    },
+    {
+      "path": "2026-10-06-loungewear-model-image/feedback-v2/Weixin Image_20261006215013_61_110.png",
+      "role": "Feedback-v2 original product / annotated pocket evidence / conversation screenshot",
+      "sha256": "345f8afab2b026b1ec2bec63a9311d834da54b48e8b9efdddd5a9378d06504da",
+      "availability": "local evidence; not added by this capture"
+    },
+    {
+      "path": "2026-10-06-loungewear-model-image/feedback-v2/Weixin Image_20261006215043_62_110.png",
+      "role": "Feedback-v2 original product / annotated pocket evidence / conversation screenshot",
+      "sha256": "c4c668623e3f568abdab84548b0e599d9c5393fd22e9fb5faf847902a8d123a1",
+      "availability": "local evidence; not added by this capture"
+    }
+  ],
+  "constraints": {
+    "hard": [
+      "One initial image, looser fit",
+      "Preserve product color, pattern, collar, cuffs, bottoms and top/bottom overlap",
+      "Product references own clothing; model reference owns appearance",
+      "Initial preview then 4K permitted by supplied brief"
+    ],
+    "soft": [
+      "Bed/bedroom scene like supplied references",
+      "Natural pose and skin, coherent light"
+    ],
+    "negative": [
+      "Invented garment construction",
+      "Unnatural texture or print",
+      "Calling an upscale native 4K",
+      "Conflating internal QA with client approval"
+    ]
+  },
+  "product_extraction": {
+    "observed": [
+      "Gray two-piece fleece set with black irregular leopard rosettes and pale pink centers",
+      "Stand collar, one full-length gray zipper, dropped shoulders, long sleeves",
+      "Two lower-front pockets, matching loose pants with elastic waist and gathered ankles"
+    ],
+    "material_name": "双面绒",
+    "material_name_source": "feedback-v1 text",
+    "fiber_composition": "unknown",
+    "extraction_error_to_preserve": "Initial prompts described generic rounded patch pockets; feedback-v2 explicitly says pockets are wrong. Treat the earlier construction interpretation as challenged, not verified. Reinspect marked source pocket geometry/opening before another generation."
+  },
+  "alternatives": [
+    {
+      "id": "initial-v1",
+      "description": "Initial seated render",
+      "shown_to_operator": true,
+      "shown_to_client": null,
+      "client_exposure_evidence": "No definitive forwarding evidence; generated tools displayed attempts to operator",
+      "made_but_not_shown": false,
+      "selected_for_delivery": false,
+      "internal_qa": "Foot clipped; texture artifacts",
+      "artifact": {
+        "path": "2026-10-06-loungewear-model-image/output/家居服-床边坐姿-v1-original.png",
+        "role": "Generated original",
+        "sha256": "9c5aa8cf9ea377907924c6d189c4d2979fe58da011535308fd8b7777635e7537",
+        "availability": "local evidence; not added by this capture"
+      }
+    },
+    {
+      "id": "initial-selected-v2",
+      "description": "Framing repair selected as initial review draft",
+      "shown_to_operator": true,
+      "shown_to_client": null,
+      "client_exposure_evidence": "No definitive forwarding evidence; generated tools displayed attempts to operator",
+      "made_but_not_shown": false,
+      "selected_for_delivery": true,
+      "internal_qa": "Full feet fixed; texture and print still fail strict QA",
+      "artifact": {
+        "path": "2026-10-06-loungewear-model-image/output/家居服-床边坐姿-v2-original.png",
+        "role": "Generated original",
+        "sha256": "bf098b8e2a072d5a09cc30a38c61969e529bdeba3c1a12ac44e651d091077617",
+        "availability": "local evidence; not added by this capture"
+      }
+    },
+    {
+      "id": "initial-v3",
+      "description": "Texture-only repair attempt",
+      "shown_to_operator": true,
+      "shown_to_client": null,
+      "client_exposure_evidence": "No definitive forwarding evidence; generated tools displayed attempts to operator",
+      "made_but_not_shown": false,
+      "selected_for_delivery": false,
+      "internal_qa": "Did not resolve fabric sufficiently",
+      "artifact_availability": "Retained in session generated-image storage / local work; not repository deliverable"
+    },
+    {
+      "id": "initial-v4",
+      "description": "Fresh product-anchored attempt",
+      "shown_to_operator": true,
+      "shown_to_client": null,
+      "client_exposure_evidence": "No definitive forwarding evidence; generated tools displayed attempts to operator",
+      "made_but_not_shown": false,
+      "selected_for_delivery": false,
+      "internal_qa": "Residual texture and clipped foot",
+      "artifact_availability": "Retained in session generated-image storage / local work; not repository deliverable"
+    },
+    {
+      "id": "r1-seated-base",
+      "description": "Headband/cuff/pocket seated edit",
+      "shown_to_operator": true,
+      "shown_to_client": null,
+      "client_exposure_evidence": "No definitive forwarding evidence; generated tools displayed attempts to operator",
+      "made_but_not_shown": false,
+      "selected_for_delivery": false,
+      "internal_qa": "Residual texture prompted surface refinement",
+      "artifact_availability": "Retained in session generated-image storage / local work; not repository deliverable"
+    },
+    {
+      "id": "r1-standing-base",
+      "description": "Standing generation from product and pose references",
+      "shown_to_operator": true,
+      "shown_to_client": null,
+      "client_exposure_evidence": "No definitive forwarding evidence; generated tools displayed attempts to operator",
+      "made_but_not_shown": false,
+      "selected_for_delivery": false,
+      "internal_qa": "Residual texture prompted surface refinement",
+      "artifact_availability": "Retained in session generated-image storage / local work; not repository deliverable"
+    },
+    {
+      "id": "r1-seated-refined",
+      "description": "Selected seated refinement",
+      "shown_to_operator": true,
+      "shown_to_client": null,
+      "client_exposure_evidence": "No definitive forwarding evidence; generated tools displayed attempts to operator",
+      "made_but_not_shown": false,
+      "selected_for_delivery": true,
+      "internal_qa": "Reduced coarse texture; exact textile reproduction unverified",
+      "artifact": {
+        "path": "2026-10-06-loungewear-model-image/output/feedback-v1-revision/seated-original.png",
+        "role": "Generated original",
+        "sha256": "f26778ba33dffcef070e21c429b5f2c6e3fd5465b6168c9ea3991efc8f382298",
+        "availability": "local evidence; not added by this capture"
+      }
+    },
+    {
+      "id": "r1-standing-refined",
+      "description": "Selected standing refinement",
+      "shown_to_operator": true,
+      "shown_to_client": true,
+      "client_exposure_evidence": "feedback-v2 annotated watermarked standing image",
+      "made_but_not_shown": false,
+      "selected_for_delivery": true,
+      "internal_qa": "Client marked pockets; surface/print still challenged",
+      "artifact": {
+        "path": "2026-10-06-loungewear-model-image/output/feedback-v1-revision/standing-original.png",
+        "role": "Generated original",
+        "sha256": "a7f544c3de8723a20680017f73e0a8caab1ff876cf65101cf7ff1a2ce95a43ac",
+        "availability": "local evidence; not added by this capture"
+      }
+    }
+  ],
+  "selection": {
+    "chosen": [
+      "r1-seated-refined",
+      "r1-standing-refined"
+    ],
+    "selected_by": "assistant for operator review",
+    "chosen_rationale": "Reduced coarse texture and cleaner cuffs/pockets relative to prior attempts; new standing pose added.",
+    "rationale_given": true,
+    "client_selection": null,
+    "note": "Packaging and watermark requests are not garment acceptance. Feedback-v2 supports scene/model only."
+  },
+  "rejections": [
+    {
+      "option_id": "initial-v1",
+      "rejected_by": "assistant_internal_qa",
+      "reason_ours": "Foot clipped; texture artifacts",
+      "reason_verbatim": null,
+      "rationale_given": true
+    },
+    {
+      "option_id": "initial-v3",
+      "rejected_by": "assistant_internal_qa",
+      "reason_ours": "Did not resolve fabric sufficiently",
+      "reason_verbatim": null,
+      "rationale_given": true
+    },
+    {
+      "option_id": "initial-v4",
+      "rejected_by": "assistant_internal_qa",
+      "reason_ours": "Residual texture and clipped foot",
+      "reason_verbatim": null,
+      "rationale_given": true
+    },
+    {
+      "option_id": "r1-seated-base",
+      "rejected_by": "assistant_internal_qa",
+      "reason_ours": "Residual texture prompted surface refinement",
+      "reason_verbatim": null,
+      "rationale_given": true
+    },
+    {
+      "option_id": "r1-standing-base",
+      "rejected_by": "assistant_internal_qa",
+      "reason_ours": "Residual texture prompted surface refinement",
+      "reason_verbatim": null,
+      "rationale_given": true
+    },
+    {
+      "option_id": "feedback-v1 pair; annotated standing identified",
+      "rejected_by": "client",
+      "reason_verbatim": "口袋不对呀",
+      "rationale_given": true,
+      "reason_class": "garment_construction",
+      "scope": "pockets, not whole scene/model"
+    }
+  ],
+  "feedback": [
+    {
+      "round": 1,
+      "message": "A. 面料材质叫双面绒 可以把材质特性的提示词写进去.\nB. 这个咖色的发箍, with reference images.\nc. Fix the existing two defects.\nD. 站起来的也做一张 with standing examples.",
+      "verbatim": true,
+      "is_client_speech": "unresolved",
+      "source": "2026-10-06-loungewear-model-image/feedback-v1/feedback-text.txt",
+      "note": "Supplied bilingual revision note; author identity not confirmed. Keep assistant interpretation separate.",
+      "changed": [
+        "Added 双面绒 material prompt",
+        "Added brown bear-ear lace-bow headband from second reference",
+        "Smoothed sleeve endings and flattened pocket edges",
+        "Generated standing front view and subsequent surface refinement for both views"
+      ],
+      "invariants": [
+        "Product color family, two-piece outfit, loose fit, model appearance, neutral bedroom"
+      ],
+      "input_version": "initial-selected-v2",
+      "output_version": "r1-seated-refined + r1-standing-refined",
+      "internal_assessment": "Improved but residual branching texture and inaccurate print remained; surface became smoother/shorter-pile than product."
+    },
+    {
+      "round": 2,
+      "message": "Client says the pockets are wrong, accepts scene/model, finds the first image’s leopard appearance odd, and requests slippers.",
+      "verbatim": false,
+      "is_client_speech": true,
+      "source": "2026-10-06-loungewear-model-image/feedback-v2/",
+      "note": "See individual screenshot transcriptions below for exact visible wording; combined summary is not verbatim. Image-specific referent of 第一张 is not definitively established.",
+      "client_messages": [
+        {
+          "message": "口袋不对呀",
+          "verbatim": true,
+          "is_client_speech": true
+        },
+        {
+          "message": "场景模特可以，就是这个第一张衣服豹纹看起来怪怪的",
+          "verbatim": true,
+          "is_client_speech": true
+        },
+        {
+          "message": "穿双拖鞋",
+          "verbatim": true,
+          "is_client_speech": true
+        }
+      ],
+      "operator_messages": [
+        {
+          "message": "老板 您看一下",
+          "verbatim": true,
+          "is_client_speech": false
+        },
+        {
+          "message": "嗯 场景模特可以吗",
+          "verbatim": true,
+          "is_client_speech": false
+        },
+        {
+          "message": "好的",
+          "verbatim": true,
+          "is_client_speech": false
+        }
+      ],
+      "attribution_basis": "Screenshot left-side replies are counterparty feedback; right-side bubbles are operator responses. Names/contact details not transcribed.",
+      "changed": [],
+      "invariants": [
+        "Scene and model are explicitly accepted by client; preserve their direction in next revision"
+      ],
+      "requested_changes": [
+        "Correct both pockets to annotated actual garment",
+        "Correct unnatural leopard/fabric appearance; confirm which image 第一张 refers to if necessary",
+        "Add slippers"
+      ],
+      "input_version": "feedback-v1 delivery; screenshot shows watermarked standing image",
+      "output_version": null,
+      "status": "captured_pending_revision",
+      "date_note": "Screenshot message timestamps unavailable; filename dates suggest Oct 6, captured Oct 7. Do not infer exact message times."
+    }
+  ],
+  "preference_memory": {
+    "scope": "project",
+    "accepted_signals": [
+      {
+        "signal": "Scene and model acceptable",
+        "source": "feedback-v2 client message",
+        "verbatim": "场景模特可以"
+      }
+    ],
+    "rejected_signals": [
+      {
+        "signal": "Pocket construction mismatch",
+        "source": "feedback-v2 client message"
+      },
+      {
+        "signal": "Leopard pattern/fabric appearance looks odd",
+        "source": "feedback-v2 client message"
+      }
+    ],
+    "requested_signals": [
+      {
+        "signal": "Slippers",
+        "source": "feedback-v2 client message"
+      },
+      {
+        "signal": "Brown headband, double-sided fleece, standing view",
+        "source": "feedback-v1 supplied note; attribution unresolved"
+      }
+    ]
+  },
+  "project_state": {
+    "status": "in_revision",
+    "locked_invariants": [
+      "Client-accepted scene/model direction",
+      "Product references remain authority for garment",
+      "Keep loose fit and coordinated top/bottom"
+    ],
+    "pending": [
+      "Resolve pocket construction using source arrows",
+      "Correct pattern/material realism",
+      "Add slippers",
+      "Confirm commission classification"
+    ],
+    "not_done_this_turn": "No feedback-v2 image generation; operator asked for capture first."
+  },
+  "deliverables": [
+    {
+      "type": "initial_seated_review",
+      "count": 1,
+      "formats": [
+        "PNG",
+        "ZIP"
+      ],
+      "native_pixels": [
+        1254,
+        1254
+      ],
+      "delivery_pixels": [
+        4096,
+        4096
+      ],
+      "upscaled": true
+    },
+    {
+      "type": "feedback_v1_seated_and_standing",
+      "count": 2,
+      "formats": [
+        "PNG",
+        "ZIP"
+      ],
+      "native_pixels": [
+        1254,
+        1254
+      ],
+      "delivery_pixels": [
+        4096,
+        4096
+      ],
+      "upscaled": true
+    },
+    {
+      "type": "watermarked_feedback_v1_pair",
+      "count": 2,
+      "formats": [
+        "PNG",
+        "ZIP"
+      ],
+      "watermark": {
+        "method": "existing curify-frontend/scripts/lib/watermark.cjs applyTiledWatermark",
+        "rotation_degrees": -30,
+        "opacity": 0.15,
+        "logo_width_fraction": 0.22,
+        "spacing_factor": 1.8
+      }
+    }
+  ],
+  "process_findings": [
+    "Whole-frame prompts and local edits retained coarse branching fleece artifacts across attempts.",
+    "Material naming plus fine-surface refinement reduced artifacts but oversmoothed pile; this was not client acceptance.",
+    "A pocket-count check passed internally while pocket geometry still failed client review. Presence/count is insufficient: inspect opening orientation, outline, dimensions and placement separately.",
+    "4K files were explicitly disclosed resamples; upscaling did not resolve texture defects."
+  ],
+  "outcome": {
+    "status": "in_revision",
+    "client_satisfied": null,
+    "notes": "Partial positive feedback on scene/model, explicit negative on pockets and print/material appearance. Revised garment fidelity not accepted. Feedback-v2 changes pending; no final success or killed-job claim."
+  },
+  "artifact_manifest": [
+    {
+      "path": "2026-10-06-loungewear-model-image/output/QA-review.txt",
+      "role": "Delivered file or generation/QA record",
+      "sha256": "be1fea9bc9f2486e5e61765c82edfcab1ac80186702ccd769126589595af45e7",
+      "availability": "local evidence; not added by this capture"
+    },
+    {
+      "path": "2026-10-06-loungewear-model-image/output/feedback-v1-revision/feedback-v1-4K-images.zip",
+      "role": "Delivered file or generation/QA record",
+      "sha256": "5b70283e1210872559bf54594e0db00736aaa958e2c682d9487514482a4fe8f7",
+      "availability": "local evidence; not added by this capture"
+    },
+    {
+      "path": "2026-10-06-loungewear-model-image/output/feedback-v1-revision/revision-QA.txt",
+      "role": "Delivered file or generation/QA record",
+      "sha256": "6f04b23f04ded3d2802d1743d3202ad37407fff51872eb4acbeab8e364d40329",
+      "availability": "local evidence; not added by this capture"
+    },
+    {
+      "path": "2026-10-06-loungewear-model-image/output/feedback-v1-revision/seated-4K-upscaled.png",
+      "role": "Delivered file or generation/QA record",
+      "sha256": "ee0477bd9ed6ba92ecb309799bcd21f81628ac5e37f34a036f4bc598266faa79",
+      "availability": "local evidence; not added by this capture"
+    },
+    {
+      "path": "2026-10-06-loungewear-model-image/output/feedback-v1-revision/seated-QA-detail.png",
+      "role": "Delivered file or generation/QA record",
+      "sha256": "7d91ef3e84291f58bc10459b8df1dbecf6d48aabd2b93901a5846eb4597b7768",
+      "availability": "local evidence; not added by this capture"
+    },
+    {
+      "path": "2026-10-06-loungewear-model-image/output/feedback-v1-revision/seated-original.png",
+      "role": "Delivered file or generation/QA record",
+      "sha256": "f26778ba33dffcef070e21c429b5f2c6e3fd5465b6168c9ea3991efc8f382298",
+      "availability": "local evidence; not added by this capture"
+    },
+    {
+      "path": "2026-10-06-loungewear-model-image/output/feedback-v1-revision/seated-prompt.txt",
+      "role": "Delivered file or generation/QA record",
+      "sha256": "487f8ddd68dc49f565ff1f767d8af319abd65bd3a6b969adf9a06537b16d2f76",
+      "availability": "local evidence; not added by this capture"
+    },
+    {
+      "path": "2026-10-06-loungewear-model-image/output/feedback-v1-revision/standing-4K-upscaled.png",
+      "role": "Delivered file or generation/QA record",
+      "sha256": "28b88273040ec2d5bd37f98dd85ce9eb326fa916cc29c3bc422bba113a429f76",
+      "availability": "local evidence; not added by this capture"
+    },
+    {
+      "path": "2026-10-06-loungewear-model-image/output/feedback-v1-revision/standing-QA-detail.png",
+      "role": "Delivered file or generation/QA record",
+      "sha256": "ef88f3f708c51edcd93a4df1714c49ad1b9ff024e99093fd4a5059d6d4570733",
+      "availability": "local evidence; not added by this capture"
+    },
+    {
+      "path": "2026-10-06-loungewear-model-image/output/feedback-v1-revision/standing-original.png",
+      "role": "Delivered file or generation/QA record",
+      "sha256": "a7f544c3de8723a20680017f73e0a8caab1ff876cf65101cf7ff1a2ce95a43ac",
+      "availability": "local evidence; not added by this capture"
+    },
+    {
+      "path": "2026-10-06-loungewear-model-image/output/feedback-v1-revision/standing-prompt.txt",
+      "role": "Delivered file or generation/QA record",
+      "sha256": "78e42a5155a3bf2030e15dcedcdac69587f41732e39219f93db3f34ba1e99d1e",
+      "availability": "local evidence; not added by this capture"
+    },
+    {
+      "path": "2026-10-06-loungewear-model-image/output/feedback-v1-revision/surface-refinement-prompt.txt",
+      "role": "Delivered file or generation/QA record",
+      "sha256": "d6db96488815ed3d624cff5430b9db8b30c9463bc8743cea8e1bb0bf87701e6b",
+      "availability": "local evidence; not added by this capture"
+    },
+    {
+      "path": "2026-10-06-loungewear-model-image/output/feedback-v1-watermarked/feedback-v1-4K-curify-watermarked/seated-4K-curify-watermarked.png",
+      "role": "Delivered file or generation/QA record",
+      "sha256": "2d669da4f9e74b0d0d1025df05ed922dbb907866a033f5473c19758da3630eb7",
+      "availability": "local evidence; not added by this capture"
+    },
+    {
+      "path": "2026-10-06-loungewear-model-image/output/feedback-v1-watermarked/feedback-v1-4K-curify-watermarked/standing-4K-curify-watermarked.png",
+      "role": "Delivered file or generation/QA record",
+      "sha256": "ee554bde2385070cf170e323acf4313ba0b1e8029efebfd4065d7e7b72c399fa",
+      "availability": "local evidence; not added by this capture"
+    },
+    {
+      "path": "2026-10-06-loungewear-model-image/output/feedback-v1-watermarked/feedback-v1-4K-curify-watermarked.zip",
+      "role": "Delivered file or generation/QA record",
+      "sha256": "4da89670c7eaef9039b6ba759725e888481e4852891a0ead7cf2d1d277921090",
+      "availability": "local evidence; not added by this capture"
+    },
+    {
+      "path": "2026-10-06-loungewear-model-image/output/feedback-v1-watermarked/seated-4K-curify-watermarked.png",
+      "role": "Delivered file or generation/QA record",
+      "sha256": "2d669da4f9e74b0d0d1025df05ed922dbb907866a033f5473c19758da3630eb7",
+      "availability": "local evidence; not added by this capture"
+    },
+    {
+      "path": "2026-10-06-loungewear-model-image/output/feedback-v1-watermarked/standing-4K-curify-watermarked.png",
+      "role": "Delivered file or generation/QA record",
+      "sha256": "ee554bde2385070cf170e323acf4313ba0b1e8029efebfd4065d7e7b72c399fa",
+      "availability": "local evidence; not added by this capture"
+    },
+    {
+      "path": "2026-10-06-loungewear-model-image/output/framing-repair-prompt.txt",
+      "role": "Delivered file or generation/QA record",
+      "sha256": "0a4bf237442d68380ffb99671f973a10515619a2c6ec8fe4a7f111ddc18ef117",
+      "availability": "local evidence; not added by this capture"
+    },
+    {
+      "path": "2026-10-06-loungewear-model-image/output/fresh-attempt-prompt.txt",
+      "role": "Delivered file or generation/QA record",
+      "sha256": "cf55bda76931057ee434b62c44d9d629e7597f1143fe44af9e6f6c241cc06eb0",
+      "availability": "local evidence; not added by this capture"
+    },
+    {
+      "path": "2026-10-06-loungewear-model-image/output/generation-prompt.txt",
+      "role": "Delivered file or generation/QA record",
+      "sha256": "b26cbdfc675bc3113fbd68fc3a6b8b5b853e7738fa574e5a5f250e06f134e66a",
+      "availability": "local evidence; not added by this capture"
+    },
+    {
+      "path": "2026-10-06-loungewear-model-image/output/texture-repair-prompt.txt",
+      "role": "Delivered file or generation/QA record",
+      "sha256": "f2c99df0790b6d4a44ab3bc709f2e6272f05001b84248c3806796ce4ad73619a",
+      "availability": "local evidence; not added by this capture"
+    },
+    {
+      "path": "2026-10-06-loungewear-model-image/output/workflow-and-product-features.txt",
+      "role": "Delivered file or generation/QA record",
+      "sha256": "9924757b0af706a40aa2c72d1bb8c135d8162d293519c25d8e2d59fcaab1a5d9",
+      "availability": "local evidence; not added by this capture"
+    },
+    {
+      "path": "2026-10-06-loungewear-model-image/output/家居服-床边坐姿-1080-preview.png",
+      "role": "Delivered file or generation/QA record",
+      "sha256": "43538336f08f5a18ab55451f1a471d084f33a5f73134ca7555b42ccecc1b87d8",
+      "availability": "local evidence; not added by this capture"
+    },
+    {
+      "path": "2026-10-06-loungewear-model-image/output/家居服-床边坐姿-4K-upscaled.png",
+      "role": "Delivered file or generation/QA record",
+      "sha256": "3f85a7c45ff5e5b0768dc99dd4fdaa994c4e6cbc9e8e3293701c07bfb1777610",
+      "availability": "local evidence; not added by this capture"
+    },
+    {
+      "path": "2026-10-06-loungewear-model-image/output/家居服-床边坐姿-v1-original.png",
+      "role": "Delivered file or generation/QA record",
+      "sha256": "9c5aa8cf9ea377907924c6d189c4d2979fe58da011535308fd8b7777635e7537",
+      "availability": "local evidence; not added by this capture"
+    },
+    {
+      "path": "2026-10-06-loungewear-model-image/output/家居服-床边坐姿-v2-original.png",
+      "role": "Delivered file or generation/QA record",
+      "sha256": "bf098b8e2a072d5a09cc30a38c61969e529bdeba3c1a12ac44e651d091077617",
+      "availability": "local evidence; not added by this capture"
+    },
+    {
+      "path": "2026-10-06-loungewear-model-image/output/家居服模特图-4K.zip",
+      "role": "Delivered file or generation/QA record",
+      "sha256": "922029147aa0182e6f91b7e3d54e507a83360f5fffcb2584e49af49d8ade0e4d",
+      "availability": "local evidence; not added by this capture"
+    }
+  ]
+}

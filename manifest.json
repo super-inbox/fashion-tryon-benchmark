@@ -1,0 +1,1039 @@
+{
+  "schema_version": 1,
+  "source_repository": "https://github.com/super-inbox/agentic-adhoc",
+  "source_head": "35661bdb20ef0add4b1d0240174f49f1e03cc75e",
+  "source_note": "Includes local, untracked client-brief assets; source HEAD alone cannot recover them. SHA-256 identifies the actual copied bytes.",
+  "import_date": "2026-10-19",
+  "cases": [
+    {
+      "id": "2026-08-28-client-006-fashion-model-swap",
+      "title": "Cardigan model swap",
+      "files": [
+        {
+          "path": "projects/2026-08-28-client-006-fashion-model-swap/source-record.json",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-08-28-client-006-fashion-model-swap.json",
+          "bytes": 13874,
+          "sha256": "2ecf1f6f5900678e80a6a5d284d1aec36aa0a15cc5ce7236d474c786a7c4037f"
+        },
+        {
+          "path": "projects/2026-08-28-client-006-fashion-model-swap/client-brief/clothing-test.jpeg",
+          "source": "curify-gtm/client_VC_portfolio/fashion-model-08-28/clothing-test.jpeg",
+          "bytes": 1265777,
+          "sha256": "0af978aff25e6331884d27a510ff94368f741dcc906410d456e14839fc794d14"
+        },
+        {
+          "path": "projects/2026-08-28-client-006-fashion-model-swap/client-brief/model-ref.jpeg",
+          "source": "curify-gtm/client_VC_portfolio/fashion-model-08-28/model-ref.jpeg",
+          "bytes": 136966,
+          "sha256": "2040dde3fc8f477b1bef362bbd4a0e54c1df45b28e5a7b08a1010b2d46ea1bfa"
+        },
+        {
+          "path": "projects/2026-08-28-client-006-fashion-model-swap/client-brief/model-refs/1b1bcef8-4ddb-40ef-9a2d-51ec6c75732f.jpeg",
+          "source": "curify-gtm/client_VC_portfolio/fashion-model-08-28/model-refs/1b1bcef8-4ddb-40ef-9a2d-51ec6c75732f.jpeg",
+          "bytes": 59664,
+          "sha256": "a3cb19ba9bb22d5751d813cc07fe5f85bf452e31bfdf28b4f0aa13131d6e8fa6"
+        },
+        {
+          "path": "projects/2026-08-28-client-006-fashion-model-swap/client-brief/model-refs/337a74b6-bab6-4436-b79a-1f1be34b9d60.jpeg",
+          "source": "curify-gtm/client_VC_portfolio/fashion-model-08-28/model-refs/337a74b6-bab6-4436-b79a-1f1be34b9d60.jpeg",
+          "bytes": 516861,
+          "sha256": "0236f4c4660f92f422f0f2ee37f8e519c524fc678c2bca881c65b7351cda0b5d"
+        },
+        {
+          "path": "projects/2026-08-28-client-006-fashion-model-swap/client-brief/model-refs/338acc89-da9f-427f-bb89-b1ce3aaf6030.webp",
+          "source": "curify-gtm/client_VC_portfolio/fashion-model-08-28/model-refs/338acc89-da9f-427f-bb89-b1ce3aaf6030.webp",
+          "bytes": 127196,
+          "sha256": "e45d919b38956dc5a4920074d3a3e02cf1c7019a88869459a3c13e306312f4ad"
+        },
+        {
+          "path": "projects/2026-08-28-client-006-fashion-model-swap/client-brief/model-refs/6cc7352a-72cf-4c85-b401-a34e20341905.jpeg",
+          "source": "curify-gtm/client_VC_portfolio/fashion-model-08-28/model-refs/6cc7352a-72cf-4c85-b401-a34e20341905.jpeg",
+          "bytes": 97737,
+          "sha256": "77e948be345df3c771a9982fc785c5c40fd3f851119e23376b79f9f82a97b5e2"
+        },
+        {
+          "path": "projects/2026-08-28-client-006-fashion-model-swap/client-brief/model-refs/83412cfa-7f3d-4ae6-908b-e99d6467e5ff.jpeg",
+          "source": "curify-gtm/client_VC_portfolio/fashion-model-08-28/model-refs/83412cfa-7f3d-4ae6-908b-e99d6467e5ff.jpeg",
+          "bytes": 62438,
+          "sha256": "08ba05bd44a0b2d7417081d5f17c8c7753420f6bfa3c97ef3daf3edec041c6ff"
+        },
+        {
+          "path": "projects/2026-08-28-client-006-fashion-model-swap/client-brief/model-refs/c8891722-5087-4bee-a70b-ec0f99447307.webp",
+          "source": "curify-gtm/client_VC_portfolio/fashion-model-08-28/model-refs/c8891722-5087-4bee-a70b-ec0f99447307.webp",
+          "bytes": 130308,
+          "sha256": "a7f9ddca0824099ec9e6e39e7103c89dd00925ef76db1d0b70c1b1e05384c1aa"
+        },
+        {
+          "path": "projects/2026-08-28-client-006-fashion-model-swap/client-brief/model-refs/ca61dace-c645-4ead-b864-410b7095bc48.webp",
+          "source": "curify-gtm/client_VC_portfolio/fashion-model-08-28/model-refs/ca61dace-c645-4ead-b864-410b7095bc48.webp",
+          "bytes": 117842,
+          "sha256": "ea070c9dd2740d4492f1f573117d695222a52b3abd56fcc839fd4c337f42afba"
+        },
+        {
+          "path": "projects/2026-08-28-client-006-fashion-model-swap/client-brief/model-refs/d9381667-6208-4154-84c4-177f453d5cfc.webp",
+          "source": "curify-gtm/client_VC_portfolio/fashion-model-08-28/model-refs/d9381667-6208-4154-84c4-177f453d5cfc.webp",
+          "bytes": 127196,
+          "sha256": "e45d919b38956dc5a4920074d3a3e02cf1c7019a88869459a3c13e306312f4ad"
+        },
+        {
+          "path": "projects/2026-08-28-client-006-fashion-model-swap/client-brief/model-refs/e0542f50-db4b-40c1-9884-82c3ac3396a8.jpeg",
+          "source": "curify-gtm/client_VC_portfolio/fashion-model-08-28/model-refs/e0542f50-db4b-40c1-9884-82c3ac3396a8.jpeg",
+          "bytes": 412661,
+          "sha256": "22a54136d5531962da192679d65a8780d502801230f0e181645dab1105a8ef14"
+        },
+        {
+          "path": "projects/2026-08-28-client-006-fashion-model-swap/client-brief/model-refs/ed72c63e-3b9f-4900-bae2-e761f1708e9b.jpeg",
+          "source": "curify-gtm/client_VC_portfolio/fashion-model-08-28/model-refs/ed72c63e-3b9f-4900-bae2-e761f1708e9b.jpeg",
+          "bytes": 52755,
+          "sha256": "35423ab76b331a54c462b24720e1aa624277c7a45db506fba33af6d0a4c166d4"
+        },
+        {
+          "path": "projects/2026-08-28-client-006-fashion-model-swap/client-brief/model-refs/fba9cd91-9272-4d5a-917c-1faf0cb4a259.webp",
+          "source": "curify-gtm/client_VC_portfolio/fashion-model-08-28/model-refs/fba9cd91-9272-4d5a-917c-1faf0cb4a259.webp",
+          "bytes": 122054,
+          "sha256": "75f99000104b837c9e43f394dc17bfdaa173020e83db8ce5026121edee991609"
+        },
+        {
+          "path": "projects/2026-08-28-client-006-fashion-model-swap/client-brief/model-refs/model-ref.jpeg",
+          "source": "curify-gtm/client_VC_portfolio/fashion-model-08-28/model-refs/model-ref.jpeg",
+          "bytes": 136966,
+          "sha256": "2040dde3fc8f477b1bef362bbd4a0e54c1df45b28e5a7b08a1010b2d46ea1bfa"
+        }
+      ],
+      "record_class": "client",
+      "customer_data": true,
+      "reproduction_scope": "initial request; historical outputs and revision assets are not benchmark inputs"
+    },
+    {
+      "id": "2026-09-10-lead-003-fashion-lookbook-set",
+      "title": "Five-image fashion lookbook",
+      "files": [
+        {
+          "path": "projects/2026-09-10-lead-003-fashion-lookbook-set/source-record.json",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-10-lead-003-fashion-lookbook-set.json",
+          "bytes": 153772,
+          "sha256": "991626269a6fbebf495676907cec53fc5058638b63e833acd788d4be087be889"
+        },
+        {
+          "path": "projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/SWGQ305139022+SWGQ110019014/SWGQ110019014/SWGQ110019014 (1).jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/SWGQ305139022+SWGQ110019014/SWGQ110019014/SWGQ110019014 (1).jpg",
+          "bytes": 5421347,
+          "sha256": "8708c42827118adacf05bcb7b20b08b3860a80308804972b8f416b9411db6483"
+        },
+        {
+          "path": "projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/SWGQ305139022+SWGQ110019014/SWGQ110019014/SWGQ110019014 (1).png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/SWGQ305139022+SWGQ110019014/SWGQ110019014/SWGQ110019014 (1).png",
+          "bytes": 14103314,
+          "sha256": "1eb902f4febea0ed2ac546cfc7c8c7c7714b24e7b42c538fb5a302934ce88dca"
+        },
+        {
+          "path": "projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/SWGQ305139022+SWGQ110019014/SWGQ110019014/SWGQ110019014 (10).jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/SWGQ305139022+SWGQ110019014/SWGQ110019014/SWGQ110019014 (10).jpg",
+          "bytes": 15476961,
+          "sha256": "86357dcabe37ccb410435cd97c862d48784782d9a0ffcc071f68db69a3982187"
+        },
+        {
+          "path": "projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/SWGQ305139022+SWGQ110019014/SWGQ110019014/SWGQ110019014 (11).jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/SWGQ305139022+SWGQ110019014/SWGQ110019014/SWGQ110019014 (11).jpg",
+          "bytes": 14827959,
+          "sha256": "09b743b7e444f1e27ae509d46cc9162b8b90f01beea97399c6d76a45fe8622fc"
+        },
+        {
+          "path": "projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/SWGQ305139022+SWGQ110019014/SWGQ110019014/SWGQ110019014 (12).jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/SWGQ305139022+SWGQ110019014/SWGQ110019014/SWGQ110019014 (12).jpg",
+          "bytes": 19738429,
+          "sha256": "53c4b111240e35a5b5568f975998271450b9585ec11e014d5c6af0a580075e03"
+        },
+        {
+          "path": "projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/SWGQ305139022+SWGQ110019014/SWGQ110019014/SWGQ110019014 (13).jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/SWGQ305139022+SWGQ110019014/SWGQ110019014/SWGQ110019014 (13).jpg",
+          "bytes": 15431493,
+          "sha256": "37d305f0e9cc68915bd9df6b3795d45e6d92ec76f2215165968e1ffd648e2562"
+        },
+        {
+          "path": "projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/SWGQ305139022+SWGQ110019014/SWGQ110019014/SWGQ110019014 (14).jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/SWGQ305139022+SWGQ110019014/SWGQ110019014/SWGQ110019014 (14).jpg",
+          "bytes": 16473094,
+          "sha256": "8bbaf795bf9a1c0fa98d6dd0ac068d02c4970cbb880d664a266bbca68d6106c3"
+        },
+        {
+          "path": "projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/SWGQ305139022+SWGQ110019014/SWGQ110019014/SWGQ110019014 (2).jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/SWGQ305139022+SWGQ110019014/SWGQ110019014/SWGQ110019014 (2).jpg",
+          "bytes": 5008524,
+          "sha256": "da126e749ceeb22acefe04e22d455b47edf2a81ded20ee78f2d18c084ed71a37"
+        },
+        {
+          "path": "projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/SWGQ305139022+SWGQ110019014/SWGQ110019014/SWGQ110019014 (2).png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/SWGQ305139022+SWGQ110019014/SWGQ110019014/SWGQ110019014 (2).png",
+          "bytes": 13552140,
+          "sha256": "ef5c49ca25319ec2e30f360882adbc80da44e6ce3981b50a5d9e2e22fddee568"
+        },
+        {
+          "path": "projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/SWGQ305139022+SWGQ110019014/SWGQ110019014/SWGQ110019014 (3).jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/SWGQ305139022+SWGQ110019014/SWGQ110019014/SWGQ110019014 (3).jpg",
+          "bytes": 19395955,
+          "sha256": "9053f5a6ea54534aeab0b10d7a4367a58e1d8e57d5b9622b7a5c99fda4abdc38"
+        },
+        {
+          "path": "projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/SWGQ305139022+SWGQ110019014/SWGQ110019014/SWGQ110019014 (4).jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/SWGQ305139022+SWGQ110019014/SWGQ110019014/SWGQ110019014 (4).jpg",
+          "bytes": 9067464,
+          "sha256": "683ee56d01b5508a88f34a7040e25d26f091e2b79849225d6a088a29f397cc88"
+        },
+        {
+          "path": "projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/SWGQ305139022+SWGQ110019014/SWGQ110019014/SWGQ110019014 (5).jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/SWGQ305139022+SWGQ110019014/SWGQ110019014/SWGQ110019014 (5).jpg",
+          "bytes": 15424331,
+          "sha256": "a38e4f414d6c1fc6ee3674e9ac28a0cc0ef56cf6c195ece6b724f9a7583449e3"
+        },
+        {
+          "path": "projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/SWGQ305139022+SWGQ110019014/SWGQ110019014/SWGQ110019014 (6).jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/SWGQ305139022+SWGQ110019014/SWGQ110019014/SWGQ110019014 (6).jpg",
+          "bytes": 15414078,
+          "sha256": "7856f1f3c9cd10152837e794ed03aea3fdcec778c9729db90d0aaf495e523bc5"
+        },
+        {
+          "path": "projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/SWGQ305139022+SWGQ110019014/SWGQ110019014/SWGQ110019014 (7).jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/SWGQ305139022+SWGQ110019014/SWGQ110019014/SWGQ110019014 (7).jpg",
+          "bytes": 17993382,
+          "sha256": "79892cdc25d52ea2d7688d888cb5a45ee236fdead8cde3ac07be9498d262b245"
+        },
+        {
+          "path": "projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/SWGQ305139022+SWGQ110019014/SWGQ110019014/SWGQ110019014 (8).jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/SWGQ305139022+SWGQ110019014/SWGQ110019014/SWGQ110019014 (8).jpg",
+          "bytes": 10611401,
+          "sha256": "c64039d2f00714414caea1a7d5574a585823d3e88e279d274b68743c796edba2"
+        },
+        {
+          "path": "projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/SWGQ305139022+SWGQ110019014/SWGQ110019014/SWGQ110019014 (9).jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/SWGQ305139022+SWGQ110019014/SWGQ110019014/SWGQ110019014 (9).jpg",
+          "bytes": 19564170,
+          "sha256": "964e4f5e094c49611926661f43cbef3dbf51b3917522e817fe37c4287cbaa7e8"
+        },
+        {
+          "path": "projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/SWGQ305139022+SWGQ110019014/SWGQ305139022/SWGQ305139022 (1).jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/SWGQ305139022+SWGQ110019014/SWGQ305139022/SWGQ305139022 (1).jpg",
+          "bytes": 6235765,
+          "sha256": "a1471d17c42befa5c98253acf5f64d9ea0a65bc70cbb94ff412b1ed50b0c513f"
+        },
+        {
+          "path": "projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/SWGQ305139022+SWGQ110019014/SWGQ305139022/SWGQ305139022 (1).png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/SWGQ305139022+SWGQ110019014/SWGQ305139022/SWGQ305139022 (1).png",
+          "bytes": 13483027,
+          "sha256": "5aa28bf55f662e0d2fe44a79a2d813d2aa3d73c497c38f441afdd3577fc7d11d"
+        },
+        {
+          "path": "projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/SWGQ305139022+SWGQ110019014/SWGQ305139022/SWGQ305139022 (10).jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/SWGQ305139022+SWGQ110019014/SWGQ305139022/SWGQ305139022 (10).jpg",
+          "bytes": 21614690,
+          "sha256": "48fe691c055fb03ef0ea602b44514c5555d837ec164711c5394aa38782d4b886"
+        },
+        {
+          "path": "projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/SWGQ305139022+SWGQ110019014/SWGQ305139022/SWGQ305139022 (11).jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/SWGQ305139022+SWGQ110019014/SWGQ305139022/SWGQ305139022 (11).jpg",
+          "bytes": 22445819,
+          "sha256": "2ac363589ce065f9b3a54b18fb6fbaab78992f6cd5b3640dc7fa10fc8f7c6ffd"
+        },
+        {
+          "path": "projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/SWGQ305139022+SWGQ110019014/SWGQ305139022/SWGQ305139022 (2).jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/SWGQ305139022+SWGQ110019014/SWGQ305139022/SWGQ305139022 (2).jpg",
+          "bytes": 6093160,
+          "sha256": "f6fab2140e389ae5465d869ee31fbf636fcd6b69101dc55ad8cb8794c90ab966"
+        },
+        {
+          "path": "projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/SWGQ305139022+SWGQ110019014/SWGQ305139022/SWGQ305139022 (2).png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/SWGQ305139022+SWGQ110019014/SWGQ305139022/SWGQ305139022 (2).png",
+          "bytes": 13348165,
+          "sha256": "bdcb91810147446970c58f594562ae181fdab3048387a5cb7e53ada669803839"
+        },
+        {
+          "path": "projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/SWGQ305139022+SWGQ110019014/SWGQ305139022/SWGQ305139022 (3).jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/SWGQ305139022+SWGQ110019014/SWGQ305139022/SWGQ305139022 (3).jpg",
+          "bytes": 18983117,
+          "sha256": "ad228d1fc55a4cac6037e0e3c97aa9f43fa1e8163a76b3782fb11bd75df0da7e"
+        },
+        {
+          "path": "projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/SWGQ305139022+SWGQ110019014/SWGQ305139022/SWGQ305139022 (4).jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/SWGQ305139022+SWGQ110019014/SWGQ305139022/SWGQ305139022 (4).jpg",
+          "bytes": 10322707,
+          "sha256": "c7226340b9fea3efb4f69f963f464b74eedb1c5f24daf19e066c645cd379e869"
+        },
+        {
+          "path": "projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/SWGQ305139022+SWGQ110019014/SWGQ305139022/SWGQ305139022 (5).jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/SWGQ305139022+SWGQ110019014/SWGQ305139022/SWGQ305139022 (5).jpg",
+          "bytes": 23567370,
+          "sha256": "093aeedbbe41ab2171920302a42a56d66160b8c2f6ae204c806c7daa08953a84"
+        },
+        {
+          "path": "projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/SWGQ305139022+SWGQ110019014/SWGQ305139022/SWGQ305139022 (6).jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/SWGQ305139022+SWGQ110019014/SWGQ305139022/SWGQ305139022 (6).jpg",
+          "bytes": 22964193,
+          "sha256": "022760904dfff9b61ec9710e31fe0319ec785e007fce9bd6f71ea1b8c965737f"
+        },
+        {
+          "path": "projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/SWGQ305139022+SWGQ110019014/SWGQ305139022/SWGQ305139022 (7).jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/SWGQ305139022+SWGQ110019014/SWGQ305139022/SWGQ305139022 (7).jpg",
+          "bytes": 15942175,
+          "sha256": "7c1d031d71467cf62c30ccd96dd9c6efefd7ee02c2c8154506dd3db9bdeb041b"
+        },
+        {
+          "path": "projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/SWGQ305139022+SWGQ110019014/SWGQ305139022/SWGQ305139022 (8).jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/SWGQ305139022+SWGQ110019014/SWGQ305139022/SWGQ305139022 (8).jpg",
+          "bytes": 13746648,
+          "sha256": "775695c766a7e6b5bf118e4ea675c1ca6beef0ffd2058a6bda7541c337391ffa"
+        },
+        {
+          "path": "projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/SWGQ305139022+SWGQ110019014/SWGQ305139022/SWGQ305139022 (9).jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/SWGQ305139022+SWGQ110019014/SWGQ305139022/SWGQ305139022 (9).jpg",
+          "bytes": 15529464,
+          "sha256": "84819302a0466b2e12a13f55b26c8bc7579e050e64080813e50188b59298bf93"
+        },
+        {
+          "path": "projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/SWGQ305139022+SWGQ110019014/包参考.png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/SWGQ305139022+SWGQ110019014/包参考.png",
+          "bytes": 445410,
+          "sha256": "efe87f8f0a424ff05a2bca6c3982e4449ccbcb1aca576dac8618fd83c30e5f64"
+        },
+        {
+          "path": "projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/SWGQ305139022+SWGQ110019014/场景动作参考.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/SWGQ305139022+SWGQ110019014/场景动作参考.jpg",
+          "bytes": 415135,
+          "sha256": "f0c50a997473e3b0ae24369384025bcc1adb489e327abcdc0da7ab4bdc685847"
+        },
+        {
+          "path": "projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/SWGQ305139022+SWGQ110019014/场景动作参考1.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/SWGQ305139022+SWGQ110019014/场景动作参考1.jpg",
+          "bytes": 301039,
+          "sha256": "5b9da8052bb5ae454389ec8ce45ad86d5f043695a7a2084189b1134bc2274def"
+        },
+        {
+          "path": "projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/SWGQ305139022+SWGQ110019014/耳环参考12.png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/SWGQ305139022+SWGQ110019014/耳环参考12.png",
+          "bytes": 1142872,
+          "sha256": "77b943e872bd6ba2ddfc66a075747260b749d7249c3ff78524d02575f89bd2db"
+        },
+        {
+          "path": "projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/SWGQ305139022+SWGQ110019014/鞋子参考（1） (7).png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/SWGQ305139022+SWGQ110019014/鞋子参考（1） (7).png",
+          "bytes": 295328,
+          "sha256": "0696fc88a7600536049ef191bc893b7d5657d4d08ece6dbdc8bcbddea469a714"
+        },
+        {
+          "path": "projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/夏可品牌AI生图规范.pdf",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/夏可品牌AI生图规范.pdf",
+          "bytes": 18489963,
+          "sha256": "92baceaeff248b1fece538f54765cc77a77c3c69d210d18426d00029f044175a"
+        },
+        {
+          "path": "projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/模特形象/参考对标图（不可直接用）.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/模特形象/参考对标图（不可直接用）.jpg",
+          "bytes": 7804565,
+          "sha256": "54751af7ea1b2f08f366a517c80820ee790f4d0c5c2716dbdbe89f525abebc07"
+        },
+        {
+          "path": "projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/模特形象/右.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/模特形象/右.jpg",
+          "bytes": 9350112,
+          "sha256": "5cc2c5343c571a54b781d1ff21d8c371d29e8ba7dfe9dae8d4de4bef04f83598"
+        },
+        {
+          "path": "projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/模特形象/左.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/模特形象/左.jpg",
+          "bytes": 9534599,
+          "sha256": "06f8d3e02a861b746676861bd7f67a5e56adb40bcf80285dc098a06df744b302"
+        },
+        {
+          "path": "projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/模特形象/模特形象.png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/模特形象/模特形象.png",
+          "bytes": 1390134,
+          "sha256": "3eb80b98cb499950b2f888645cb0e2abc1cad9d8e72d0fca9da91594c4d9d3db"
+        },
+        {
+          "path": "projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/模特形象/正.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/模特形象/正.jpg",
+          "bytes": 2340648,
+          "sha256": "bcc1452b98ab214d7912b8850945207d45ffef5a81e43fb4c18683eaf4e7f340"
+        },
+        {
+          "path": "projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/生图要求.txt",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-10-lead-003-fashion-lookbook-set/client-brief/生图要求.txt",
+          "bytes": 348,
+          "sha256": "807ccfc257746564a66404fc56a6268c53902d9b22a1522614dcc4a8116f0813"
+        }
+      ],
+      "record_class": "lead",
+      "customer_data": false,
+      "reproduction_scope": "initial request; historical outputs and revision assets are not benchmark inputs"
+    },
+    {
+      "id": "2026-09-15-shein-image-test",
+      "title": "Brazil ecommerce styles A and B",
+      "files": [
+        {
+          "path": "projects/2026-09-15-shein-image-test/source-record.json",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-15-lead-005-fashion-ecommerce-test.json",
+          "bytes": 68597,
+          "sha256": "6d16762b0a625c8c9e98099a1f30eae7da39f006460ade9260103af655f3997f"
+        },
+        {
+          "path": "projects/2026-09-15-shein-image-test/client-brief/A款/姿势参考/21qLjWuSTcKiL7rHuV3MUQ.png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-15-shein-image-test/client-brief/A款/姿势参考/21qLjWuSTcKiL7rHuV3MUQ.png",
+          "bytes": 1797760,
+          "sha256": "b73fe69935f3dace6e6e84d98e80873314f4a38c24f7bd330c271a917f07bea5"
+        },
+        {
+          "path": "projects/2026-09-15-shein-image-test/client-brief/A款/姿势参考/AiarrcQxFm-A_Sa3xAZFeYlBKLxr2pOP.png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-15-shein-image-test/client-brief/A款/姿势参考/AiarrcQxFm-A_Sa3xAZFeYlBKLxr2pOP.png",
+          "bytes": 1744720,
+          "sha256": "013f2689f6f0577beca870227c9ddec9445c81eec3feb1cc5c9ff908d2bc0059"
+        },
+        {
+          "path": "projects/2026-09-15-shein-image-test/client-brief/A款/姿势参考/AiarrcQxFm90Skq-fGlAmrnMXR_-RBvG.png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-15-shein-image-test/client-brief/A款/姿势参考/AiarrcQxFm90Skq-fGlAmrnMXR_-RBvG.png",
+          "bytes": 2670354,
+          "sha256": "35567075cb6d59921ae02e93eb138fcf74b92cdc7049d981ddbacf06d964c04a"
+        },
+        {
+          "path": "projects/2026-09-15-shein-image-test/client-brief/A款/姿势参考/AiarrcQxFm9HmVugRpVLqqGXm3qbxdOe.png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-15-shein-image-test/client-brief/A款/姿势参考/AiarrcQxFm9HmVugRpVLqqGXm3qbxdOe.png",
+          "bytes": 3788258,
+          "sha256": "a8bef2288cc4eb38179bbe037c7ba7a8585e4314026df8d6aced677013e1674e"
+        },
+        {
+          "path": "projects/2026-09-15-shein-image-test/client-brief/A款/姿势参考/fbulxoCRSH2asnlGyDOGXQ.png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-15-shein-image-test/client-brief/A款/姿势参考/fbulxoCRSH2asnlGyDOGXQ.png",
+          "bytes": 2008809,
+          "sha256": "81b434838816edd8c5c3f48862d010d9a83d89791c1cdd97d53a34faa86c6b28"
+        },
+        {
+          "path": "projects/2026-09-15-shein-image-test/client-brief/A款/搭配需求（不用看脸）/CYhQSSbcQ2OrE-f9lcR51Q.png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-15-shein-image-test/client-brief/A款/搭配需求（不用看脸）/CYhQSSbcQ2OrE-f9lcR51Q.png",
+          "bytes": 1481645,
+          "sha256": "0c75a097cb1aec4731ac9923cff095425864c436c193492aa9914248cb42815c"
+        },
+        {
+          "path": "projects/2026-09-15-shein-image-test/client-brief/A款/样衣图/AiarrcQxFm-WJrjE4fNBZKtmurkCDSZQ.png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-15-shein-image-test/client-brief/A款/样衣图/AiarrcQxFm-WJrjE4fNBZKtmurkCDSZQ.png",
+          "bytes": 8340527,
+          "sha256": "c695c3fb208fd51cafb2e12e67db41aa459275abebce246a87da7a9cda3dc47d"
+        },
+        {
+          "path": "projects/2026-09-15-shein-image-test/client-brief/A款/样衣图/DPv8rxGRRR68Y2QiB_eVNw.jpeg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-15-shein-image-test/client-brief/A款/样衣图/DPv8rxGRRR68Y2QiB_eVNw.jpeg",
+          "bytes": 1395510,
+          "sha256": "43589e7a98432a7c47cbe4f895e3427ad0ce21f9c1126fe844534672493d1f76"
+        },
+        {
+          "path": "projects/2026-09-15-shein-image-test/client-brief/A款/样衣图/zFsqtX0FSMSXwdEPAY7kFA.jpeg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-15-shein-image-test/client-brief/A款/样衣图/zFsqtX0FSMSXwdEPAY7kFA.jpeg",
+          "bytes": 1588355,
+          "sha256": "496d6f8ec04a15aab3e2bb0d279f0488a22fd0d2cf37c81e9422727d6c345dc1"
+        },
+        {
+          "path": "projects/2026-09-15-shein-image-test/client-brief/A款/模版以及模特/03FsVYmIRz20ESspbhyy_w.png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-15-shein-image-test/client-brief/A款/模版以及模特/03FsVYmIRz20ESspbhyy_w.png",
+          "bytes": 6822979,
+          "sha256": "c1b2994d6d92d8d2dcc5cf3c00898aa281a81bc79b200ae923b2213f05e640fd"
+        },
+        {
+          "path": "projects/2026-09-15-shein-image-test/client-brief/A款/模版以及模特/_GINdA4NTjKK5XzX8_vw8A.png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-15-shein-image-test/client-brief/A款/模版以及模特/_GINdA4NTjKK5XzX8_vw8A.png",
+          "bytes": 4025761,
+          "sha256": "c9d41be2ada6553800da95e4a50a6984528bf12ad24ad61af12e4d2fcad741fa"
+        },
+        {
+          "path": "projects/2026-09-15-shein-image-test/client-brief/A款/模版以及模特/_itTfhOUQJSKfzmjZ1GcEg.png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-15-shein-image-test/client-brief/A款/模版以及模特/_itTfhOUQJSKfzmjZ1GcEg.png",
+          "bytes": 13333954,
+          "sha256": "98f165c99805c0b9d523e1f6da1bae03ccd8f3bbe50982029991c6743e07766e"
+        },
+        {
+          "path": "projects/2026-09-15-shein-image-test/client-brief/B款/姿势参考/RyydB7FvTl-fFJ3Pa0KUDQ.png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-15-shein-image-test/client-brief/B款/姿势参考/RyydB7FvTl-fFJ3Pa0KUDQ.png",
+          "bytes": 3075346,
+          "sha256": "559eea14b70c89a7313120bb9fc51c9f197502c4bc4346797fbdab635095bc48"
+        },
+        {
+          "path": "projects/2026-09-15-shein-image-test/client-brief/B款/姿势参考/_kthmSoHRne3hIegtQ6e6g.png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-15-shein-image-test/client-brief/B款/姿势参考/_kthmSoHRne3hIegtQ6e6g.png",
+          "bytes": 3225201,
+          "sha256": "0af98f865a9313cc9aa169380fa94849bc89104b359db89744d7d38268dbdce8"
+        },
+        {
+          "path": "projects/2026-09-15-shein-image-test/client-brief/B款/姿势参考/akuvbHARSbO4nxJTLweonw.png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-15-shein-image-test/client-brief/B款/姿势参考/akuvbHARSbO4nxJTLweonw.png",
+          "bytes": 2898353,
+          "sha256": "c63799fece4fa00b5a22ade115729cf5806b0e245cb02c89172573361cf87f8a"
+        },
+        {
+          "path": "projects/2026-09-15-shein-image-test/client-brief/B款/姿势参考/kKbQ3UePShK5PyLjMswOlA.png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-15-shein-image-test/client-brief/B款/姿势参考/kKbQ3UePShK5PyLjMswOlA.png",
+          "bytes": 3994276,
+          "sha256": "a37cd0baae255887e898f9d8606f2aefa65f585e18f7c4aa448040475a8920e4"
+        },
+        {
+          "path": "projects/2026-09-15-shein-image-test/client-brief/B款/姿势参考/图片_005_21.png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-15-shein-image-test/client-brief/B款/姿势参考/图片_005_21.png",
+          "bytes": 2913444,
+          "sha256": "d721964921d76c9a0d30992276c9a0da322da07b407fbc9110224851bf51a596"
+        },
+        {
+          "path": "projects/2026-09-15-shein-image-test/client-brief/B款/搭配需求（不用看脸）/FCAwY9BVQDuJPrLKwt7FQg.png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-15-shein-image-test/client-brief/B款/搭配需求（不用看脸）/FCAwY9BVQDuJPrLKwt7FQg.png",
+          "bytes": 1381259,
+          "sha256": "c527c5f81f0c443b91c4e5ed1c29c599f96f720c327058eaa1ec5b3e61fa7b07"
+        },
+        {
+          "path": "projects/2026-09-15-shein-image-test/client-brief/B款/样衣图/AiarrcQxFm-e1VQHgz5BfLn7BqxE45Wx.png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-15-shein-image-test/client-brief/B款/样衣图/AiarrcQxFm-e1VQHgz5BfLn7BqxE45Wx.png",
+          "bytes": 8236094,
+          "sha256": "2426ecf3de307e46484393ab07dc1a4246e95d02a3248a925bbbd478b17a9f13"
+        },
+        {
+          "path": "projects/2026-09-15-shein-image-test/client-brief/B款/样衣图/ejhBO8X8TpKTxrEdbA2pwQ.jpeg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-15-shein-image-test/client-brief/B款/样衣图/ejhBO8X8TpKTxrEdbA2pwQ.jpeg",
+          "bytes": 1398767,
+          "sha256": "21e0fd9781980d830be63f26760c7118372ea827694746ecf244b6d6a80dce21"
+        },
+        {
+          "path": "projects/2026-09-15-shein-image-test/client-brief/B款/样衣图/sKPJ0w1gQVeg9JMTYGNxaw.jpeg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-15-shein-image-test/client-brief/B款/样衣图/sKPJ0w1gQVeg9JMTYGNxaw.jpeg",
+          "bytes": 1398927,
+          "sha256": "c6e7d17a1c327d60d8b2f24a42408f2574035215de327470cf46498fff7b6b6c"
+        },
+        {
+          "path": "projects/2026-09-15-shein-image-test/client-brief/B款/模版以及模特/3cp9t1zJT9uzMQSfKCA7vw.jpeg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-15-shein-image-test/client-brief/B款/模版以及模特/3cp9t1zJT9uzMQSfKCA7vw.jpeg",
+          "bytes": 851996,
+          "sha256": "99fd26a4563001720306dac3792225a383d048c5f3f52b0bcd1620206c8dadb5"
+        },
+        {
+          "path": "projects/2026-09-15-shein-image-test/client-brief/B款/模版以及模特/T2AjlH5NRzCoUlBuyp_HiQ.jpeg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-15-shein-image-test/client-brief/B款/模版以及模特/T2AjlH5NRzCoUlBuyp_HiQ.jpeg",
+          "bytes": 311822,
+          "sha256": "e4251a67c4862fb87218fcc06bef2f9298a51276bfd75b6b0d869ed8c4119d29"
+        },
+        {
+          "path": "projects/2026-09-15-shein-image-test/client-brief/B款/模版以及模特/_9Pt2yPJT9mf7DG6lNoM3g.png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-15-shein-image-test/client-brief/B款/模版以及模特/_9Pt2yPJT9mf7DG6lNoM3g.png",
+          "bytes": 434563,
+          "sha256": "a7a763cb744b618449998fcc21c23e2f6ffb4f94279f240cf0d984ee4181052f"
+        }
+      ],
+      "record_class": "lead",
+      "customer_data": false,
+      "reproduction_scope": "initial request; historical outputs and revision assets are not benchmark inputs"
+    },
+    {
+      "id": "2026-09-21-shein-image-plaid",
+      "title": "Printed/plaid garment swap",
+      "files": [
+        {
+          "path": "projects/2026-09-21-shein-image-plaid/client-brief/Weixin Image_2026-09-21_185312_876.png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-21-shein-image-plaid/client-brief/Weixin Image_2026-09-21_185312_876.png",
+          "bytes": 5268053,
+          "sha256": "575fa82eb53cf78324d0e2e5f3e8e940d29f19f197353c098802e009b264ba14"
+        },
+        {
+          "path": "projects/2026-09-21-shein-image-plaid/client-brief/Weixin Image_2026-09-21_185321_055.png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-21-shein-image-plaid/client-brief/Weixin Image_2026-09-21_185321_055.png",
+          "bytes": 4270989,
+          "sha256": "85b1bcfd436aa5a7142db48337ca8f089565c58a1f0a9ba3956d350dd87cad65"
+        },
+        {
+          "path": "projects/2026-09-21-shein-image-plaid/client-brief/Weixin Image_2026-09-21_185328_365.png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-21-shein-image-plaid/client-brief/Weixin Image_2026-09-21_185328_365.png",
+          "bytes": 4422726,
+          "sha256": "220cdbc468b90f37d9a18b7223423d84861b2cf3f9cfbaa89ea60463cb11ab72"
+        },
+        {
+          "path": "projects/2026-09-21-shein-image-plaid/client-brief/Weixin Image_2026-09-21_185337_076.png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-21-shein-image-plaid/client-brief/Weixin Image_2026-09-21_185337_076.png",
+          "bytes": 4987312,
+          "sha256": "e7db3e3efc5d155d0f29e4001a03c85f178c796451fd85dda7920b9d2256b1b0"
+        },
+        {
+          "path": "projects/2026-09-21-shein-image-plaid/client-brief/Weixin Image_2026-09-21_185343_474.png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-21-shein-image-plaid/client-brief/Weixin Image_2026-09-21_185343_474.png",
+          "bytes": 4875367,
+          "sha256": "2554db015ef0f8442adda538bd6b78d542d103b8adf7c426b62238f2382c9e7d"
+        },
+        {
+          "path": "projects/2026-09-21-shein-image-plaid/client-brief/印花款式换衣需求测试 .xlsx",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-21-shein-image-plaid/client-brief/印花款式换衣需求测试 .xlsx",
+          "bytes": 16669027,
+          "sha256": "6d74304e4e339f6152841f09c8c62c9bcd3be54dde2b59d4ebc1fd2c0ffd50f3"
+        }
+      ],
+      "record_class": "unclassified_source_assets",
+      "customer_data": null,
+      "reproduction_scope": "initial request; historical outputs and revision assets are not benchmark inputs"
+    },
+    {
+      "id": "2026-09-23-lead-006-fashion-main-aplus",
+      "title": "Fashion main image and A+",
+      "files": [
+        {
+          "path": "projects/2026-09-23-lead-006-fashion-main-aplus/source-record.json",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-23-lead-006-fashion-main-aplus.json",
+          "bytes": 62900,
+          "sha256": "30eba91bdeb3c730e65e585c729cc7ed2e08ae41afa6474e9f12cd3a36eeb3f3"
+        },
+        {
+          "path": "projects/2026-09-23-lead-006-fashion-main-aplus/client-brief/brief-cells.json",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-23-lead-006-fashion-main-aplus/client-brief/brief-cells.json",
+          "bytes": 1976,
+          "sha256": "f63bf609e930f346563e25cd88e5bd3e505e4cb0c58112e0fbdb0f428126f2ce"
+        },
+        {
+          "path": "projects/2026-09-23-lead-006-fashion-main-aplus/client-brief/brief.xlsx",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-23-lead-006-fashion-main-aplus/client-brief/brief.xlsx",
+          "bytes": 308218842,
+          "sha256": "f431260543e548dfa8f82e64ac873515237eccfe858c9445e0c2925fd9631a14"
+        },
+        {
+          "path": "projects/2026-09-23-lead-006-fashion-main-aplus/client-brief/qa-rubric.json",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-23-lead-006-fashion-main-aplus/client-brief/qa-rubric.json",
+          "bytes": 21295,
+          "sha256": "6f5bf56c80121591cfa789c18a229f188b11897e7550b47eea089a90f7ef0594"
+        },
+        {
+          "path": "projects/2026-09-23-lead-006-fashion-main-aplus/references/aplus-layout-reference.png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-23-lead-006-fashion-main-aplus/references/aplus-layout-reference.png",
+          "bytes": 1278130,
+          "sha256": "bbf8aead59b89606ad50b1cd767592e7b36264bf743a20ae214ae1437c0eafae"
+        },
+        {
+          "path": "projects/2026-09-23-lead-006-fashion-main-aplus/references/length-reference.png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-23-lead-006-fashion-main-aplus/references/length-reference.png",
+          "bytes": 1799963,
+          "sha256": "5ac1b0f6da1cdf55f16446c641b877ec7e18453efe97eae48f7659e5a6bda0ba"
+        },
+        {
+          "path": "projects/2026-09-23-lead-006-fashion-main-aplus/references/pose-reference.png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-23-lead-006-fashion-main-aplus/references/pose-reference.png",
+          "bytes": 115208,
+          "sha256": "49951db92fda0c7d965f4be61360d4e5d71fe561e6cb36c7bc08cce23ed64b18"
+        },
+        {
+          "path": "projects/2026-09-23-lead-006-fashion-main-aplus/references/top-reference.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-23-lead-006-fashion-main-aplus/references/top-reference.jpg",
+          "bytes": 276895,
+          "sha256": "4894549b4d71051866fe4618bf66c1c18d3226b58a798570f963036c1a436a09"
+        },
+        {
+          "path": "projects/2026-09-23-lead-006-fashion-main-aplus/references/trouser-reference.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-23-lead-006-fashion-main-aplus/references/trouser-reference.jpg",
+          "bytes": 196344,
+          "sha256": "02d1c5335a7404d4faf6d862c5acd49cad3b38af10c0d4dd9e2d74d1b24c735f"
+        }
+      ],
+      "record_class": "lead",
+      "customer_data": false,
+      "reproduction_scope": "initial request; historical outputs and revision assets are not benchmark inputs"
+    },
+    {
+      "id": "2026-09-26-dayang-suit-image-test",
+      "title": "Suit from design and fabric references",
+      "files": [
+        {
+          "path": "projects/2026-09-26-dayang-suit-image-test/client-brief/服装AIGC外协试稿制作要求.docx",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-26-dayang-suit-image-test/client-brief/服装AIGC外协试稿制作要求.docx",
+          "bytes": 14285,
+          "sha256": "5289d9c12bfba431c3030d1fef4c4626eaa09848531572f7b77b9f8d64d0124b"
+        },
+        {
+          "path": "projects/2026-09-26-dayang-suit-image-test/client-brief/模特姿态+模卡/模特图.png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-26-dayang-suit-image-test/client-brief/模特姿态+模卡/模特图.png",
+          "bytes": 9309075,
+          "sha256": "c77ee05adb7f2df866ae5576d8913455f79e94d1e8171c6e16ebfd96b3ef5b6c"
+        },
+        {
+          "path": "projects/2026-09-26-dayang-suit-image-test/client-brief/模特姿态+模卡/模特姿态参考图.jpeg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-26-dayang-suit-image-test/client-brief/模特姿态+模卡/模特姿态参考图.jpeg",
+          "bytes": 47964,
+          "sha256": "6034e4e11f564c167f5d27cfd3f94b0f5428613aa7696da9df281ea0e3fcc567"
+        },
+        {
+          "path": "projects/2026-09-26-dayang-suit-image-test/client-brief/西装款式线稿图/Notch Slant Flap 2SB.png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-26-dayang-suit-image-test/client-brief/西装款式线稿图/Notch Slant Flap 2SB.png",
+          "bytes": 3510746,
+          "sha256": "3216a7958bf1e7018cf8ad3a75e9744085fd5f91f508b4f1dc61b216db6a8b55"
+        },
+        {
+          "path": "projects/2026-09-26-dayang-suit-image-test/client-brief/西装款式线稿图/Tie Knot & Pocket Square Reference.jpeg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-26-dayang-suit-image-test/client-brief/西装款式线稿图/Tie Knot & Pocket Square Reference.jpeg",
+          "bytes": 246968,
+          "sha256": "74ba4cfbe995e0966e2753f86c93561425352ff95b267443d970c05a1b03448e"
+        },
+        {
+          "path": "projects/2026-09-26-dayang-suit-image-test/client-brief/西装款式线稿图/Trouser sketch.png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-26-dayang-suit-image-test/client-brief/西装款式线稿图/Trouser sketch.png",
+          "bytes": 4913699,
+          "sha256": "31c73edb922489d94bdc01f1c896b1735c782e20f0d6aabbb2c64ab3b8958b16"
+        },
+        {
+          "path": "projects/2026-09-26-dayang-suit-image-test/client-brief/西装款式线稿图/格纹比例参考.png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-26-dayang-suit-image-test/client-brief/西装款式线稿图/格纹比例参考.png",
+          "bytes": 1434525,
+          "sha256": "899e7ead25db8fd90b887bddc3e76f3e4d85c0552b14743043add9dfc1ec23c2"
+        },
+        {
+          "path": "projects/2026-09-26-dayang-suit-image-test/client-brief/西装款式线稿图/面料图.png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-26-dayang-suit-image-test/client-brief/西装款式线稿图/面料图.png",
+          "bytes": 1723927,
+          "sha256": "22020a87059fdd8a802c0655f85fa39787ee7a40d126fc89e7be11aeb8a64188"
+        },
+        {
+          "path": "projects/2026-09-26-dayang-suit-image-test/client-brief/配饰穿搭/皮鞋.jpeg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-26-dayang-suit-image-test/client-brief/配饰穿搭/皮鞋.jpeg",
+          "bytes": 8716,
+          "sha256": "c6aa1b5e9a9ded4c5f873df21666d14f6f733d12c5f15b23d0d0700976893897"
+        },
+        {
+          "path": "projects/2026-09-26-dayang-suit-image-test/client-brief/配饰穿搭/衬衫面料.jpeg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-26-dayang-suit-image-test/client-brief/配饰穿搭/衬衫面料.jpeg",
+          "bytes": 294459,
+          "sha256": "cb342d48804d26bd753dd030f8f79a7ae8aa7718b05c7b97fa579ce4c43d2e51"
+        },
+        {
+          "path": "projects/2026-09-26-dayang-suit-image-test/client-brief/配饰穿搭/领带（注意纹理）.jpeg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-26-dayang-suit-image-test/client-brief/配饰穿搭/领带（注意纹理）.jpeg",
+          "bytes": 1537300,
+          "sha256": "584d69c03aba14b8fa126a23e1b44d97a62bc16d98a3d13bb6c65533dfe85086"
+        }
+      ],
+      "record_class": "unclassified_source_assets",
+      "customer_data": null,
+      "reproduction_scope": "initial request; historical outputs and revision assets are not benchmark inputs"
+    },
+    {
+      "id": "2026-10-06-loungewear-model-image",
+      "title": "Loungewear model image",
+      "files": [
+        {
+          "path": "projects/2026-10-06-loungewear-model-image/source-record.json",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-10-06-lead-009-loungewear-model-image.json",
+          "bytes": 29567,
+          "sha256": "912d1c3a70f9b1e1868d355c23075b30f893dc027b40592c2673a5ec69c7bf7d"
+        },
+        {
+          "path": "projects/2026-10-06-loungewear-model-image/client-brief/model-image.png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-10-06-loungewear-model-image/client-brief/model-image.png",
+          "bytes": 1661012,
+          "sha256": "ebbe3f987badfb797841ac0afbe47e20e5b816d6226fab40877aa0743be2e86c"
+        },
+        {
+          "path": "projects/2026-10-06-loungewear-model-image/client-brief/参考图/0.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-10-06-loungewear-model-image/client-brief/参考图/0.jpg",
+          "bytes": 1672893,
+          "sha256": "34193aa2e92ad600d1fd039b978504f3d94013319f9c56f3378552b635654f36"
+        },
+        {
+          "path": "projects/2026-10-06-loungewear-model-image/client-brief/参考图/01.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-10-06-loungewear-model-image/client-brief/参考图/01.jpg",
+          "bytes": 1584577,
+          "sha256": "8704b8b6953701a5a0032d1c25ce08e10412551e2b69014059e8797d7eb6d370"
+        },
+        {
+          "path": "projects/2026-10-06-loungewear-model-image/client-brief/参考图/010.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-10-06-loungewear-model-image/client-brief/参考图/010.jpg",
+          "bytes": 1713801,
+          "sha256": "9fa6a44f79309d3a2e7d20f95b6af5caa416315fd5e010682c4418dec54ee333"
+        },
+        {
+          "path": "projects/2026-10-06-loungewear-model-image/client-brief/参考图/02.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-10-06-loungewear-model-image/client-brief/参考图/02.jpg",
+          "bytes": 1833155,
+          "sha256": "fb0b61ffdaf3056e598bae3d94d5919cd96dc7181d934954fd8195f3c1a24c0b"
+        },
+        {
+          "path": "projects/2026-10-06-loungewear-model-image/client-brief/参考图/032.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-10-06-loungewear-model-image/client-brief/参考图/032.jpg",
+          "bytes": 1451835,
+          "sha256": "d4f9781651ffd167f783cb1264fb7f007a50ab7cf0c3fa66c362707bf58f6a1f"
+        },
+        {
+          "path": "projects/2026-10-06-loungewear-model-image/client-brief/参考图/033.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-10-06-loungewear-model-image/client-brief/参考图/033.jpg",
+          "bytes": 1421920,
+          "sha256": "0183e627d778d1dcd83576a708eb517bd43a4adbce614816352ff89f5bf6fe55"
+        },
+        {
+          "path": "projects/2026-10-06-loungewear-model-image/client-brief/参考图/034.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-10-06-loungewear-model-image/client-brief/参考图/034.jpg",
+          "bytes": 1425455,
+          "sha256": "83ee9fd0b89a6faba1e7245c59d0f29e60dd506d35875c9fd56b736fbd5378b7"
+        },
+        {
+          "path": "projects/2026-10-06-loungewear-model-image/client-brief/参考图/04.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-10-06-loungewear-model-image/client-brief/参考图/04.jpg",
+          "bytes": 1921943,
+          "sha256": "56696bf5b3980e82ebf59892fcdeb1af5b730314a6bd7c418482b842b1ae9566"
+        },
+        {
+          "path": "projects/2026-10-06-loungewear-model-image/client-brief/参考图/05.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-10-06-loungewear-model-image/client-brief/参考图/05.jpg",
+          "bytes": 1804195,
+          "sha256": "9f770011d10dfa6183c5021c3cc0ebc7192953859c34709589b2679e90a7f4cd"
+        },
+        {
+          "path": "projects/2026-10-06-loungewear-model-image/client-brief/参考图/11.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-10-06-loungewear-model-image/client-brief/参考图/11.jpg",
+          "bytes": 1747903,
+          "sha256": "fa0cb1212b1b0b8a295ac8410343ec9576138817319bb911db91bbe95b781e38"
+        },
+        {
+          "path": "projects/2026-10-06-loungewear-model-image/client-brief/参考图/13.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-10-06-loungewear-model-image/client-brief/参考图/13.jpg",
+          "bytes": 1658236,
+          "sha256": "be928cc7de181439e0b5201839875f45611e4de2fb2cb76c8d0ad9af7a3f63c9"
+        },
+        {
+          "path": "projects/2026-10-06-loungewear-model-image/client-brief/参考图/16.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-10-06-loungewear-model-image/client-brief/参考图/16.jpg",
+          "bytes": 1763737,
+          "sha256": "9a47ab751ebe86a070325ab39caf123177de87f309539e4d61b406a364bd704e"
+        },
+        {
+          "path": "projects/2026-10-06-loungewear-model-image/client-brief/参考图/20_43__13.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-10-06-loungewear-model-image/client-brief/参考图/20_43__13.jpg",
+          "bytes": 1475509,
+          "sha256": "cd462cc92be509a555ab05dbdd0383ff888a79f7b83fa0facd47d0adee821a40"
+        },
+        {
+          "path": "projects/2026-10-06-loungewear-model-image/client-brief/参考图/20_44__14.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-10-06-loungewear-model-image/client-brief/参考图/20_44__14.jpg",
+          "bytes": 1557586,
+          "sha256": "f5c4cc82cd765aa6e75107ea03043c674b676938c2ad49c2b2de57cc1c3926f9"
+        },
+        {
+          "path": "projects/2026-10-06-loungewear-model-image/client-brief/参考图/20_45__15.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-10-06-loungewear-model-image/client-brief/参考图/20_45__15.jpg",
+          "bytes": 1616170,
+          "sha256": "27483d958390ba71278000f0fc1047f1ecf0d4a4ad94ecc1296761401d2e0800"
+        },
+        {
+          "path": "projects/2026-10-06-loungewear-model-image/client-brief/参考图/20_46__16.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-10-06-loungewear-model-image/client-brief/参考图/20_46__16.jpg",
+          "bytes": 1445856,
+          "sha256": "6a769c03359b2da7017a65313ce805963f9f9585da7db4bafedf0f6424df0fd5"
+        },
+        {
+          "path": "projects/2026-10-06-loungewear-model-image/client-brief/参考图/20_47__17.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-10-06-loungewear-model-image/client-brief/参考图/20_47__17.jpg",
+          "bytes": 1486571,
+          "sha256": "63bf72fff6db7cbc7dc4b7ab9245c186dea6327d78b9423eb9d8c69dc08589ee"
+        },
+        {
+          "path": "projects/2026-10-06-loungewear-model-image/client-brief/参考图/20_48__18.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-10-06-loungewear-model-image/client-brief/参考图/20_48__18.jpg",
+          "bytes": 1683254,
+          "sha256": "605dcd890b6b9d718fc6752405510c649aac08d4652d777a7a9496612697d8f2"
+        },
+        {
+          "path": "projects/2026-10-06-loungewear-model-image/client-brief/参考图/20_49__19.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-10-06-loungewear-model-image/client-brief/参考图/20_49__19.jpg",
+          "bytes": 1556264,
+          "sha256": "fba67a03bd6adbde940b6ca334eeb30c1ea5660417809138351604ed592fd916"
+        },
+        {
+          "path": "projects/2026-10-06-loungewear-model-image/client-brief/参考图/20_50__20.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-10-06-loungewear-model-image/client-brief/参考图/20_50__20.jpg",
+          "bytes": 1606334,
+          "sha256": "2b234a4ebc335afd14d6501d8c176e436e442747cc9ab10d9d42f0f944181b5a"
+        },
+        {
+          "path": "projects/2026-10-06-loungewear-model-image/client-brief/参考图/20_51__21.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-10-06-loungewear-model-image/client-brief/参考图/20_51__21.jpg",
+          "bytes": 1662899,
+          "sha256": "314b0bf9d8d5b202ca80f7f9f98a134de47a425074f715ab7022caf4f49d2810"
+        },
+        {
+          "path": "projects/2026-10-06-loungewear-model-image/client-brief/参考图/20_52__22.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-10-06-loungewear-model-image/client-brief/参考图/20_52__22.jpg",
+          "bytes": 1500527,
+          "sha256": "1a4367d7bfe086665e713bf993482ee874ccfc52a80f1375d7748a933631e5d7"
+        },
+        {
+          "path": "projects/2026-10-06-loungewear-model-image/client-brief/参考图/20_53__23.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-10-06-loungewear-model-image/client-brief/参考图/20_53__23.jpg",
+          "bytes": 1521388,
+          "sha256": "ce1b21e639f26fd99be2ac3469bf3122c03fb0fa8a3271b7e18a849804a3bc05"
+        },
+        {
+          "path": "projects/2026-10-06-loungewear-model-image/client-brief/参考图/20_54__24.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-10-06-loungewear-model-image/client-brief/参考图/20_54__24.jpg",
+          "bytes": 1598394,
+          "sha256": "79751315fca4857a55a4a213ea03528a1a02c1e6ba717b5ec172f1e48c03f2d8"
+        },
+        {
+          "path": "projects/2026-10-06-loungewear-model-image/client-brief/参考图/20_55__25.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-10-06-loungewear-model-image/client-brief/参考图/20_55__25.jpg",
+          "bytes": 1536513,
+          "sha256": "67a72abdcbe79b8da387d84135f29672da2d4552a1fbe472d4cd07d155d0982a"
+        },
+        {
+          "path": "projects/2026-10-06-loungewear-model-image/client-brief/参考图/20_56__26.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-10-06-loungewear-model-image/client-brief/参考图/20_56__26.jpg",
+          "bytes": 1452139,
+          "sha256": "aab4e01a48fccc30cbb0c61ab9d40471b36d6cfd2af687993139c6f3042617f6"
+        },
+        {
+          "path": "projects/2026-10-06-loungewear-model-image/client-brief/参考图/20_57__27.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-10-06-loungewear-model-image/client-brief/参考图/20_57__27.jpg",
+          "bytes": 1701646,
+          "sha256": "d902a72da298d2a18466e913806c682f1cd6dfbcdc72405511d77b8d401b9416"
+        },
+        {
+          "path": "projects/2026-10-06-loungewear-model-image/client-brief/参考图/20_58__28.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-10-06-loungewear-model-image/client-brief/参考图/20_58__28.jpg",
+          "bytes": 1347794,
+          "sha256": "23abb2a4e0e689f4ff3e06e67ba53446b62d9e75b24a37de85504776923c3dd1"
+        },
+        {
+          "path": "projects/2026-10-06-loungewear-model-image/client-brief/参考图/20_59__29.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-10-06-loungewear-model-image/client-brief/参考图/20_59__29.jpg",
+          "bytes": 1393365,
+          "sha256": "589d2a8bafa800d56d1d05023e66916ee634dcdd9c8307179892bd5d6a78810c"
+        },
+        {
+          "path": "projects/2026-10-06-loungewear-model-image/client-brief/拍摄/微信图片_20261005182956_5524_653.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-10-06-loungewear-model-image/client-brief/拍摄/微信图片_20261005182956_5524_653.jpg",
+          "bytes": 6708591,
+          "sha256": "5c299eba1d712bdb3d8b356d8ba440a813adf03d3e755019d5aa909150c0dd70"
+        },
+        {
+          "path": "projects/2026-10-06-loungewear-model-image/client-brief/拍摄/微信图片_20261005182958_5525_653.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-10-06-loungewear-model-image/client-brief/拍摄/微信图片_20261005182958_5525_653.jpg",
+          "bytes": 6278920,
+          "sha256": "553dccd0d1ae9381e47d13977a827f28affd625f765f35e060fb809533576407"
+        },
+        {
+          "path": "projects/2026-10-06-loungewear-model-image/client-brief/拍摄/微信图片_20261005183000_5526_653.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-10-06-loungewear-model-image/client-brief/拍摄/微信图片_20261005183000_5526_653.jpg",
+          "bytes": 6366973,
+          "sha256": "2106f574a32ae4f209b69e746bfaf2dc98067fb3ee953dc0dfe9b606df2d2d23"
+        },
+        {
+          "path": "projects/2026-10-06-loungewear-model-image/client-brief/拍摄/微信图片_20261005183003_5527_653.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-10-06-loungewear-model-image/client-brief/拍摄/微信图片_20261005183003_5527_653.jpg",
+          "bytes": 5613863,
+          "sha256": "071f1ad1babd46b7fecec0c563b9b12b65ce088eeb52d72e3d82b7799f247643"
+        },
+        {
+          "path": "projects/2026-10-06-loungewear-model-image/client-brief/拍摄/微信图片_20261005183006_5528_653.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-10-06-loungewear-model-image/client-brief/拍摄/微信图片_20261005183006_5528_653.jpg",
+          "bytes": 6380449,
+          "sha256": "35c1de8df8e88cd769f87048844e16adda30a684f3f70938f1e8a2065b46717e"
+        },
+        {
+          "path": "projects/2026-10-06-loungewear-model-image/client-brief/拍摄/微信图片_20261005183009_5529_653.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-10-06-loungewear-model-image/client-brief/拍摄/微信图片_20261005183009_5529_653.jpg",
+          "bytes": 6741105,
+          "sha256": "8b1bf000b007c87ceb226c9991fe5e398d031db9305c6c7729c4d66505a49501"
+        },
+        {
+          "path": "projects/2026-10-06-loungewear-model-image/client-brief/拍摄/微信图片_20261005183011_5530_653.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-10-06-loungewear-model-image/client-brief/拍摄/微信图片_20261005183011_5530_653.jpg",
+          "bytes": 6513344,
+          "sha256": "5e3ab32a7467a8e6cbba523944c5979db74692fd4aee822220962d538724019a"
+        },
+        {
+          "path": "projects/2026-10-06-loungewear-model-image/client-brief/拍摄/微信图片_20261005183014_5531_653.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-10-06-loungewear-model-image/client-brief/拍摄/微信图片_20261005183014_5531_653.jpg",
+          "bytes": 6824291,
+          "sha256": "23ea55485ebe04dbab5c1baa75f9cec2595a50d122596a9b011362b27337c755"
+        },
+        {
+          "path": "projects/2026-10-06-loungewear-model-image/client-brief/拍摄/微信图片_20261005183016_5532_653.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-10-06-loungewear-model-image/client-brief/拍摄/微信图片_20261005183016_5532_653.jpg",
+          "bytes": 6648312,
+          "sha256": "8b99cc36bb49fbee907ddd7b779562c61333ea7b9c04b99b3bae0e4efc78a607"
+        },
+        {
+          "path": "projects/2026-10-06-loungewear-model-image/client-brief/拍摄/微信图片_20261005183019_5533_653.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-10-06-loungewear-model-image/client-brief/拍摄/微信图片_20261005183019_5533_653.jpg",
+          "bytes": 6444771,
+          "sha256": "1063d1d068781090315c00c36cf0f3465830a34ca3b039f8aab994b565b2b8f4"
+        },
+        {
+          "path": "projects/2026-10-06-loungewear-model-image/client-brief/拍摄/微信图片_20261005183021_5534_653.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-10-06-loungewear-model-image/client-brief/拍摄/微信图片_20261005183021_5534_653.jpg",
+          "bytes": 6385312,
+          "sha256": "0051f0bb92c7986c0dd679279d26fe2f9558de78fd3f6548d1565fd7843300e3"
+        },
+        {
+          "path": "projects/2026-10-06-loungewear-model-image/client-brief/生图要求.txt",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-10-06-loungewear-model-image/client-brief/生图要求.txt",
+          "bytes": 286,
+          "sha256": "0e0ac24c84f81ebb24482f34f6a45943203c45b7dc123dec8c1680638a385f6e"
+        }
+      ],
+      "record_class": "lead",
+      "customer_data": false,
+      "reproduction_scope": "initial request; historical outputs and revision assets are not benchmark inputs"
+    },
+    {
+      "id": "2026-10-15-kidswear-mannequin-outfit-swap",
+      "title": "Kidswear front/back outfit swap",
+      "files": [
+        {
+          "path": "projects/2026-10-15-kidswear-mannequin-outfit-swap/client-brief/Weixin Image_20261014191955_6_412.png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-10-15-kidswear-mannequin-outfit-swap/client-brief/Weixin Image_20261014191955_6_412.png",
+          "bytes": 687194,
+          "sha256": "331cfc24c7a71a92fd3d63c50cf575c9a0d0ac3a7b472485dfa1283622ce0fd7"
+        },
+        {
+          "path": "projects/2026-10-15-kidswear-mannequin-outfit-swap/client-brief/Weixin Image_20261014191957_7_412.png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-10-15-kidswear-mannequin-outfit-swap/client-brief/Weixin Image_20261014191957_7_412.png",
+          "bytes": 1415436,
+          "sha256": "a853595c10230160ed47f7e1d00d94c3892e057244e135dc050823e844c49225"
+        },
+        {
+          "path": "projects/2026-10-15-kidswear-mannequin-outfit-swap/client-brief/Weixin Image_20261014191958_8_412.png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-10-15-kidswear-mannequin-outfit-swap/client-brief/Weixin Image_20261014191958_8_412.png",
+          "bytes": 664734,
+          "sha256": "103f6b996111dc40bc2e9a36254bcd4adc3ad88ef6d7e30a3bbba0ded27bd280"
+        },
+        {
+          "path": "projects/2026-10-15-kidswear-mannequin-outfit-swap/client-brief/Weixin Image_20261014191959_9_412.png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-10-15-kidswear-mannequin-outfit-swap/client-brief/Weixin Image_20261014191959_9_412.png",
+          "bytes": 1116307,
+          "sha256": "508d038ded24a1e6dfafa94d0d9600c8dd27795f649075fad412038b5e81433a"
+        },
+        {
+          "path": "projects/2026-10-15-kidswear-mannequin-outfit-swap/client-brief/Weixin Image_20261014192009_10_412.png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-10-15-kidswear-mannequin-outfit-swap/client-brief/Weixin Image_20261014192009_10_412.png",
+          "bytes": 3338106,
+          "sha256": "61a7ad6ac8458fed45ab2b8aa3d766f69fc2d3d46dd36446197502e602397010"
+        },
+        {
+          "path": "projects/2026-10-15-kidswear-mannequin-outfit-swap/client-brief/Weixin Image_20261014192022_12_412.png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-10-15-kidswear-mannequin-outfit-swap/client-brief/Weixin Image_20261014192022_12_412.png",
+          "bytes": 3575132,
+          "sha256": "19c56b1981e90ff8d7193841a33ba28748fa307a595926ebd323b80a8a928710"
+        },
+        {
+          "path": "projects/2026-10-15-kidswear-mannequin-outfit-swap/client-brief/guidelines.txt",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-10-15-kidswear-mannequin-outfit-swap/client-brief/guidelines.txt",
+          "bytes": 227,
+          "sha256": "8f30f436a7d36a5725238840e4d8159a844aeb56c521bd0b729f4ddd68c17b42"
+        }
+      ],
+      "record_class": "unclassified_source_assets",
+      "customer_data": null,
+      "reproduction_scope": "initial request; historical outputs and revision assets are not benchmark inputs"
+    }
+  ],
+  "omissions": [
+    {
+      "source": "2026-09-23-lead-006-fashion-main-aplus/client-brief/AI工作室提格式要求 -26360（4件24张）-.xlsx",
+      "reason": "Byte-identical duplicate of client-brief/brief.xlsx"
+    },
+    {
+      "source": "2026-09-23-lead-006-fashion-main-aplus/client-brief/operator-messages.json",
+      "reason": "Internal operator conversation; replay request is preserved in source-record.json and brief-cells.json"
+    }
+  ]
+}
