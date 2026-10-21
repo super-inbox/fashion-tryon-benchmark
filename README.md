@@ -40,3 +40,16 @@ This is an input benchmark, not a claim of deterministic image regeneration or c
 `manifest.json` records every copied source file, byte count and SHA-256. Copies are byte-identical; caches and a duplicate workbook are omitted. Historical source-record paths are retained as evidence; current input paths are listed in the manifest and case README. Revision history is context only; revision attachments and previous generated deliverables are not included in this initial-request corpus.
 
 Fashion videos/OOTD, garment colour retouching, wedding imagery and product-only jeans exports are outside this image try-on selection. No client-key mappings or contact/contract files are included. Client-provided and third-party materials retain their existing rights; this repository does not grant a new asset licence. Public upload of the brief images was explicitly authorized by the operator on 2026-10-19.
+
+---
+
+## About Curify AI
+
+[Curify AI](https://curify-ai.com) builds the **deterministic production layer above foundation models** — reliable, traceable, enterprise-grade pipelines, not a prompt wrapper. Our products span two lines:
+
+- **Enterprise AI** — an industrial-grade multimodal content engine + enterprise **document intelligence** (RAG with mandatory source citation, structured extraction, on-premise; *deterministic · traceable · data stays yours*).
+- **AI-Native Product** — creator / SMB-facing generation at [curify-ai.com](https://curify-ai.com): MBTI character cards, prompt-template galleries, one-click on-brand visual assets, multilingual video, dubbing & bilingual subtitles.
+
+**Links** · Website: [curify-ai.com](https://curify-ai.com) · Mentorship (founder, Jay Wang): [MentorCruise](https://mentorcruise.com/mentor/jaywang/) · [LinkedIn](https://www.linkedin.com/in/jay-jianqiang-wang-78a6726/)
+
+Curify Studio © 2025
