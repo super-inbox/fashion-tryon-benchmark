@@ -1,0 +1,167 @@
+{
+  "status": "not_passed",
+  "method": "Assistant native-resolution visual comparison; not independent or calibrated QA.",
+  "tool": "built-in image_gen",
+  "latest_candidates": {
+    "front": "output/front-v4.png",
+    "back": "output/back-v3.png"
+  },
+  "iterations": [
+    {
+      "file": "front-v2.png",
+      "result": "Shoulder gaps restored and pink straps narrower. Navy still bright; print essentially unchanged."
+    },
+    {
+      "file": "back-v2.png",
+      "result": "Side print and pale pocket opening restored; navy wider. Rejected rear red print overcurved into hook."
+    },
+    {
+      "file": "front-v3.png",
+      "result": "Lower pale print lobe rounder. Rejected navy shifted purple; increased smoothing/texture drift."
+    },
+    {
+      "file": "front-v4.png",
+      "result": "Purple shift reduced to dark navy; shoulder gaps retained. Print and fine texture remain approximate."
+    },
+    {
+      "file": "back-v3.png",
+      "result": "Excess rear red hook reduced; side pocket pattern retained. Navy width remains exaggerated relative to source."
+    }
+  ],
+  "gates": [
+    {
+      "id": "strap_top_separation",
+      "front": "pass_visible",
+      "back": "pass_visible",
+      "note": "Two distinct straps at each shoulder; front no longer fused into broad two-colour panel."
+    },
+    {
+      "id": "strap_colour",
+      "front": "improved_not_certified",
+      "back": "improved_not_certified",
+      "note": "Navy darker and pink less orange than v1. Front/back navy still not identical in appearance, and no calibrated source colour proof."
+    },
+    {
+      "id": "strap_width_and_junction",
+      "front": "qualified",
+      "back": "fail",
+      "note": "Back navy straps widened too much; central junction broader/heavier than reference. Connection topology is correct."
+    },
+    {
+      "id": "front_print",
+      "front": "fail",
+      "back": "not_applicable",
+      "note": "Pale lower lobe improved; central lavender shape still elongated and contour placement differs. Approximate print does not satisfy strict source fidelity."
+    },
+    {
+      "id": "rear_and_side_print",
+      "front": "partially_occluded",
+      "back": "fail",
+      "note": "Rear red ribbon improved from v2, but right red/white crescent and blue-patch contour remain approximate. Visible side-panel colour variation improved."
+    },
+    {
+      "id": "pockets_and_seams",
+      "front": "partially_unverified",
+      "back": "partially_unverified",
+      "note": "Visible openings and seams present; full geometry obscured. No full pass claimed."
+    },
+    {
+      "id": "fabric",
+      "front": "unverified",
+      "back": "unverified",
+      "note": "Plausible opaque stretch material; fine source grain not reliably retained and final front surface has smoothing/texture artifacts."
+    },
+    {
+      "id": "model_and_scene",
+      "front": "qualified",
+      "back": "qualified",
+      "note": "Recognizable identity and poses maintained, but face/hair subtly rerendered; no exact-preservation claim."
+    },
+    {
+      "id": "delivery",
+      "front": "candidate_only",
+      "back": "candidate_only",
+      "note": "Native outputs stored without resizing; not approved listing assets."
+    }
+  ],
+  "next_required_changes": [
+    "Back navy width and junction proportions need a narrowly scoped repair.",
+    "Reference-accurate print contours and microtexture remain unresolved; repeated whole-garment edits have introduced regressions.",
+    "Keep v1 approval withdrawn; do not treat newer version number as pass."
+  ],
+  "generation": [
+    {
+      "source": "badcases/kidswear/images/front-v2.png",
+      "file": "front-v2.png",
+      "prompt": "Targeted product-fidelity correction of image 1, ordinary children's sportswear catalogue photograph. Keep child's face, hair, age, body proportions, pose, hands, scene and lighting unchanged. Images 2-5 are authoritative garment front/back/side references. Correct only garment to match actual product:\nMOST IMPORTANT shoulder tops: two DISTINCT slender straps per shoulder, inner dark INK NAVY and outer dusty ROSE PINK. Open narrow skin gap between the two straps from upper front attachment over shoulder. Do not merge into broad two-tone tank-top straps. Navy straps slightly wider than pink in back reference; outer pink must be narrow binding width, not broad tabs. Navy colour is deep near-black indigo as reference, NOT royal blue. Pink muted cool rose as reference, NOT bright salmon/coral. Neckline binding same deep ink navy, shallow broad scoop following product front reference.\nPrecisely reproduce front print shape from image 2: lavender upper wave, white S boundary, broad central lavender leaf area, lower right pale rounded lobe; preserve reference proportions on fabric adjusted naturally to person. Two side panels and pockets have their own reference prints, not plain solid fill. Fine directional knit grain, soft matte stretch fabric, opaque, no synthetic plastic gloss. Preserve seam stitching and short-leg length. No new seams or accessories. Output one portrait front photo.",
+      "references": [
+        "badcases/kidswear/images/front-v1.png",
+        "projects/2026-10-15-kidswear-mannequin-outfit-swap/client-brief/Weixin Image_20261014191955_6_412.png",
+        "projects/2026-10-15-kidswear-mannequin-outfit-swap/client-brief/Weixin Image_20261014191957_7_412.png",
+        "projects/2026-10-15-kidswear-mannequin-outfit-swap/client-brief/Weixin Image_20261014191958_8_412.png",
+        "projects/2026-10-15-kidswear-mannequin-outfit-swap/client-brief/Weixin Image_20261014191959_9_412.png"
+      ],
+      "dimensions": [
+        1087,
+        1447
+      ]
+    },
+    {
+      "source": "badcases/kidswear/images/front-v3.png",
+      "file": "front-v3.png",
+      "prompt": "Make a precise garment correction to image 1. Preserve all pixels outside clothing as closely as possible: same child, face, hair, pose, room. Image 2 is actual garment front and image 3 confirms strap colour. ONLY changes:\n1. Navy shoulder straps and navy neckline currently too bright blue. Make them dark inky blue-purple navy matching source, visibly darker and less saturated. Retain the separated shoulder straps and their existing skin gaps. Pink straps and binding muted medium rose, not luminous pink.\n2. Copy the FRONT PRINT from image 2 more faithfully. The middle lavender leaf is broader and shorter than in image 1, and the pale rounded lobe at lower viewer-right is taller, rounder, less squashed. Front white S path must match image 2 garment landmarks (neckline, side seams, crotch), accounting for body drape. Do not change overall red/blue colour zones or invent motifs. Fine vertical knit grain, no ribbed texture, no glossy fabric. Keep seams pockets and short leg length. No other changes, single image.",
+      "references": [
+        "badcases/kidswear/images/front-v2.png",
+        "projects/2026-10-15-kidswear-mannequin-outfit-swap/client-brief/Weixin Image_20261014191955_6_412.png",
+        "projects/2026-10-15-kidswear-mannequin-outfit-swap/client-brief/Weixin Image_20261014191957_7_412.png"
+      ],
+      "dimensions": [
+        1087,
+        1447
+      ]
+    },
+    {
+      "source": "badcases/kidswear/images/front-v4.png",
+      "file": "front-v4.png",
+      "prompt": "Localized colour correction only. Image 1 is edit target. Image 2 is actual product colour authority. The neckline and inner shoulder straps in image 1 have become purple; replace their colour with exactly the dark navy blue appearance of the neckline/straps in image 2. NOT purple, NOT bright royal blue. Use the visual reference, not an artistic reinterpretation. Match pink strap colour to image 2 as well. Preserve existing narrow skin gaps between straps, strap dimensions and all garment print, stitching and shape. Preserve model, face, body, skin, hair, pose, background and lighting unchanged. This is ordinary children's sportswear product colour correction; make no other edits.",
+      "references": [
+        "badcases/kidswear/images/front-v3.png",
+        "projects/2026-10-15-kidswear-mannequin-outfit-swap/client-brief/Weixin Image_20261014191955_6_412.png"
+      ],
+      "dimensions": [
+        1087,
+        1447
+      ]
+    },
+    {
+      "source": "badcases/kidswear/images/back-v2.png",
+      "file": "back-v2.png",
+      "prompt": "Edit image 1 only in garment region for faithful children's sportswear catalogue. Preserve face, hair, age, body, pose, hands, room and lighting. Images 2 rear product, 3 and 4 side products, 5 front product are ground truth. Current garment is WRONG, do not preserve its simplified print.\nRestore navy straps to deep dark ink indigo, noticeably darker/desaturated than current royal blue, as photographed product. Widen navy straps slightly so navy visibly broader than pink straps. Muted rose pink outer straps and rear binding, not salmon orange. Keep separate straps over shoulders, navy two converge at stitched vertical rectangular joining tab then split to lower rear binding. Preserve topology.\nReconstruct rear fabric print directly from image 2: broad diagonal RED CURVED RIBBON, not ruler-straight diagonal stripe. To viewer-right of that ribbon restore the white/lavender inward-curving channel plus RED crescent beside right side seam ABOVE the lower blue patch. Lower blue patch must have the reference rounded triangular contour. Warp print with current body perspective without dropping the right-side red crescent.\nVisible side panel at viewer-left must use opposite-side product image 4: lavender/white/red undulating pattern bounded by pink seams, pocket opening includes pale/lavender portion transitioning red, NOT solid salmon strip. Fine vertically oriented knit micrograin, soft stretch fabric no plastic. No extra hardware, no new waist seam, no logos. Keep shorts opaque and same length. One portrait back photo.",
+      "references": [
+        "badcases/kidswear/images/back-v1.png",
+        "projects/2026-10-15-kidswear-mannequin-outfit-swap/client-brief/Weixin Image_20261014191957_7_412.png",
+        "projects/2026-10-15-kidswear-mannequin-outfit-swap/client-brief/Weixin Image_20261014191958_8_412.png",
+        "projects/2026-10-15-kidswear-mannequin-outfit-swap/client-brief/Weixin Image_20261014191959_9_412.png",
+        "projects/2026-10-15-kidswear-mannequin-outfit-swap/client-brief/Weixin Image_20261014191955_6_412.png"
+      ],
+      "dimensions": [
+        1087,
+        1446
+      ]
+    },
+    {
+      "source": "badcases/kidswear/images/back-v3.png",
+      "file": "back-v3.png",
+      "prompt": "Edit garment of image 1 using image 2 as the exact BACK product print authority, image 3 as its visible SIDE print authority. Keep child identity, face, hair, pose, limbs, body proportions and room unchanged. The prior edit overcurved the rear red ribbon into a large hook around the left leg. Undo this invented hook: reproduce image 2 back pattern, a broad red gently curving diagonal descending from upper right to lower center-left and towards crotch, not curling sideways around the left thigh. Lavender/blue lower-left leg field. Retain rear right red crescent/white boundary and rounded triangular blue patch to right. Use the photographed pattern itself, not a stylized approximation. Preserve improved side pocket's pale-to-red print.\nMatch navy straps' colour DIRECTLY to dark navy in image 2, not bright blue or purple. Their width should match image 2 relative to pink straps, not exaggerate navy width. Preserve two navy upper straps, stitched center junction and two lower arms; separate narrow pink outer straps. Match rose-pink trim to image 2. Fine smooth athletic knit grain, opaque cloth, no new waist seam or hardware. Single back photo, no other changes.",
+      "references": [
+        "badcases/kidswear/images/back-v2.png",
+        "projects/2026-10-15-kidswear-mannequin-outfit-swap/client-brief/Weixin Image_20261014191957_7_412.png",
+        "projects/2026-10-15-kidswear-mannequin-outfit-swap/client-brief/Weixin Image_20261014191959_9_412.png"
+      ],
+      "dimensions": [
+        1087,
+        1446
+      ]
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "review_type": "Reference-by-reference re-review of unchanged v1 images",
+  "supersedes": "review-v1.json",
+  "overall": "fail_requires_revision",
+  "method": "Direct visual comparison of all six references and both native output images. No colour calibration or geometric registration; distinguish visible mismatch from pose/lighting uncertainty.",
+  "references": [
+    {
+      "file": "Weixin Image_20261014191955_6_412.png",
+      "role": "Garment front",
+      "findings": [
+        {
+          "severity": "fail",
+          "detail": "Navy binding/straps rendered brighter and more blue; reference reads deeper ink navy. Pink trim rendered brighter/warmer coral. Lighting differs, so no exact colorimetric magnitude claimed."
+        },
+        {
+          "severity": "fail",
+          "detail": "At front shoulder tops, reference shows distinct narrow inner navy and outer pink straps with visible separation. Output crowds them together into a broad two-colour shoulder section. Apparent pink strap width is increased; exact width cannot be measured across mannequin/person."
+        },
+        {
+          "severity": "review",
+          "detail": "Front scoop looks deeper/more rounded than reference; mannequin vs body/pose prevents definitive neckline-depth measurement."
+        },
+        {
+          "severity": "fail",
+          "detail": "Large front print landmarks recognizable but wave contours/proportions changed: lower pale lobe is compressed and lavender central shape elongated. Not exact print fidelity."
+        }
+      ]
+    },
+    {
+      "file": "Weixin Image_20261014191957_7_412.png",
+      "role": "Garment back",
+      "findings": [
+        {
+          "severity": "pass_partial",
+          "detail": "Two navy straps converging into stitched junction then splitting below, plus separate outer pink straps, are represented."
+        },
+        {
+          "severity": "fail",
+          "detail": "Rear navy straps read relatively finer and brighter than reference; reference navy straps visibly wider than pink, output loses that relative width relationship. Exact junction placement needs perspective-aware comparison."
+        },
+        {
+          "severity": "fail",
+          "detail": "Back print simplified: reference red path has curved boundaries and a distinct viewer-right red/white curved area; generated diagonal is straighter and right red area is not faithfully carried through. Pose explains some deformation, not sufficient evidence of exact match."
+        }
+      ]
+    },
+    {
+      "file": "Weixin Image_20261014191958_8_412.png",
+      "role": "Garment side, front facing viewer-left",
+      "findings": [
+        {
+          "severity": "fail",
+          "detail": "Reference corroborates narrow separated pink/navy shoulder routing, rather than broad front shoulder panel."
+        },
+        {
+          "severity": "unverified",
+          "detail": "Reference side panel includes lavender upper area, red/pink field and pocket bounded by two seams. Generated front arm obscures much of corresponding side; a pocket lip alone cannot establish accurate panel/pocket geometry."
+        },
+        {
+          "severity": "review",
+          "detail": "Reference fine directional fabric grain is clearer; output is smoother/more uniformly rendered. Fabric category plausible but exact material fidelity not established."
+        }
+      ]
+    },
+    {
+      "file": "Weixin Image_20261014191959_9_412.png",
+      "role": "Opposite garment side, front facing viewer-right",
+      "findings": [
+        {
+          "severity": "fail",
+          "detail": "Visible generated back-view side/pocket region loses source side-panel lavender/white/red arrangement and pocket-opening colour variation, tending to plain coral trim. This should be checked as a separate side-panel print, not passed merely because a pocket exists."
+        },
+        {
+          "severity": "unverified",
+          "detail": "Pocket depth and full two-seam outline partially hidden by arm; cannot mark both pockets fully passed."
+        }
+      ]
+    },
+    {
+      "file": "Weixin Image_20261014192009_10_412.png",
+      "role": "Back model pose and identity",
+      "findings": [
+        {
+          "severity": "pass_partial",
+          "detail": "Over-shoulder pose, hand on hip and curly ponytail recognizable; no obvious major anatomy defect."
+        },
+        {
+          "severity": "deviation",
+          "detail": "Face/expression, curl arrangement and background are regenerated with small changes; not exact preservation. Skin looks somewhat smoother. Product replacement is main failure, not model identity."
+        },
+        {
+          "severity": "intentional",
+          "detail": "Promotional badges removed for clean product image; not a garment-fidelity defect."
+        }
+      ]
+    },
+    {
+      "file": "Weixin Image_20261014192022_12_412.png",
+      "role": "Front model pose and identity",
+      "findings": [
+        {
+          "severity": "pass_partial",
+          "detail": "Same recognizable child appearance, frontal pose and hairstyle family retained."
+        },
+        {
+          "severity": "deviation",
+          "detail": "Smile/tooth rendering, curl silhouette and small pose/framing details changed; cannot claim exact face/pose preservation."
+        }
+      ]
+    }
+  ],
+  "revised_gates": {
+    "G1": "fail: shoulder-top separation and trim appearance",
+    "G2": "fail: strap widths/appearance despite correct overall connection topology",
+    "G3": "fail: print contours and side-panel correspondence",
+    "G4": "unverified: hidden pocket geometry; visible pocket trim mismatch",
+    "G5": "unverified: fine material texture fidelity",
+    "G6": "qualified likeness only; exact preservation not passed",
+    "G7": "pair reasonably consistent, but source-colour fidelity fails",
+    "G8": "technical files present; listing readiness withheld"
+  },
+  "process_correction": [
+    "Check navy and pink trims independently against all four garment angles.",
+    "Treat strap count, colour, width relationship, separation over shoulder, routing and junction construction as separate checks.",
+    "Check front, rear and each side print panel separately, not simply presence of palette and broad motif.",
+    "Use unverified for occluded details; do not turn absence of visible defects into pass.",
+    "Both v1 images remain unchanged and are not approved deliverables."
+  ]
+}

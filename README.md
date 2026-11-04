@@ -35,9 +35,20 @@ Read the case README, original brief and source-record.json where supplied. Pass
 
 This is an input benchmark, not a claim of deterministic image regeneration or client-approved ground truth. The original client/lead classification and quote attribution are preserved. Asset-only cases remain unclassified. Missing garment measurement sheets are not reconstructed or fabricated.
 
+## Bad-case replay
+
+An optional historical-output corpus now provides **2 cases / 13 intermediate outputs**, including failure evidence and revision dependencies. See [offline replay instructions and implementation audit](docs/BAD_CASE_REPLAY.md). It is separate from the eight initial-request fixtures above.
+
+```sh
+python3 scripts/replay_badcases.py verify
+python3 scripts/replay_badcases.py replay --out outputs/badcase-replay
+```
+
+This replays recorded artifacts without network or model inference. Exact regeneration is unsupported where historical runtime metadata is missing.
+
 ## Scope and provenance
 
-`manifest.json` records every copied source file, byte count and SHA-256. Copies are byte-identical; caches and a duplicate workbook are omitted. Historical source-record paths are retained as evidence; current input paths are listed in the manifest and case README. Revision history is context only; revision attachments and previous generated deliverables are not included in this initial-request corpus.
+`manifest.json` records every copied source file, byte count and SHA-256. Copies are byte-identical; caches and a duplicate workbook are omitted. Historical source-record paths are retained as evidence; current input paths are listed in the manifest and case README. Revision history is context only; revision attachments and previous generated deliverables are not included in the initial-request corpus. The separate `badcases/` extension explicitly captures selected historical failures and their evidence; these are not additional initial-request inputs.
 
 Fashion videos/OOTD, garment colour retouching, wedding imagery and product-only jeans exports are outside this image try-on selection. No client-key mappings or contact/contract files are included. Client-provided and third-party materials retain their existing rights; this repository does not grant a new asset licence. Public upload of the brief images was explicitly authorized by the operator on 2026-10-19.
 

@@ -1,0 +1,614 @@
+{
+  "schema_version": 1,
+  "captured_on": "2026-11-04",
+  "replay_mode": "recorded_artifacts",
+  "assets": {
+    "projects/2026-10-15-kidswear-mannequin-outfit-swap/client-brief/Weixin Image_20261014191959_9_412.png": {
+      "sha256": "508d038ded24a1e6dfafa94d0d9600c8dd27795f649075fad412038b5e81433a",
+      "bytes": 1116307,
+      "source": "fashion-tryon-benchmark/projects/2026-10-15-kidswear-mannequin-outfit-swap/client-brief/Weixin Image_20261014191959_9_412.png",
+      "dimensions": [
+        1280,
+        1707
+      ]
+    },
+    "projects/2026-10-15-kidswear-mannequin-outfit-swap/client-brief/guidelines.txt": {
+      "sha256": "8f30f436a7d36a5725238840e4d8159a844aeb56c521bd0b729f4ddd68c17b42",
+      "bytes": 227,
+      "source": "fashion-tryon-benchmark/projects/2026-10-15-kidswear-mannequin-outfit-swap/client-brief/guidelines.txt"
+    },
+    "projects/2026-10-15-kidswear-mannequin-outfit-swap/client-brief/Weixin Image_20261014191957_7_412.png": {
+      "sha256": "a853595c10230160ed47f7e1d00d94c3892e057244e135dc050823e844c49225",
+      "bytes": 1415436,
+      "source": "fashion-tryon-benchmark/projects/2026-10-15-kidswear-mannequin-outfit-swap/client-brief/Weixin Image_20261014191957_7_412.png",
+      "dimensions": [
+        1280,
+        1707
+      ]
+    },
+    "projects/2026-10-15-kidswear-mannequin-outfit-swap/client-brief/Weixin Image_20261014191958_8_412.png": {
+      "sha256": "103f6b996111dc40bc2e9a36254bcd4adc3ad88ef6d7e30a3bbba0ded27bd280",
+      "bytes": 664734,
+      "source": "fashion-tryon-benchmark/projects/2026-10-15-kidswear-mannequin-outfit-swap/client-brief/Weixin Image_20261014191958_8_412.png",
+      "dimensions": [
+        960,
+        1280
+      ]
+    },
+    "projects/2026-10-15-kidswear-mannequin-outfit-swap/client-brief/Weixin Image_20261014192009_10_412.png": {
+      "sha256": "61a7ad6ac8458fed45ab2b8aa3d766f69fc2d3d46dd36446197502e602397010",
+      "bytes": 3338106,
+      "source": "fashion-tryon-benchmark/projects/2026-10-15-kidswear-mannequin-outfit-swap/client-brief/Weixin Image_20261014192009_10_412.png",
+      "dimensions": [
+        1340,
+        1785
+      ]
+    },
+    "projects/2026-10-15-kidswear-mannequin-outfit-swap/client-brief/Weixin Image_20261014192022_12_412.png": {
+      "sha256": "19c56b1981e90ff8d7193841a33ba28748fa307a595926ebd323b80a8a928710",
+      "bytes": 3575132,
+      "source": "fashion-tryon-benchmark/projects/2026-10-15-kidswear-mannequin-outfit-swap/client-brief/Weixin Image_20261014192022_12_412.png",
+      "dimensions": [
+        1340,
+        1785
+      ]
+    },
+    "projects/2026-10-15-kidswear-mannequin-outfit-swap/client-brief/Weixin Image_20261014191955_6_412.png": {
+      "sha256": "331cfc24c7a71a92fd3d63c50cf575c9a0d0ac3a7b472485dfa1283622ce0fd7",
+      "bytes": 687194,
+      "source": "fashion-tryon-benchmark/projects/2026-10-15-kidswear-mannequin-outfit-swap/client-brief/Weixin Image_20261014191955_6_412.png",
+      "dimensions": [
+        960,
+        1280
+      ]
+    },
+    "badcases/kidswear/images/back-v1.png": {
+      "sha256": "5159a406a157418a3f5609a92e728752dc18bc313f53bede77ee7ba2393059b6",
+      "bytes": 1871505,
+      "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-10-15-kidswear-mannequin-outfit-swap/output/back-v1.png",
+      "dimensions": [
+        1087,
+        1447
+      ]
+    },
+    "badcases/kidswear/images/back-v2.png": {
+      "sha256": "abbc124c82ced065d22cfb7e821c8f69c4e6f41c9e6dc4323604001cc0ee0a69",
+      "bytes": 1856535,
+      "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-10-15-kidswear-mannequin-outfit-swap/output/back-v2.png",
+      "dimensions": [
+        1087,
+        1446
+      ]
+    },
+    "badcases/kidswear/images/back-v3.png": {
+      "sha256": "1e80deab89ef8dab56b7b30d40411f0f18afefe525cf8247dd0d2c87400c4ebb",
+      "bytes": 1812226,
+      "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-10-15-kidswear-mannequin-outfit-swap/output/back-v3.png",
+      "dimensions": [
+        1087,
+        1446
+      ]
+    },
+    "badcases/kidswear/images/front-v1.png": {
+      "sha256": "d009055f58109feea646d85c1a29d9bb45754b4c6b0122dce7447a5a7b72ba26",
+      "bytes": 1914483,
+      "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-10-15-kidswear-mannequin-outfit-swap/output/front-v1.png",
+      "dimensions": [
+        1087,
+        1447
+      ]
+    },
+    "badcases/kidswear/images/front-v2.png": {
+      "sha256": "bef59990399f8fe721eeea0c74d3456b5e05622b3d08804447762fdf3b77fdd0",
+      "bytes": 1874290,
+      "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-10-15-kidswear-mannequin-outfit-swap/output/front-v2.png",
+      "dimensions": [
+        1087,
+        1447
+      ]
+    },
+    "badcases/kidswear/images/front-v3.png": {
+      "sha256": "ac7b16e8bcaacfbb9b4f80575acf8ea616b2618d46de41e7cf510e4ffa7c5dcf",
+      "bytes": 1787323,
+      "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-10-15-kidswear-mannequin-outfit-swap/output/front-v3.png",
+      "dimensions": [
+        1087,
+        1447
+      ]
+    },
+    "badcases/kidswear/images/front-v4.png": {
+      "sha256": "7003767cc76ef2fae0fac5a0cc18c8158b60d5838effffc549fe47230fe5259a",
+      "bytes": 1770345,
+      "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-10-15-kidswear-mannequin-outfit-swap/output/front-v4.png",
+      "dimensions": [
+        1087,
+        1447
+      ]
+    },
+    "badcases/kidswear/evidence/review-v1.json": {
+      "sha256": "4520e26e4e983772b18be4d2000a41a260ed02763c0f8a1753fc8c702ee2a0fa",
+      "bytes": 8940,
+      "source": "agentic-adhoc/.../2026-10-15-kidswear-mannequin-outfit-swap/qa/review-v1.json",
+      "source_sha256": "0a7e00cf8455999d1d5605198704a5cb127792d599864cb04a4bbd2288772740",
+      "transformation": "Historical absolute paths replaced with portable artifact paths; unresolved paths explicitly marked."
+    },
+    "badcases/kidswear/evidence/reference-review-v2.json": {
+      "sha256": "1eb01661d5c6338c03f269027890d15bb1ee4364fd1d2bffdb0c839af577bf39",
+      "bytes": 6461,
+      "source": "agentic-adhoc/.../2026-10-15-kidswear-mannequin-outfit-swap/qa/reference-review-v2.json",
+      "source_sha256": "1eb01661d5c6338c03f269027890d15bb1ee4364fd1d2bffdb0c839af577bf39",
+      "transformation": "Historical absolute paths replaced with portable artifact paths; unresolved paths explicitly marked."
+    },
+    "badcases/kidswear/evidence/iteration-review-v3.json": {
+      "sha256": "748b532ca2ac828656fc308a5701e8e8b6afd996cdccfebbcc55cb808d94794c",
+      "bytes": 12164,
+      "source": "agentic-adhoc/.../2026-10-15-kidswear-mannequin-outfit-swap/qa/iteration-review-v3.json",
+      "source_sha256": "383f2d43152b84678ec9b4579bab9928719f5719fdf7631f8dbd2b2a7e9ac429",
+      "transformation": "Historical absolute paths replaced with portable artifact paths; unresolved paths explicitly marked."
+    },
+    "projects/2026-08-28-client-006-fashion-model-swap/source-record.json": {
+      "sha256": "2ecf1f6f5900678e80a6a5d284d1aec36aa0a15cc5ce7236d474c786a7c4037f",
+      "bytes": 13874,
+      "source": "fashion-tryon-benchmark/projects/2026-08-28-client-006-fashion-model-swap/source-record.json"
+    },
+    "projects/2026-08-28-client-006-fashion-model-swap/client-brief/clothing-test.jpeg": {
+      "sha256": "0af978aff25e6331884d27a510ff94368f741dcc906410d456e14839fc794d14",
+      "bytes": 1265777,
+      "source": "fashion-tryon-benchmark/projects/2026-08-28-client-006-fashion-model-swap/client-brief/clothing-test.jpeg",
+      "dimensions": [
+        3024,
+        4032
+      ]
+    },
+    "projects/2026-08-28-client-006-fashion-model-swap/client-brief/model-ref.jpeg": {
+      "sha256": "2040dde3fc8f477b1bef362bbd4a0e54c1df45b28e5a7b08a1010b2d46ea1bfa",
+      "bytes": 136966,
+      "source": "fashion-tryon-benchmark/projects/2026-08-28-client-006-fashion-model-swap/client-brief/model-ref.jpeg",
+      "dimensions": [
+        1280,
+        1715
+      ]
+    },
+    "badcases/cardigan/images/model-swap-01.png": {
+      "sha256": "9c9746c6bd50eb439105540cc1c7df7f5d6f28c6c10a95b7b6a44612d9874938",
+      "bytes": 617655,
+      "source": "curify-gtm/client_VC_portfolio/fashion-model-08-28/model-swap-01.png",
+      "dimensions": [
+        896,
+        1195
+      ]
+    },
+    "badcases/cardigan/images/model-swap-02.png": {
+      "sha256": "d0912d6caccf4b69351b6de1338d677899f4074e91a083447733548b1d1fa215",
+      "bytes": 617374,
+      "source": "curify-gtm/client_VC_portfolio/fashion-model-08-28/model-swap-02.png",
+      "dimensions": [
+        896,
+        1195
+      ]
+    },
+    "badcases/cardigan/images/model-swap-03.png": {
+      "sha256": "bdcabcaea13f2166e4b71ee5b07a4ee2e7e437b8381f92309eed3004c28ba039",
+      "bytes": 621642,
+      "source": "curify-gtm/client_VC_portfolio/fashion-model-08-28/model-swap-03.png",
+      "dimensions": [
+        896,
+        1195
+      ]
+    },
+    "badcases/cardigan/images/model-swap-04.png": {
+      "sha256": "3390c30709976fbf7fefeefd3c8777fa8d75813ff92c7b9ada21cbe94b5bb3ea",
+      "bytes": 637658,
+      "source": "curify-gtm/client_VC_portfolio/fashion-model-08-28/model-swap-04.png",
+      "dimensions": [
+        896,
+        1195
+      ]
+    },
+    "projects/2026-08-28-client-006-fashion-model-swap/client-brief/model-refs/e0542f50-db4b-40c1-9884-82c3ac3396a8.jpeg": {
+      "sha256": "22a54136d5531962da192679d65a8780d502801230f0e181645dab1105a8ef14",
+      "bytes": 412661,
+      "source": "fashion-tryon-benchmark/projects/2026-08-28-client-006-fashion-model-swap/client-brief/model-refs/e0542f50-db4b-40c1-9884-82c3ac3396a8.jpeg",
+      "dimensions": [
+        1728,
+        2304
+      ]
+    },
+    "badcases/cardigan/images/model-swap-05.png": {
+      "sha256": "f0d8f275e823ae625ce8661bf69a5ba0fee64050e8174e5671ee44c8ee033eeb",
+      "bytes": 551592,
+      "source": "curify-gtm/client_VC_portfolio/fashion-model-08-28/model-swap-05.png",
+      "dimensions": [
+        896,
+        1195
+      ]
+    },
+    "projects/2026-08-28-client-006-fashion-model-swap/client-brief/model-refs/ed72c63e-3b9f-4900-bae2-e761f1708e9b.jpeg": {
+      "sha256": "35423ab76b331a54c462b24720e1aa624277c7a45db506fba33af6d0a4c166d4",
+      "bytes": 52755,
+      "source": "fashion-tryon-benchmark/projects/2026-08-28-client-006-fashion-model-swap/client-brief/model-refs/ed72c63e-3b9f-4900-bae2-e761f1708e9b.jpeg",
+      "dimensions": [
+        600,
+        801
+      ]
+    },
+    "badcases/cardigan/images/model-swap-06.png": {
+      "sha256": "e1c063efcfdbfc55722d72d5f7fb538df7a7102c04aec5b7539e2b12df162e62",
+      "bytes": 442803,
+      "source": "curify-gtm/client_VC_portfolio/fashion-model-08-28/model-swap-06.png",
+      "dimensions": [
+        896,
+        1195
+      ]
+    },
+    "projects/2026-08-28-client-006-fashion-model-swap/client-brief/model-refs/6cc7352a-72cf-4c85-b401-a34e20341905.jpeg": {
+      "sha256": "77e948be345df3c771a9982fc785c5c40fd3f851119e23376b79f9f82a97b5e2",
+      "bytes": 97737,
+      "source": "fashion-tryon-benchmark/projects/2026-08-28-client-006-fashion-model-swap/client-brief/model-refs/6cc7352a-72cf-4c85-b401-a34e20341905.jpeg",
+      "dimensions": [
+        1280,
+        1715
+      ]
+    }
+  },
+  "cases": [
+    {
+      "id": "kidswear-20261015",
+      "project": "2026-10-15-kidswear-mannequin-outfit-swap",
+      "brief": "projects/2026-10-15-kidswear-mannequin-outfit-swap/client-brief/guidelines.txt",
+      "reference_assets": [
+        "projects/2026-10-15-kidswear-mannequin-outfit-swap/client-brief/Weixin Image_20261014191959_9_412.png",
+        "projects/2026-10-15-kidswear-mannequin-outfit-swap/client-brief/Weixin Image_20261014191957_7_412.png",
+        "projects/2026-10-15-kidswear-mannequin-outfit-swap/client-brief/Weixin Image_20261014191958_8_412.png",
+        "projects/2026-10-15-kidswear-mannequin-outfit-swap/client-brief/Weixin Image_20261014192009_10_412.png",
+        "projects/2026-10-15-kidswear-mannequin-outfit-swap/client-brief/Weixin Image_20261014192022_12_412.png",
+        "projects/2026-10-15-kidswear-mannequin-outfit-swap/client-brief/Weixin Image_20261014191955_6_412.png"
+      ],
+      "runs": [
+        {
+          "id": "front-v1",
+          "parent_ids": [],
+          "output": "badcases/kidswear/images/front-v1.png",
+          "inputs": [
+            "projects/2026-10-15-kidswear-mannequin-outfit-swap/client-brief/Weixin Image_20261014192022_12_412.png",
+            "projects/2026-10-15-kidswear-mannequin-outfit-swap/client-brief/Weixin Image_20261014191955_6_412.png",
+            "projects/2026-10-15-kidswear-mannequin-outfit-swap/client-brief/Weixin Image_20261014191957_7_412.png",
+            "projects/2026-10-15-kidswear-mannequin-outfit-swap/client-brief/Weixin Image_20261014191958_8_412.png",
+            "projects/2026-10-15-kidswear-mannequin-outfit-swap/client-brief/Weixin Image_20261014191959_9_412.png"
+          ],
+          "prompt": "Edit image 1 as a photoreal children's sportswear ecommerce clothing replacement. Image 1 owns exactly the child's identity, face, age, natural body proportions, hair, expression, front pose, hands, cream room, lighting and composition. Images 2-5 own ALL garment properties. Replace the original lavender printed short unitard completely with the actual opaque athletic short unitard shown on the dress form. Preserve the child naturally and respectfully in ordinary catalogue presentation.\nProduct requirements: fitted sleeveless short-leg unitard, smooth fine-gauge stretch athletic fabric, subtle matte/satin finish and fine knit grain, NOT ribbed cotton, latex or shiny plastic. Exact diffuse red/coral pink/white/lavender/blue abstract wave placement from front reference. Navy scoop neckline with two navy inner shoulder straps, separate pink outer shoulder straps and pink armhole/side binding. Two real thigh side pockets bounded by pink flatlock vertical seams; pocket opening lies across upper thigh, no invented closures. Front print: red upper chest, diagonal white/lavender broad soft wave descending from upper viewer-left towards center-right then lower viewer-left, red lower sweep; viewer-left short hem blue, viewer-right short hem coral red. Fit and fold naturally around pose without altering design. Preserve fabric opacity and short-leg coverage. No lavender leopard from original garment, no dress form markings, no logos, no text, no added accessories. One single front image, portrait 3:4, high resolution. Preserve recognizable face exactly.",
+          "model": null,
+          "seed": null,
+          "parameters": {},
+          "engine": "built-in image_gen (historical record)",
+          "status": "rejected_on_rereview",
+          "reason": "Initial visual acceptance withdrawn; reference re-review found strap, colour and print fidelity failures.",
+          "judged_by": "assistant_visual_qa",
+          "evidence": [
+            "badcases/kidswear/evidence/review-v1.json",
+            "badcases/kidswear/evidence/reference-review-v2.json"
+          ],
+          "unknowns": [
+            "Exact model/version, seed and full runtime parameters were not recorded."
+          ]
+        },
+        {
+          "id": "back-v1",
+          "parent_ids": [
+            "front-v1"
+          ],
+          "output": "badcases/kidswear/images/back-v1.png",
+          "inputs": [
+            "projects/2026-10-15-kidswear-mannequin-outfit-swap/client-brief/Weixin Image_20261014192009_10_412.png",
+            "projects/2026-10-15-kidswear-mannequin-outfit-swap/client-brief/Weixin Image_20261014191957_7_412.png",
+            "projects/2026-10-15-kidswear-mannequin-outfit-swap/client-brief/Weixin Image_20261014191958_8_412.png",
+            "projects/2026-10-15-kidswear-mannequin-outfit-swap/client-brief/Weixin Image_20261014191959_9_412.png",
+            "badcases/kidswear/images/front-v1.png"
+          ],
+          "prompt": "Photoreal clothing replacement for ordinary children's athletic apparel catalogue. Edit image 1: keep exactly same child identity, face, age, natural proportions, curly ponytail, over-shoulder smile, back three-quarter pose, hand on hip, background and camera. Remove overlaid BUTTER SOFT / STRETCH badges and lettering, continuing existing room naturally. Completely replace lavender leopard unitard with opaque short athletic unitard in product images 2-4. Image 5 is companion front result: match its garment hue, texture, neutral-warm lighting and skin appearance.\nCritical back geometry from image 2: TWO separate pink OUTER shoulder straps running near sides into the pink horizontal upper-back binding. TWO navy INNER shoulder straps converge into a short vertical rectangular navy stitched junction centered between shoulder blades, then diverge downward into TWO short navy straps attached just inside the horizontal back edge. NOT a big simple X, NOT original lavender lattice, NOT a broad racerback panel. Keep all four upper shoulder straps distinct. Back product edge at mid back with pink binding, no waist seam. Show structure clearly below hair in given three-quarter perspective.\nExact rear abstract dye print from image 2: strong blue upper viewer-left, lavender/pink center, broad scarlet diagonal from upper viewer-right sweeping toward lower viewer-left, white/lavender curve and blue patch lower viewer-right; adapt to perspective realistically without using front wave layout on back. Pink flatlock side seams, TWO thigh side pockets as in side references with narrow bound opening, short-leg hems. Smooth fine-gauge stretch knit opaque fabric with fine microtexture and subtle soft sheen, never plastic/ribbed cotton. Preserve modest short athletic unitard coverage. Do not inherit any original clothing design or purple leopard spots. No invented belt, hardware, logos, text, mannequin lines or tags. One single portrait 3:4 high resolution image. Same framing scale as original model back image; garment hem fully visible.",
+          "model": null,
+          "seed": null,
+          "parameters": {},
+          "engine": "built-in image_gen (historical record)",
+          "status": "rejected_on_rereview",
+          "reason": "Initial visual acceptance withdrawn; reference re-review found strap, colour and print fidelity failures.",
+          "judged_by": "assistant_visual_qa",
+          "evidence": [
+            "badcases/kidswear/evidence/review-v1.json",
+            "badcases/kidswear/evidence/reference-review-v2.json"
+          ],
+          "unknowns": [
+            "Exact model/version, seed and full runtime parameters were not recorded."
+          ]
+        },
+        {
+          "id": "front-v2",
+          "parent_ids": [
+            "front-v1"
+          ],
+          "output": "badcases/kidswear/images/front-v2.png",
+          "inputs": [
+            "badcases/kidswear/images/front-v1.png",
+            "projects/2026-10-15-kidswear-mannequin-outfit-swap/client-brief/Weixin Image_20261014191955_6_412.png",
+            "projects/2026-10-15-kidswear-mannequin-outfit-swap/client-brief/Weixin Image_20261014191957_7_412.png",
+            "projects/2026-10-15-kidswear-mannequin-outfit-swap/client-brief/Weixin Image_20261014191958_8_412.png",
+            "projects/2026-10-15-kidswear-mannequin-outfit-swap/client-brief/Weixin Image_20261014191959_9_412.png"
+          ],
+          "prompt": "Targeted product-fidelity correction of image 1, ordinary children's sportswear catalogue photograph. Keep child's face, hair, age, body proportions, pose, hands, scene and lighting unchanged. Images 2-5 are authoritative garment front/back/side references. Correct only garment to match actual product:\nMOST IMPORTANT shoulder tops: two DISTINCT slender straps per shoulder, inner dark INK NAVY and outer dusty ROSE PINK. Open narrow skin gap between the two straps from upper front attachment over shoulder. Do not merge into broad two-tone tank-top straps. Navy straps slightly wider than pink in back reference; outer pink must be narrow binding width, not broad tabs. Navy colour is deep near-black indigo as reference, NOT royal blue. Pink muted cool rose as reference, NOT bright salmon/coral. Neckline binding same deep ink navy, shallow broad scoop following product front reference.\nPrecisely reproduce front print shape from image 2: lavender upper wave, white S boundary, broad central lavender leaf area, lower right pale rounded lobe; preserve reference proportions on fabric adjusted naturally to person. Two side panels and pockets have their own reference prints, not plain solid fill. Fine directional knit grain, soft matte stretch fabric, opaque, no synthetic plastic gloss. Preserve seam stitching and short-leg length. No new seams or accessories. Output one portrait front photo.",
+          "model": null,
+          "seed": null,
+          "parameters": {},
+          "engine": "built-in image_gen (historical record)",
+          "status": "unresolved_candidate",
+          "reason": "Shoulder gaps restored and pink straps narrower. Navy still bright; print essentially unchanged.",
+          "judged_by": "assistant_visual_qa",
+          "evidence": [
+            "badcases/kidswear/evidence/iteration-review-v3.json"
+          ],
+          "unknowns": [
+            "Exact model/version, seed and full runtime parameters were not recorded."
+          ]
+        },
+        {
+          "id": "front-v3",
+          "parent_ids": [
+            "front-v2"
+          ],
+          "output": "badcases/kidswear/images/front-v3.png",
+          "inputs": [
+            "badcases/kidswear/images/front-v2.png",
+            "projects/2026-10-15-kidswear-mannequin-outfit-swap/client-brief/Weixin Image_20261014191955_6_412.png",
+            "projects/2026-10-15-kidswear-mannequin-outfit-swap/client-brief/Weixin Image_20261014191957_7_412.png"
+          ],
+          "prompt": "Make a precise garment correction to image 1. Preserve all pixels outside clothing as closely as possible: same child, face, hair, pose, room. Image 2 is actual garment front and image 3 confirms strap colour. ONLY changes:\n1. Navy shoulder straps and navy neckline currently too bright blue. Make them dark inky blue-purple navy matching source, visibly darker and less saturated. Retain the separated shoulder straps and their existing skin gaps. Pink straps and binding muted medium rose, not luminous pink.\n2. Copy the FRONT PRINT from image 2 more faithfully. The middle lavender leaf is broader and shorter than in image 1, and the pale rounded lobe at lower viewer-right is taller, rounder, less squashed. Front white S path must match image 2 garment landmarks (neckline, side seams, crotch), accounting for body drape. Do not change overall red/blue colour zones or invent motifs. Fine vertical knit grain, no ribbed texture, no glossy fabric. Keep seams pockets and short leg length. No other changes, single image.",
+          "model": null,
+          "seed": null,
+          "parameters": {},
+          "engine": "built-in image_gen (historical record)",
+          "status": "rejected",
+          "reason": "Lower pale print lobe rounder. Rejected navy shifted purple; increased smoothing/texture drift.",
+          "judged_by": "assistant_visual_qa",
+          "evidence": [
+            "badcases/kidswear/evidence/iteration-review-v3.json"
+          ],
+          "unknowns": [
+            "Exact model/version, seed and full runtime parameters were not recorded."
+          ]
+        },
+        {
+          "id": "front-v4",
+          "parent_ids": [
+            "front-v3"
+          ],
+          "output": "badcases/kidswear/images/front-v4.png",
+          "inputs": [
+            "badcases/kidswear/images/front-v3.png",
+            "projects/2026-10-15-kidswear-mannequin-outfit-swap/client-brief/Weixin Image_20261014191955_6_412.png"
+          ],
+          "prompt": "Localized colour correction only. Image 1 is edit target. Image 2 is actual product colour authority. The neckline and inner shoulder straps in image 1 have become purple; replace their colour with exactly the dark navy blue appearance of the neckline/straps in image 2. NOT purple, NOT bright royal blue. Use the visual reference, not an artistic reinterpretation. Match pink strap colour to image 2 as well. Preserve existing narrow skin gaps between straps, strap dimensions and all garment print, stitching and shape. Preserve model, face, body, skin, hair, pose, background and lighting unchanged. This is ordinary children's sportswear product colour correction; make no other edits.",
+          "model": null,
+          "seed": null,
+          "parameters": {},
+          "engine": "built-in image_gen (historical record)",
+          "status": "unresolved_candidate",
+          "reason": "Purple shift reduced to dark navy; shoulder gaps retained. Print and fine texture remain approximate.",
+          "judged_by": "assistant_visual_qa",
+          "evidence": [
+            "badcases/kidswear/evidence/iteration-review-v3.json"
+          ],
+          "unknowns": [
+            "Exact model/version, seed and full runtime parameters were not recorded."
+          ]
+        },
+        {
+          "id": "back-v2",
+          "parent_ids": [
+            "back-v1"
+          ],
+          "output": "badcases/kidswear/images/back-v2.png",
+          "inputs": [
+            "badcases/kidswear/images/back-v1.png",
+            "projects/2026-10-15-kidswear-mannequin-outfit-swap/client-brief/Weixin Image_20261014191957_7_412.png",
+            "projects/2026-10-15-kidswear-mannequin-outfit-swap/client-brief/Weixin Image_20261014191958_8_412.png",
+            "projects/2026-10-15-kidswear-mannequin-outfit-swap/client-brief/Weixin Image_20261014191959_9_412.png",
+            "projects/2026-10-15-kidswear-mannequin-outfit-swap/client-brief/Weixin Image_20261014191955_6_412.png"
+          ],
+          "prompt": "Edit image 1 only in garment region for faithful children's sportswear catalogue. Preserve face, hair, age, body, pose, hands, room and lighting. Images 2 rear product, 3 and 4 side products, 5 front product are ground truth. Current garment is WRONG, do not preserve its simplified print.\nRestore navy straps to deep dark ink indigo, noticeably darker/desaturated than current royal blue, as photographed product. Widen navy straps slightly so navy visibly broader than pink straps. Muted rose pink outer straps and rear binding, not salmon orange. Keep separate straps over shoulders, navy two converge at stitched vertical rectangular joining tab then split to lower rear binding. Preserve topology.\nReconstruct rear fabric print directly from image 2: broad diagonal RED CURVED RIBBON, not ruler-straight diagonal stripe. To viewer-right of that ribbon restore the white/lavender inward-curving channel plus RED crescent beside right side seam ABOVE the lower blue patch. Lower blue patch must have the reference rounded triangular contour. Warp print with current body perspective without dropping the right-side red crescent.\nVisible side panel at viewer-left must use opposite-side product image 4: lavender/white/red undulating pattern bounded by pink seams, pocket opening includes pale/lavender portion transitioning red, NOT solid salmon strip. Fine vertically oriented knit micrograin, soft stretch fabric no plastic. No extra hardware, no new waist seam, no logos. Keep shorts opaque and same length. One portrait back photo.",
+          "model": null,
+          "seed": null,
+          "parameters": {},
+          "engine": "built-in image_gen (historical record)",
+          "status": "rejected",
+          "reason": "Side print and pale pocket opening restored; navy wider. Rejected rear red print overcurved into hook.",
+          "judged_by": "assistant_visual_qa",
+          "evidence": [
+            "badcases/kidswear/evidence/iteration-review-v3.json"
+          ],
+          "unknowns": [
+            "Exact model/version, seed and full runtime parameters were not recorded."
+          ]
+        },
+        {
+          "id": "back-v3",
+          "parent_ids": [
+            "back-v2"
+          ],
+          "output": "badcases/kidswear/images/back-v3.png",
+          "inputs": [
+            "badcases/kidswear/images/back-v2.png",
+            "projects/2026-10-15-kidswear-mannequin-outfit-swap/client-brief/Weixin Image_20261014191957_7_412.png",
+            "projects/2026-10-15-kidswear-mannequin-outfit-swap/client-brief/Weixin Image_20261014191959_9_412.png"
+          ],
+          "prompt": "Edit garment of image 1 using image 2 as the exact BACK product print authority, image 3 as its visible SIDE print authority. Keep child identity, face, hair, pose, limbs, body proportions and room unchanged. The prior edit overcurved the rear red ribbon into a large hook around the left leg. Undo this invented hook: reproduce image 2 back pattern, a broad red gently curving diagonal descending from upper right to lower center-left and towards crotch, not curling sideways around the left thigh. Lavender/blue lower-left leg field. Retain rear right red crescent/white boundary and rounded triangular blue patch to right. Use the photographed pattern itself, not a stylized approximation. Preserve improved side pocket's pale-to-red print.\nMatch navy straps' colour DIRECTLY to dark navy in image 2, not bright blue or purple. Their width should match image 2 relative to pink straps, not exaggerate navy width. Preserve two navy upper straps, stitched center junction and two lower arms; separate narrow pink outer straps. Match rose-pink trim to image 2. Fine smooth athletic knit grain, opaque cloth, no new waist seam or hardware. Single back photo, no other changes.",
+          "model": null,
+          "seed": null,
+          "parameters": {},
+          "engine": "built-in image_gen (historical record)",
+          "status": "unresolved_candidate",
+          "reason": "Excess rear red hook reduced; side pocket pattern retained. Navy width remains exaggerated relative to source.",
+          "judged_by": "assistant_visual_qa",
+          "evidence": [
+            "badcases/kidswear/evidence/iteration-review-v3.json"
+          ],
+          "unknowns": [
+            "Exact model/version, seed and full runtime parameters were not recorded."
+          ]
+        }
+      ],
+      "scope_note": "October 15 built-in image_gen chain; NOT the separately reported October 23 ComfyUI run. No client approval is claimed. Later v5+ are outside this initial capture."
+    },
+    {
+      "id": "cardigan-20260828",
+      "project": "2026-08-28-client-006-fashion-model-swap",
+      "brief": "projects/2026-08-28-client-006-fashion-model-swap/source-record.json",
+      "reference_assets": [
+        "projects/2026-08-28-client-006-fashion-model-swap/client-brief/clothing-test.jpeg",
+        "projects/2026-08-28-client-006-fashion-model-swap/client-brief/model-ref.jpeg",
+        "projects/2026-08-28-client-006-fashion-model-swap/client-brief/model-refs/6cc7352a-72cf-4c85-b401-a34e20341905.jpeg",
+        "projects/2026-08-28-client-006-fashion-model-swap/client-brief/model-refs/e0542f50-db4b-40c1-9884-82c3ac3396a8.jpeg",
+        "projects/2026-08-28-client-006-fashion-model-swap/client-brief/model-refs/ed72c63e-3b9f-4900-bae2-e761f1708e9b.jpeg"
+      ],
+      "runs": [
+        {
+          "id": "swap-01",
+          "parent_ids": [],
+          "output": "badcases/cardigan/images/model-swap-01.png",
+          "inputs": [
+            "projects/2026-08-28-client-006-fashion-model-swap/client-brief/clothing-test.jpeg",
+            "projects/2026-08-28-client-006-fashion-model-swap/client-brief/model-ref.jpeg"
+          ],
+          "prompt": null,
+          "model": null,
+          "seed": null,
+          "parameters": {},
+          "engine": "model-swap workflow; exact runtime backend not proven by archived manifest",
+          "status": "rejected",
+          "reason": "原模特的这样的内搭还是需要避免掉 — the cardigan rendered hanging open over the reference model's camisole, hiding the placket and reading as underwear",
+          "judged_by": "operator",
+          "evidence": [
+            "projects/2026-08-28-client-006-fashion-model-swap/source-record.json"
+          ],
+          "unknowns": [
+            "Per-run exact prompt, model/version, seed and runtime parameters unavailable. Shared prompt file reflects a later state and is not attributed to these runs."
+          ]
+        },
+        {
+          "id": "swap-02",
+          "parent_ids": [],
+          "output": "badcases/cardigan/images/model-swap-02.png",
+          "inputs": [
+            "projects/2026-08-28-client-006-fashion-model-swap/client-brief/clothing-test.jpeg",
+            "projects/2026-08-28-client-006-fashion-model-swap/client-brief/model-ref.jpeg"
+          ],
+          "prompt": null,
+          "model": null,
+          "seed": null,
+          "parameters": {},
+          "engine": "model-swap workflow; exact runtime backend not proven by archived manifest",
+          "status": "known_defect",
+          "reason": "hem tab absent — built against the wrong hem spec, see reusable_lessons[0]",
+          "judged_by": "internal_authoring_session",
+          "evidence": [
+            "projects/2026-08-28-client-006-fashion-model-swap/source-record.json"
+          ],
+          "unknowns": [
+            "Per-run exact prompt, model/version, seed and runtime parameters unavailable. Shared prompt file reflects a later state and is not attributed to these runs."
+          ]
+        },
+        {
+          "id": "swap-03",
+          "parent_ids": [],
+          "output": "badcases/cardigan/images/model-swap-03.png",
+          "inputs": [
+            "projects/2026-08-28-client-006-fashion-model-swap/client-brief/clothing-test.jpeg",
+            "projects/2026-08-28-client-006-fashion-model-swap/client-brief/model-ref.jpeg"
+          ],
+          "prompt": null,
+          "model": null,
+          "seed": null,
+          "parameters": {},
+          "engine": "model-swap workflow; exact runtime backend not proven by archived manifest",
+          "status": "known_defect",
+          "reason": "hem tab absent — same wrong spec",
+          "judged_by": "internal_authoring_session",
+          "evidence": [
+            "projects/2026-08-28-client-006-fashion-model-swap/source-record.json"
+          ],
+          "unknowns": [
+            "Per-run exact prompt, model/version, seed and runtime parameters unavailable. Shared prompt file reflects a later state and is not attributed to these runs."
+          ]
+        },
+        {
+          "id": "swap-04",
+          "parent_ids": [],
+          "output": "badcases/cardigan/images/model-swap-04.png",
+          "inputs": [
+            "projects/2026-08-28-client-006-fashion-model-swap/client-brief/clothing-test.jpeg",
+            "projects/2026-08-28-client-006-fashion-model-swap/client-brief/model-refs/e0542f50-db4b-40c1-9884-82c3ac3396a8.jpeg"
+          ],
+          "prompt": null,
+          "model": null,
+          "seed": null,
+          "parameters": {},
+          "engine": "model-swap workflow; exact runtime backend not proven by archived manifest",
+          "status": "corrected_candidate",
+          "reason": "pose ref e0542f50. Closed placket, 7 placket buttons + 2 hem-tab buttons, pointed hem tab with visible buttonholes, relaxed body. The most measurable frame of the six for 衣长/胸围.",
+          "judged_by": "internal_authoring_session",
+          "evidence": [
+            "projects/2026-08-28-client-006-fashion-model-swap/source-record.json"
+          ],
+          "unknowns": [
+            "Per-run exact prompt, model/version, seed and runtime parameters unavailable. Shared prompt file reflects a later state and is not attributed to these runs."
+          ]
+        },
+        {
+          "id": "swap-05",
+          "parent_ids": [],
+          "output": "badcases/cardigan/images/model-swap-05.png",
+          "inputs": [
+            "projects/2026-08-28-client-006-fashion-model-swap/client-brief/clothing-test.jpeg",
+            "projects/2026-08-28-client-006-fashion-model-swap/client-brief/model-refs/ed72c63e-3b9f-4900-bae2-e761f1708e9b.jpeg"
+          ],
+          "prompt": null,
+          "model": null,
+          "seed": null,
+          "parameters": {},
+          "engine": "model-swap workflow; exact runtime backend not proven by archived manifest",
+          "status": "corrected_candidate",
+          "reason": "pose ref ed72c63e. Closed, correct button counts, hem tab correct, shows the side silhouette and the tab in profile.",
+          "judged_by": "internal_authoring_session",
+          "evidence": [
+            "projects/2026-08-28-client-006-fashion-model-swap/source-record.json"
+          ],
+          "unknowns": [
+            "Per-run exact prompt, model/version, seed and runtime parameters unavailable. Shared prompt file reflects a later state and is not attributed to these runs."
+          ]
+        },
+        {
+          "id": "swap-06",
+          "parent_ids": [],
+          "output": "badcases/cardigan/images/model-swap-06.png",
+          "inputs": [
+            "projects/2026-08-28-client-006-fashion-model-swap/client-brief/clothing-test.jpeg",
+            "projects/2026-08-28-client-006-fashion-model-swap/client-brief/model-refs/6cc7352a-72cf-4c85-b401-a34e20341905.jpeg"
+          ],
+          "prompt": null,
+          "model": null,
+          "seed": null,
+          "parameters": {},
+          "engine": "model-swap workflow; exact runtime backend not proven by archived manifest",
+          "status": "corrected_candidate",
+          "reason": "pose ref 6cc7352a. Closed, correct button counts, hem tab correct. Lifestyle frame.",
+          "judged_by": "internal_authoring_session",
+          "evidence": [
+            "projects/2026-08-28-client-006-fashion-model-swap/source-record.json"
+          ],
+          "unknowns": [
+            "Per-run exact prompt, model/version, seed and runtime parameters unavailable. Shared prompt file reflects a later state and is not attributed to these runs."
+          ]
+        }
+      ],
+      "scope_note": "Independent takes with changing pose references; not a pixel-edit parent chain. First three have missing hem tabs, take 01 also inner-layer bleed. Takes 04–06 are corrected candidates, not client-approved ground truth."
+    }
+  ]
+}

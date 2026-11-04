@@ -1,0 +1,99 @@
+{
+  "project": "2026-10-15-kidswear-mannequin-outfit-swap",
+  "rubric_source": "resources/fashion-materials/axes.json",
+  "rubric_version": "1.0",
+  "brief_source": "client-brief/guidelines.txt",
+  "review_method": "Assistant visual comparison of all six source images and both native-resolution outputs. Not independent or instrument-calibrated QA.",
+  "acceptance_rule": "All applicable visual gates must pass; any visible design, anatomy or set-consistency defect triggers targeted regeneration and whole-set recheck. Unknown physical properties are not claimed as verified.",
+  "scope": "Two images: front and back three-quarter following supplied model poses. No full-body, lifestyle or additional angles requested.",
+  "gates": [
+    {
+      "id": "G1",
+      "check": "Front navy scoop binding, two navy inner and two pink outer straps; pink side seams; short unitard silhouette",
+      "result": "pass",
+      "evidence": "Visible front structure matches dress-form product; no original lavender leopard remains."
+    },
+    {
+      "id": "G2",
+      "check": "Back two navy straps converge into stitched rectangular junction and split below; separate pink outer straps and transverse pink back edge",
+      "result": "pass",
+      "evidence": "All connections readable in back view; original lattice back removed."
+    },
+    {
+      "id": "G3",
+      "check": "Distinct front/back wave print; red pink white lavender blue palette; no invented motifs",
+      "result": "pass",
+      "evidence": "Front S-like white/lavender wave and asymmetric blue/red hems; back red diagonal and blue rear patch correspond to angle-specific references. Visual placement only, not exact textile registration."
+    },
+    {
+      "id": "G4",
+      "check": "Side pockets, flatlock seams, hems; no invented closures, logos or mannequin marks",
+      "result": "pass",
+      "evidence": "Pocket openings visible where pose permits; natural arm occlusion retained. No buttons or waist seam added."
+    },
+    {
+      "id": "G5",
+      "check": "Fine stretch-fabric appearance, believable drape, continuous texture and opaque coverage",
+      "result": "pass",
+      "evidence": "Fine surface grain and gentle tension folds; no latex sheen or heavy ribbing. Fiber composition and physical stretch cannot be verified from images."
+    },
+    {
+      "id": "G6",
+      "check": "Child model likeness, age, proportions, hair, pose and hands",
+      "result": "pass",
+      "evidence": "Recognizable matching face and ponytail; reference front and over-shoulder poses retained; no obvious extra limbs/digits. Visual likeness assessment, not biometric measurement or pixel-identical preservation."
+    },
+    {
+      "id": "G7",
+      "check": "Front/back garment hues, lighting and room read as one shoot",
+      "result": "pass",
+      "evidence": "Matching palette and soft room lighting; no obvious warm/cool split. No calibrated Delta-E measurement."
+    },
+    {
+      "id": "G8",
+      "check": "Two matched readable delivery images; native-resolution garment detail and no residual promotional badges",
+      "result": "pass",
+      "evidence": "Both PNG 1087 x 1447; full garment hems shown; back badges removed. No requested pixel dimension; these are not 4K."
+    }
+  ],
+  "overall": "withdrawn_failed_on_reference_rereview",
+  "client_approval": "pending",
+  "limitations": [
+    "No calibrated colour target or numeric fit tolerance supplied.",
+    "Mannequin-to-body pixel ratios intentionally not used.",
+    "Occluded pocket areas cannot be independently verified.",
+    "Generated scene and facial pixels are not identical to originals."
+  ],
+  "iterations": [
+    {
+      "round": 1,
+      "front": "output/front-v1.png",
+      "back": "output/back-v1.png",
+      "decision": "Both accepted on applicable visual gates; no additional image revision needed."
+    }
+  ],
+  "generation": {
+    "front": {
+      "prompt": "Edit image 1 as a photoreal children's sportswear ecommerce clothing replacement. Image 1 owns exactly the child's identity, face, age, natural body proportions, hair, expression, front pose, hands, cream room, lighting and composition. Images 2-5 own ALL garment properties. Replace the original lavender printed short unitard completely with the actual opaque athletic short unitard shown on the dress form. Preserve the child naturally and respectfully in ordinary catalogue presentation.\nProduct requirements: fitted sleeveless short-leg unitard, smooth fine-gauge stretch athletic fabric, subtle matte/satin finish and fine knit grain, NOT ribbed cotton, latex or shiny plastic. Exact diffuse red/coral pink/white/lavender/blue abstract wave placement from front reference. Navy scoop neckline with two navy inner shoulder straps, separate pink outer shoulder straps and pink armhole/side binding. Two real thigh side pockets bounded by pink flatlock vertical seams; pocket opening lies across upper thigh, no invented closures. Front print: red upper chest, diagonal white/lavender broad soft wave descending from upper viewer-left towards center-right then lower viewer-left, red lower sweep; viewer-left short hem blue, viewer-right short hem coral red. Fit and fold naturally around pose without altering design. Preserve fabric opacity and short-leg coverage. No lavender leopard from original garment, no dress form markings, no logos, no text, no added accessories. One single front image, portrait 3:4, high resolution. Preserve recognizable face exactly.",
+      "references": [
+        "projects/2026-10-15-kidswear-mannequin-outfit-swap/client-brief/Weixin Image_20261014192022_12_412.png",
+        "projects/2026-10-15-kidswear-mannequin-outfit-swap/client-brief/Weixin Image_20261014191955_6_412.png",
+        "projects/2026-10-15-kidswear-mannequin-outfit-swap/client-brief/Weixin Image_20261014191957_7_412.png",
+        "projects/2026-10-15-kidswear-mannequin-outfit-swap/client-brief/Weixin Image_20261014191958_8_412.png",
+        "projects/2026-10-15-kidswear-mannequin-outfit-swap/client-brief/Weixin Image_20261014191959_9_412.png"
+      ]
+    },
+    "back": {
+      "prompt": "Photoreal clothing replacement for ordinary children's athletic apparel catalogue. Edit image 1: keep exactly same child identity, face, age, natural proportions, curly ponytail, over-shoulder smile, back three-quarter pose, hand on hip, background and camera. Remove overlaid BUTTER SOFT / STRETCH badges and lettering, continuing existing room naturally. Completely replace lavender leopard unitard with opaque short athletic unitard in product images 2-4. Image 5 is companion front result: match its garment hue, texture, neutral-warm lighting and skin appearance.\nCritical back geometry from image 2: TWO separate pink OUTER shoulder straps running near sides into the pink horizontal upper-back binding. TWO navy INNER shoulder straps converge into a short vertical rectangular navy stitched junction centered between shoulder blades, then diverge downward into TWO short navy straps attached just inside the horizontal back edge. NOT a big simple X, NOT original lavender lattice, NOT a broad racerback panel. Keep all four upper shoulder straps distinct. Back product edge at mid back with pink binding, no waist seam. Show structure clearly below hair in given three-quarter perspective.\nExact rear abstract dye print from image 2: strong blue upper viewer-left, lavender/pink center, broad scarlet diagonal from upper viewer-right sweeping toward lower viewer-left, white/lavender curve and blue patch lower viewer-right; adapt to perspective realistically without using front wave layout on back. Pink flatlock side seams, TWO thigh side pockets as in side references with narrow bound opening, short-leg hems. Smooth fine-gauge stretch knit opaque fabric with fine microtexture and subtle soft sheen, never plastic/ribbed cotton. Preserve modest short athletic unitard coverage. Do not inherit any original clothing design or purple leopard spots. No invented belt, hardware, logos, text, mannequin lines or tags. One single portrait 3:4 high resolution image. Same framing scale as original model back image; garment hem fully visible.",
+      "references": [
+        "projects/2026-10-15-kidswear-mannequin-outfit-swap/client-brief/Weixin Image_20261014192009_10_412.png",
+        "projects/2026-10-15-kidswear-mannequin-outfit-swap/client-brief/Weixin Image_20261014191957_7_412.png",
+        "projects/2026-10-15-kidswear-mannequin-outfit-swap/client-brief/Weixin Image_20261014191958_8_412.png",
+        "projects/2026-10-15-kidswear-mannequin-outfit-swap/client-brief/Weixin Image_20261014191959_9_412.png",
+        "badcases/kidswear/images/front-v1.png"
+      ]
+    }
+  },
+  "superseded_by": "reference-review-v2.json",
+  "withdrawal_reason": "Previous review missed strap colour, shoulder-top separation and print fidelity deviations; its pass entries are historical, not current approval."
+}
