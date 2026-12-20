@@ -1,6 +1,6 @@
 # Fashion try-on benchmark
 
-Eight real-world fashion image requests copied from `agentic-adhoc/design-agent-v0/eval/real-projects/projects`, with original brief images and embedded-reference documents. The older cardigan inputs were recovered from `curify-gtm/client_VC_portfolio/fashion-model-08-28`.
+Twelve real-world fashion image requests copied from `agentic-adhoc/design-agent-v0/eval/real-projects/projects`, with original brief images and embedded-reference documents. The older cardigan inputs were recovered from `curify-gtm/client_VC_portfolio/fashion-model-08-28`.
 
 ## Get the complete inputs
 
@@ -28,6 +28,12 @@ A source-code ZIP or clone without LFS may contain pointers instead of images. T
 | [Suit from design and fabric references](projects/2026-09-26-dayang-suit-image-test/README.md) | unclassified_source_assets | 11 |
 | [Loungewear model image](projects/2026-10-06-loungewear-model-image/README.md) | lead | 42 |
 | [Kidswear front/back outfit swap](projects/2026-10-15-kidswear-mannequin-outfit-swap/README.md) | unclassified_source_assets | 7 |
+| [Studio fashion fidelity trial](projects/2026-10-09-fashion-photo-fidelity-trial/README.md) | lead-031 | 26 |
+| [AI Look coordinated outfit](projects/ai-look-outfit/README.md) | unclassified_source_assets | 6 |
+| [Cross-border fashion model and pose swap](projects/2026-12-06-cross-border-ecommerce-image-generation/README.md) | lead-038 | 8 |
+| [Outdoor apparel four-panel composition](projects/2026-12-20-outdoor-apparel-four-panel/README.md) | lead-042 | 64 |
+
+The December 20 import adds four multi-reference tasks. The source HEAD and date at manifest root describe the initial import. Later cases carry individual dates. Archive members use # paths. The AI Look and outdoor composition exercises are related tasks. Report them separately from direct swaps.
 
 ## Reproduce a request
 
@@ -37,7 +43,7 @@ This is an input benchmark, not a claim of deterministic image regeneration or c
 
 ## Bad-case replay
 
-An optional historical-output corpus now provides **2 cases / 13 intermediate outputs**, including failure evidence and revision dependencies. See [offline replay instructions and implementation audit](docs/BAD_CASE_REPLAY.md). It is separate from the eight initial-request fixtures above.
+An optional historical-output corpus now provides **2 cases / 13 intermediate outputs**, including failure evidence and revision dependencies. See [offline replay instructions and implementation audit](docs/BAD_CASE_REPLAY.md). It is separate from the twelve initial-request fixtures above.
 
 ```sh
 python3 scripts/replay_badcases.py verify

@@ -1024,6 +1024,662 @@
       "record_class": "unclassified_source_assets",
       "customer_data": null,
       "reproduction_scope": "initial request; historical outputs and revision assets are not benchmark inputs"
+    },
+    {
+      "id": "2026-10-09-fashion-photo-fidelity-trial",
+      "title": "Studio fashion fidelity trial",
+      "import_date": "2026-12-20",
+      "classification": "lead-031",
+      "files": [
+        {
+          "path": "projects/2026-10-09-fashion-photo-fidelity-trial/client-brief/AI测试题 版本二.pdf",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/高端摄影测试题/AI测试题 版本二.pdf",
+          "bytes": 16940794,
+          "sha256": "8977a1816830c41fb99e6506be827903a343f52584b3c7a36ac2e32d96153525"
+        },
+        {
+          "path": "projects/2026-10-09-fashion-photo-fidelity-trial/client-brief/SHare佘山0704.pdf",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/高端摄影测试题/SHare佘山0704.pdf",
+          "bytes": 9340266,
+          "sha256": "498be579b0d8cf3eac0528d21b0bac85dc059e93d5922e32373155c6c43d5267"
+        },
+        {
+          "path": "projects/2026-10-09-fashion-photo-fidelity-trial/references/brief-02.png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/高端摄影测试题/test-1-fashion-2026-10-09/references/brief-02.png",
+          "bytes": 1040898,
+          "sha256": "305407f3af7cc1a6af3edc90ec26a3455b86f8f73f19deb05bb6859bd316623f"
+        },
+        {
+          "path": "projects/2026-10-09-fashion-photo-fidelity-trial/references/brief-03.png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/高端摄影测试题/test-1-fashion-2026-10-09/references/brief-03.png",
+          "bytes": 873489,
+          "sha256": "5099fb034324220b4cabaf0860c6c11078b9bc62b626600bf5910b85faa67985"
+        },
+        {
+          "path": "projects/2026-10-09-fashion-photo-fidelity-trial/references/brief-04.png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/高端摄影测试题/test-1-fashion-2026-10-09/references/brief-04.png",
+          "bytes": 654205,
+          "sha256": "80d6bf2099f888e6759e3aa8bb537afa7efaf507fbd86a698a2243ee6d8fa572"
+        },
+        {
+          "path": "projects/2026-10-09-fashion-photo-fidelity-trial/references/brief-05.png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/高端摄影测试题/test-1-fashion-2026-10-09/references/brief-05.png",
+          "bytes": 1540646,
+          "sha256": "a968f1905c4d8dae6bb35ae3b7248dfd7b7458ba1df8f4bf53d717a8e9ba13d5"
+        },
+        {
+          "path": "projects/2026-10-09-fashion-photo-fidelity-trial/references/denim-detail.png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/高端摄影测试题/test-1-fashion-2026-10-09/references/denim-detail.png",
+          "bytes": 217888,
+          "sha256": "31e97c7296cb80cc4d68f20ef914e89954de6aff5cff55d6f768f7714a78c1b6"
+        },
+        {
+          "path": "projects/2026-10-09-fashion-photo-fidelity-trial/references/garments.png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/高端摄影测试题/test-1-fashion-2026-10-09/references/garments.png",
+          "bytes": 613325,
+          "sha256": "8b7348c4e02408f08e07e31f9104da07129c42cbc22691c8cd73d7f76b52a52c"
+        },
+        {
+          "path": "projects/2026-10-09-fashion-photo-fidelity-trial/references/pdf1-page2-im0-Im1.png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/高端摄影测试题/test-1-fashion-2026-10-09/references/pdf1-page2-im0-Im1.png",
+          "bytes": 847671,
+          "sha256": "00219244452ae42c63483341d8f1542a6b4389e45913e1e00b421eddba6d72b7"
+        },
+        {
+          "path": "projects/2026-10-09-fashion-photo-fidelity-trial/references/pdf1-page2-im1-Im2.png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/高端摄影测试题/test-1-fashion-2026-10-09/references/pdf1-page2-im1-Im2.png",
+          "bytes": 586976,
+          "sha256": "ebe31339b6a036dce33e95c4694a50da1bfea71ddf88d419e351d2de43e79484"
+        },
+        {
+          "path": "projects/2026-10-09-fashion-photo-fidelity-trial/references/pdf1-page2-im2-Im3.png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/高端摄影测试题/test-1-fashion-2026-10-09/references/pdf1-page2-im2-Im3.png",
+          "bytes": 835948,
+          "sha256": "212919a79d0b645317326442e799c36a32e672be59beff5fdfc647db9ae8bef4"
+        },
+        {
+          "path": "projects/2026-10-09-fashion-photo-fidelity-trial/references/pdf1-page2-im3-Im4.png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/高端摄影测试题/test-1-fashion-2026-10-09/references/pdf1-page2-im3-Im4.png",
+          "bytes": 1127805,
+          "sha256": "5c9a48d72a54921fe46ebb05e9348567589d8177f76fc01f3b766985b4299084"
+        },
+        {
+          "path": "projects/2026-10-09-fashion-photo-fidelity-trial/references/pdf1-page2-im4-Im5.png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/高端摄影测试题/test-1-fashion-2026-10-09/references/pdf1-page2-im4-Im5.png",
+          "bytes": 1107044,
+          "sha256": "af1c8763774a39bfbd29cd076488acf1217f9ca6c1c6a274a21315a9ce05abdd"
+        },
+        {
+          "path": "projects/2026-10-09-fashion-photo-fidelity-trial/references/pdf1-page2-im5-Im6.png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/高端摄影测试题/test-1-fashion-2026-10-09/references/pdf1-page2-im5-Im6.png",
+          "bytes": 1000516,
+          "sha256": "e141f1c4438090c9373140309ec98f51ddd47ed83409d062b5687eff629908ec"
+        },
+        {
+          "path": "projects/2026-10-09-fashion-photo-fidelity-trial/references/pdf1-page4-im0-Im10.png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/高端摄影测试题/test-1-fashion-2026-10-09/references/pdf1-page4-im0-Im10.png",
+          "bytes": 614412,
+          "sha256": "4973e666278a3d1455d7cee2c65f60885493eeb7bbc96fe64c2eaebd414fff8c"
+        },
+        {
+          "path": "projects/2026-10-09-fashion-photo-fidelity-trial/references/pdf1-page4-im1-Im11.png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/高端摄影测试题/test-1-fashion-2026-10-09/references/pdf1-page4-im1-Im11.png",
+          "bytes": 319726,
+          "sha256": "28c7e9bda38d85551c160f0b83cf9ab7f79a320e035380b5ca30c683ca2e208a"
+        },
+        {
+          "path": "projects/2026-10-09-fashion-photo-fidelity-trial/references/pdf1-page5-im0-Im12.png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/高端摄影测试题/test-1-fashion-2026-10-09/references/pdf1-page5-im0-Im12.png",
+          "bytes": 266859,
+          "sha256": "79f34b43433c50993ca05816b9a905e40d1b691746aab610819ba0d0f8e42edf"
+        },
+        {
+          "path": "projects/2026-10-09-fashion-photo-fidelity-trial/references/pdf1-page5-im1-Im13.png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/高端摄影测试题/test-1-fashion-2026-10-09/references/pdf1-page5-im1-Im13.png",
+          "bytes": 277136,
+          "sha256": "796747685a3d606ee712bfdd11ab20545e6bddef2e77ee21310a8892047c8bc1"
+        },
+        {
+          "path": "projects/2026-10-09-fashion-photo-fidelity-trial/references/pdf1-page5-im2-Im14.png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/高端摄影测试题/test-1-fashion-2026-10-09/references/pdf1-page5-im2-Im14.png",
+          "bytes": 230478,
+          "sha256": "b40559b8e0add5012d4f1fc5f8cb020d9637530129952afbac55c2df231bf675"
+        },
+        {
+          "path": "projects/2026-10-09-fashion-photo-fidelity-trial/references/pdf1-page5-im5-Im17.png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/高端摄影测试题/test-1-fashion-2026-10-09/references/pdf1-page5-im5-Im17.png",
+          "bytes": 205806,
+          "sha256": "f1097561fb8b3132af34cfc63cb5023db3eeec884dea93f82e52aaec515e74e6"
+        },
+        {
+          "path": "projects/2026-10-09-fashion-photo-fidelity-trial/references/pdf1-page5-im7-Im19.png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/高端摄影测试题/test-1-fashion-2026-10-09/references/pdf1-page5-im7-Im19.png",
+          "bytes": 226594,
+          "sha256": "806876882df1ead91ebeb36e9535863393810a53a57c747599ae09993d845607"
+        },
+        {
+          "path": "projects/2026-10-09-fashion-photo-fidelity-trial/references/pdf1-page5-im8-Im20.png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/高端摄影测试题/test-1-fashion-2026-10-09/references/pdf1-page5-im8-Im20.png",
+          "bytes": 272183,
+          "sha256": "6e1ac806677147c08f50242aed54659046a62bed64f4113a62f27dd43eddb290"
+        },
+        {
+          "path": "projects/2026-10-09-fashion-photo-fidelity-trial/references/pdf1-page5-im9-Im21.png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/高端摄影测试题/test-1-fashion-2026-10-09/references/pdf1-page5-im9-Im21.png",
+          "bytes": 294624,
+          "sha256": "e640843a885c94d1f8dd17e309378ea883561db4626b419d6ea277891f35fb7d"
+        },
+        {
+          "path": "projects/2026-10-09-fashion-photo-fidelity-trial/references/pdf1-page8-im0-Im33.png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/高端摄影测试题/test-1-fashion-2026-10-09/references/pdf1-page8-im0-Im33.png",
+          "bytes": 424893,
+          "sha256": "0e4cee2150ea981093c58b368c52c5a631de570ef673ba81179763d909143e94"
+        },
+        {
+          "path": "projects/2026-10-09-fashion-photo-fidelity-trial/references/pdf1-page9-im10-Im50.png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/高端摄影测试题/test-1-fashion-2026-10-09/references/pdf1-page9-im10-Im50.png",
+          "bytes": 137034,
+          "sha256": "e16fd9111bd5fd67478c40505c36d482806572d209280fc51e57f4c999b3a823"
+        },
+        {
+          "path": "projects/2026-10-09-fashion-photo-fidelity-trial/references/product-authority.png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/高端摄影测试题/test-1-fashion-2026-10-09/references/product-authority.png",
+          "bytes": 637675,
+          "sha256": "12c21dded12b6a281e971cb12c432bd06c93833ffbd9ec11a8eb2d9964fe18f7"
+        }
+      ]
+    },
+    {
+      "id": "ai-look-outfit",
+      "title": "AI Look coordinated outfit",
+      "import_date": "2026-12-20",
+      "classification": "unclassified_source_assets",
+      "files": [
+        {
+          "path": "projects/ai-look-outfit/client-brief/AILOOK图要求.pptx",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/AI-look-3d-需求/AILOOK图要求.pptx",
+          "bytes": 84207438,
+          "sha256": "2d1a031a8cc06b16c3d18d8b85e22e57b692b2168966b58b387227426310da36"
+        },
+        {
+          "path": "projects/ai-look-outfit/client-brief/Weixin Image_20260928162644_14_1127.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/AI-look-3d-需求/Weixin Image_20260928162644_14_1127.jpg",
+          "bytes": 280872,
+          "sha256": "7244de10cac2b200dad5be27d973b2b57e2f89c6ced16ee64a3904f5e9fc01ec"
+        },
+        {
+          "path": "projects/ai-look-outfit/client-brief/上衣.png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/AI-look-3d-需求/上衣.png",
+          "bytes": 1270813,
+          "sha256": "81ecefa1398d39b42dfbeafdb3bfbb666f525a4cac2149ff51873a5a068441b8"
+        },
+        {
+          "path": "projects/ai-look-outfit/client-brief/裙子.png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/AI-look-3d-需求/裙子.png",
+          "bytes": 1013771,
+          "sha256": "d2f3df11861347ddff1f2f155620e5e9c974a120d756793ebea142a99bb2a417"
+        },
+        {
+          "path": "projects/ai-look-outfit/client-brief/裙子上身效果.png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/AI-look-3d-需求/裙子上身效果.png",
+          "bytes": 2321943,
+          "sha256": "2c58d418d8297cf502b91ebb8ab14e7c7f27f192d6d67a9a153ae2118a614e9f"
+        },
+        {
+          "path": "projects/ai-look-outfit/client-brief/鞋子.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/AI-look-3d-需求/鞋子.jpg",
+          "bytes": 3893016,
+          "sha256": "c99a6e47540085ac6a3c460d2542677c30b54392649f0f0dc28ee034bb44ebff"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06-cross-border-ecommerce-image-generation",
+      "title": "Cross-border fashion model and pose swap",
+      "import_date": "2026-12-20",
+      "classification": "lead-038",
+      "files": [
+        {
+          "path": "projects/2026-12-06-cross-border-ecommerce-image-generation/client-brief/brief.txt",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-12-06-cross-border-ecommerce-image-generation/client-brief/brief.txt",
+          "bytes": 204,
+          "sha256": "c0f1c09ca09e539613a5bc47168e9355160268de3ead53775e7ad3b3513670d3"
+        },
+        {
+          "path": "projects/2026-12-06-cross-border-ecommerce-image-generation/inputs/主产品.png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-12-06-cross-border-ecommerce-image-generation/inputs/主产品.png",
+          "bytes": 1139184,
+          "sha256": "fb12ab06af715a00d0e5ea19f5cbc827d3f110077526f08cfa3e13bb07707310"
+        },
+        {
+          "path": "projects/2026-12-06-cross-border-ecommerce-image-generation/inputs/五官妆容.png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-12-06-cross-border-ecommerce-image-generation/inputs/五官妆容.png",
+          "bytes": 458530,
+          "sha256": "8434a1519220d0366da34d7ea1a2aa2756ae7dd732d0576aab295560776db211"
+        },
+        {
+          "path": "projects/2026-12-06-cross-border-ecommerce-image-generation/inputs/姿势.png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-12-06-cross-border-ecommerce-image-generation/inputs/姿势.png",
+          "bytes": 1213141,
+          "sha256": "d9044cfb2f2bb6d8a13411487dc0fabc9a1b62e8961c1ff022fd3b2a732fd5f6"
+        },
+        {
+          "path": "projects/2026-12-06-cross-border-ecommerce-image-generation/inputs/搭配.png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-12-06-cross-border-ecommerce-image-generation/inputs/搭配.png",
+          "bytes": 1850543,
+          "sha256": "02502eda4d16f5f7d9e72aad3ae2be4eef7d77af1e48ec35aa41d0785dd38d4b"
+        },
+        {
+          "path": "projects/2026-12-06-cross-border-ecommerce-image-generation/inputs/搭配鞋子.png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-12-06-cross-border-ecommerce-image-generation/inputs/搭配鞋子.png",
+          "bytes": 48757,
+          "sha256": "7d9d204ca3eb666564b6d4f18694de0237ff83cad62b288e1563a9f7d6a0e34f"
+        },
+        {
+          "path": "projects/2026-12-06-cross-border-ecommerce-image-generation/inputs/模特图.png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-12-06-cross-border-ecommerce-image-generation/inputs/模特图.png",
+          "bytes": 1529037,
+          "sha256": "963a67a1b16891eef0125570682b224e4860c01dc9cd381469c48221173a4f8c"
+        },
+        {
+          "path": "projects/2026-12-06-cross-border-ecommerce-image-generation/inputs/背景.jpeg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-12-06-cross-border-ecommerce-image-generation/inputs/背景.jpeg",
+          "bytes": 218702,
+          "sha256": "b8843db49b8d2bc0449b861e81f6343289179eaa116edb52af638a8b6ebbd416"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-outdoor-apparel-four-panel",
+      "title": "Outdoor apparel four-panel composition",
+      "import_date": "2026-12-20",
+      "classification": "lead-042",
+      "files": [
+        {
+          "path": "projects/2026-12-20-outdoor-apparel-four-panel/client-brief/brief.txt",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-12-20-outdoor-apparel-four-panel/client-brief/brief.txt",
+          "bytes": 263,
+          "sha256": "958f1d8a4c2e8850661d91f0d93945286872ea32ff1572edb876bde76d64d2db"
+        },
+        {
+          "path": "projects/2026-12-20-outdoor-apparel-four-panel/client-brief/layout.png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-12-20-outdoor-apparel-four-panel/client-brief/layout.png",
+          "bytes": 660479,
+          "sha256": "f72da37d950244eafd75d6b87f50a86c380f3f8d00602cd709ba3d6425dd79ca"
+        },
+        {
+          "path": "projects/2026-12-20-outdoor-apparel-four-panel/client-brief/reference-1.png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-12-20-outdoor-apparel-four-panel/client-brief/reference-1.png",
+          "bytes": 5479099,
+          "sha256": "cfc57c39a140e8213e05179aec146a7a460a0bd9ab4a507a77337a1b7721f6d1"
+        },
+        {
+          "path": "projects/2026-12-20-outdoor-apparel-four-panel/client-brief/reference-2.png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-12-20-outdoor-apparel-four-panel/client-brief/reference-2.png",
+          "bytes": 5277959,
+          "sha256": "340b12895898717b8f43938d27947e9ee9ff572444403d7fd9d40ff6c60a5d0e"
+        },
+        {
+          "path": "projects/2026-12-20-outdoor-apparel-four-panel/client-brief/upper-body.png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-12-20-outdoor-apparel-four-panel/client-brief/upper-body.png",
+          "bytes": 478382,
+          "sha256": "a3f2909798a885f8911947968bc4b7b654d835ad494d42c5a61369962fef9495"
+        },
+        {
+          "path": "projects/2026-12-20-outdoor-apparel-four-panel/client-brief/模版1.png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-12-20-outdoor-apparel-four-panel/client-brief/模版1.png",
+          "bytes": 45447,
+          "sha256": "38873704723c86db47112d101ffb108c9afa8559b156a5faee9b31f3941b6aee"
+        },
+        {
+          "path": "projects/2026-12-20-outdoor-apparel-four-panel/inputs/HW011126092300091_拍摄参考图_1.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-12-20-outdoor-apparel-four-panel/client-brief/SNS徒步场景(1).zip#SNS徒步场景/模特和服装图/HW011126092300091_拍摄参考图_1.jpg",
+          "bytes": 582286,
+          "sha256": "fe49084b81554f0aff79e76b821fd90c2aca12d5dfbf203d13427dbb7106005f"
+        },
+        {
+          "path": "projects/2026-12-20-outdoor-apparel-four-panel/inputs/HW011126092300091_拍摄参考图_10.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-12-20-outdoor-apparel-four-panel/client-brief/SNS徒步场景(1).zip#SNS徒步场景/模特和服装图/HW011126092300091_拍摄参考图_10.jpg",
+          "bytes": 1766573,
+          "sha256": "947e06ff425ab76d453be9132a28cb97b4e144cafc2e9ee3af7e4ec9a5672250"
+        },
+        {
+          "path": "projects/2026-12-20-outdoor-apparel-four-panel/inputs/HW011126092300091_拍摄参考图_11.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-12-20-outdoor-apparel-four-panel/client-brief/SNS徒步场景(1).zip#SNS徒步场景/模特和服装图/HW011126092300091_拍摄参考图_11.jpg",
+          "bytes": 1284301,
+          "sha256": "16c386655972cab0291a5a062e75b904c088a5ca1ca6387bf05ae2210743ac81"
+        },
+        {
+          "path": "projects/2026-12-20-outdoor-apparel-four-panel/inputs/HW011126092300091_拍摄参考图_12.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-12-20-outdoor-apparel-four-panel/client-brief/SNS徒步场景(1).zip#SNS徒步场景/模特和服装图/HW011126092300091_拍摄参考图_12.jpg",
+          "bytes": 1764706,
+          "sha256": "07e9bb795795973f47af757afc1fddedc6ddae916893c6f0776263c18654f789"
+        },
+        {
+          "path": "projects/2026-12-20-outdoor-apparel-four-panel/inputs/HW011126092300091_拍摄参考图_13.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-12-20-outdoor-apparel-four-panel/client-brief/SNS徒步场景(1).zip#SNS徒步场景/模特和服装图/HW011126092300091_拍摄参考图_13.jpg",
+          "bytes": 414369,
+          "sha256": "25b649ea60fb9de92a6bae651ca2e375fe3f9e6792aef28230e51269605d6ced"
+        },
+        {
+          "path": "projects/2026-12-20-outdoor-apparel-four-panel/inputs/HW011126092300091_拍摄参考图_2.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-12-20-outdoor-apparel-four-panel/client-brief/SNS徒步场景(1).zip#SNS徒步场景/模特和服装图/HW011126092300091_拍摄参考图_2.jpg",
+          "bytes": 966227,
+          "sha256": "e57b44487b7f0c1817f43ad7886dd155d5ca16433ee4b37a1adf52a6f367e7d3"
+        },
+        {
+          "path": "projects/2026-12-20-outdoor-apparel-four-panel/inputs/HW011126092300091_拍摄参考图_3.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-12-20-outdoor-apparel-four-panel/client-brief/SNS徒步场景(1).zip#SNS徒步场景/模特和服装图/HW011126092300091_拍摄参考图_3.jpg",
+          "bytes": 1104965,
+          "sha256": "430fffc1404ec63137e5503594f7ef8279bffffcbe7065dd259f4e27360521f3"
+        },
+        {
+          "path": "projects/2026-12-20-outdoor-apparel-four-panel/inputs/HW011126092300091_拍摄参考图_4.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-12-20-outdoor-apparel-four-panel/client-brief/SNS徒步场景(1).zip#SNS徒步场景/模特和服装图/HW011126092300091_拍摄参考图_4.jpg",
+          "bytes": 904553,
+          "sha256": "1b8bdb3aa58e7eefc28b4a7b5da57ab4358769586201324a00933cbcf5eea7c3"
+        },
+        {
+          "path": "projects/2026-12-20-outdoor-apparel-four-panel/inputs/HW011126092300091_拍摄参考图_5.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-12-20-outdoor-apparel-four-panel/client-brief/SNS徒步场景(1).zip#SNS徒步场景/模特和服装图/HW011126092300091_拍摄参考图_5.jpg",
+          "bytes": 949159,
+          "sha256": "c0a2ea2f443a197ee7729385b5a64b1fbba286088f1f57c7c8ad0a759b08ccb4"
+        },
+        {
+          "path": "projects/2026-12-20-outdoor-apparel-four-panel/inputs/HW011126092300091_拍摄参考图_6.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-12-20-outdoor-apparel-four-panel/client-brief/SNS徒步场景(1).zip#SNS徒步场景/模特和服装图/HW011126092300091_拍摄参考图_6.jpg",
+          "bytes": 805272,
+          "sha256": "ce01dbafcdd2763fc26b858bae27704b118063b314ce27bffb76f3567b5a5eb8"
+        },
+        {
+          "path": "projects/2026-12-20-outdoor-apparel-four-panel/inputs/HW011126092300091_拍摄参考图_7.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-12-20-outdoor-apparel-four-panel/client-brief/SNS徒步场景(1).zip#SNS徒步场景/模特和服装图/HW011126092300091_拍摄参考图_7.jpg",
+          "bytes": 452202,
+          "sha256": "d8cd8c549be4644bbc371fe256eb9d74f3014ea3cb1b5d1e8472d4acd3ca955a"
+        },
+        {
+          "path": "projects/2026-12-20-outdoor-apparel-four-panel/inputs/HW011126092300091_拍摄参考图_8.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-12-20-outdoor-apparel-four-panel/client-brief/SNS徒步场景(1).zip#SNS徒步场景/模特和服装图/HW011126092300091_拍摄参考图_8.jpg",
+          "bytes": 425609,
+          "sha256": "26103b3c8a2adfc865b1ba76c926e1cbe4711926e9432b74bb8f382fd43983bc"
+        },
+        {
+          "path": "projects/2026-12-20-outdoor-apparel-four-panel/inputs/HW011126092300091_拍摄参考图_9.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-12-20-outdoor-apparel-four-panel/client-brief/SNS徒步场景(1).zip#SNS徒步场景/模特和服装图/HW011126092300091_拍摄参考图_9.jpg",
+          "bytes": 723138,
+          "sha256": "0d5578370e848124e86a383b9a3207524d0432b0010daa96d77f75dd3398f8c0"
+        },
+        {
+          "path": "projects/2026-12-20-outdoor-apparel-four-panel/inputs/HW011126092802953_拍摄参考图_10.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-12-20-outdoor-apparel-four-panel/client-brief/SNS徒步场景(1).zip#SNS徒步场景/模特和服装图/HW011126092802953_拍摄参考图_10.jpg",
+          "bytes": 952532,
+          "sha256": "21655648b2ac8e6d0bccbec19cbc22b760b8bef252284f129bfeff4c4aa0e31a"
+        },
+        {
+          "path": "projects/2026-12-20-outdoor-apparel-four-panel/inputs/HW011126092802953_拍摄参考图_11.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-12-20-outdoor-apparel-four-panel/client-brief/SNS徒步场景(1).zip#SNS徒步场景/模特和服装图/HW011126092802953_拍摄参考图_11.jpg",
+          "bytes": 996861,
+          "sha256": "d2862f39f7bc75c329afcfb83183163fd90b21220a5c88e6b66de3a79dd3c394"
+        },
+        {
+          "path": "projects/2026-12-20-outdoor-apparel-four-panel/inputs/HW011126092802953_拍摄参考图_12.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-12-20-outdoor-apparel-four-panel/client-brief/SNS徒步场景(1).zip#SNS徒步场景/模特和服装图/HW011126092802953_拍摄参考图_12.jpg",
+          "bytes": 939239,
+          "sha256": "aab579bf6209357f1deeab4ee7d0b95e89af788be033ecdff7cf72269afc1934"
+        },
+        {
+          "path": "projects/2026-12-20-outdoor-apparel-four-panel/inputs/HW011126092802953_拍摄参考图_13.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-12-20-outdoor-apparel-four-panel/client-brief/SNS徒步场景(1).zip#SNS徒步场景/模特和服装图/HW011126092802953_拍摄参考图_13.jpg",
+          "bytes": 1235186,
+          "sha256": "2fc1c306875e02fe2a71ac5b93ba00840d3e95d9081c248dee75c162701afbf9"
+        },
+        {
+          "path": "projects/2026-12-20-outdoor-apparel-four-panel/inputs/HW011126092802953_拍摄参考图_14.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-12-20-outdoor-apparel-four-panel/client-brief/SNS徒步场景(1).zip#SNS徒步场景/模特和服装图/HW011126092802953_拍摄参考图_14.jpg",
+          "bytes": 900651,
+          "sha256": "80898e077f9c615e22abe042d8bd6ff56ff254367931f4d954de4c7a2301cfe4"
+        },
+        {
+          "path": "projects/2026-12-20-outdoor-apparel-four-panel/inputs/HW011126092802953_拍摄参考图_15.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-12-20-outdoor-apparel-four-panel/client-brief/SNS徒步场景(1).zip#SNS徒步场景/模特和服装图/HW011126092802953_拍摄参考图_15.jpg",
+          "bytes": 256992,
+          "sha256": "5f101004e7559ea6e376025111f6e37e92bb751e8e06f2db5e352ad17620f294"
+        },
+        {
+          "path": "projects/2026-12-20-outdoor-apparel-four-panel/inputs/HW011126092802953_拍摄参考图_3.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-12-20-outdoor-apparel-four-panel/client-brief/SNS徒步场景(1).zip#SNS徒步场景/模特和服装图/HW011126092802953_拍摄参考图_3.jpg",
+          "bytes": 1028706,
+          "sha256": "2cd38d2677c47154894c0371572caf6baa98ff3f2cd50d7a96dec0add61cf0a5"
+        },
+        {
+          "path": "projects/2026-12-20-outdoor-apparel-four-panel/inputs/HW011126092802953_拍摄参考图_4.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-12-20-outdoor-apparel-four-panel/client-brief/SNS徒步场景(1).zip#SNS徒步场景/模特和服装图/HW011126092802953_拍摄参考图_4.jpg",
+          "bytes": 1340153,
+          "sha256": "461de19e6e73329676482dabc68bf84952fdf4a0c590e0a4c941291e097a781e"
+        },
+        {
+          "path": "projects/2026-12-20-outdoor-apparel-four-panel/inputs/HW011126092802953_拍摄参考图_5.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-12-20-outdoor-apparel-four-panel/client-brief/SNS徒步场景(1).zip#SNS徒步场景/模特和服装图/HW011126092802953_拍摄参考图_5.jpg",
+          "bytes": 810097,
+          "sha256": "21491d5737f33762e7ad5e56c3e28f0f2b07a1d0620442284dd70bb45ae70745"
+        },
+        {
+          "path": "projects/2026-12-20-outdoor-apparel-four-panel/inputs/HW011126092802953_拍摄参考图_6.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-12-20-outdoor-apparel-four-panel/client-brief/SNS徒步场景(1).zip#SNS徒步场景/模特和服装图/HW011126092802953_拍摄参考图_6.jpg",
+          "bytes": 1072672,
+          "sha256": "10c31762ef78bfd80b4a4a0231758a7b1b9486847dd332cdea2a1cd0c27eaa39"
+        },
+        {
+          "path": "projects/2026-12-20-outdoor-apparel-four-panel/inputs/HW011126092802953_拍摄参考图_7.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-12-20-outdoor-apparel-four-panel/client-brief/SNS徒步场景(1).zip#SNS徒步场景/模特和服装图/HW011126092802953_拍摄参考图_7.jpg",
+          "bytes": 638505,
+          "sha256": "da1e4c04df1fda4f36b8f55fba946374a864900eff4c32b1cda815a8a8480bd9"
+        },
+        {
+          "path": "projects/2026-12-20-outdoor-apparel-four-panel/inputs/HW011126092802953_拍摄参考图_8.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-12-20-outdoor-apparel-four-panel/client-brief/SNS徒步场景(1).zip#SNS徒步场景/模特和服装图/HW011126092802953_拍摄参考图_8.jpg",
+          "bytes": 255397,
+          "sha256": "9696e399cbe7b84bcdf4895d1b270bff8b6676ff01ceb4968de7d41ccd19c9c2"
+        },
+        {
+          "path": "projects/2026-12-20-outdoor-apparel-four-panel/inputs/HW011126092802953_拍摄参考图_9.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-12-20-outdoor-apparel-four-panel/client-brief/SNS徒步场景(1).zip#SNS徒步场景/模特和服装图/HW011126092802953_拍摄参考图_9.jpg",
+          "bytes": 833509,
+          "sha256": "8e974f931781cb58b6225bc129c5c0b1b6ab772eab62bb54c2dcac26476f94e5"
+        },
+        {
+          "path": "projects/2026-12-20-outdoor-apparel-four-panel/inputs/HW011126092900647_拍摄参考图_1.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-12-20-outdoor-apparel-four-panel/client-brief/SNS徒步场景(1).zip#SNS徒步场景/模特和服装图/HW011126092900647_拍摄参考图_1.jpg",
+          "bytes": 1179423,
+          "sha256": "599eb0391f9236870ab65b0198730fed01d1ae0198986b77728e0af500968c27"
+        },
+        {
+          "path": "projects/2026-12-20-outdoor-apparel-four-panel/inputs/HW011126092900647_拍摄参考图_10.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-12-20-outdoor-apparel-four-panel/client-brief/SNS徒步场景(1).zip#SNS徒步场景/模特和服装图/HW011126092900647_拍摄参考图_10.jpg",
+          "bytes": 598522,
+          "sha256": "a1cc4da2363a28801cca14c667fd02d94b3f9e93b488f4ffe0b3936bc4f8f3ec"
+        },
+        {
+          "path": "projects/2026-12-20-outdoor-apparel-four-panel/inputs/HW011126092900647_拍摄参考图_11.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-12-20-outdoor-apparel-four-panel/client-brief/SNS徒步场景(1).zip#SNS徒步场景/模特和服装图/HW011126092900647_拍摄参考图_11.jpg",
+          "bytes": 783841,
+          "sha256": "d574df3fb62ee2eb7d6d7b86ae8bd988b3b56fcefca3b8573dd6e2f17ac8a0fc"
+        },
+        {
+          "path": "projects/2026-12-20-outdoor-apparel-four-panel/inputs/HW011126092900647_拍摄参考图_12.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-12-20-outdoor-apparel-four-panel/client-brief/SNS徒步场景(1).zip#SNS徒步场景/模特和服装图/HW011126092900647_拍摄参考图_12.jpg",
+          "bytes": 1502711,
+          "sha256": "e6ae5a968889879a2ee4e7b7a9705f4dd9bd723b084b579df1e890928c9b62a3"
+        },
+        {
+          "path": "projects/2026-12-20-outdoor-apparel-four-panel/inputs/HW011126092900647_拍摄参考图_13.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-12-20-outdoor-apparel-four-panel/client-brief/SNS徒步场景(1).zip#SNS徒步场景/模特和服装图/HW011126092900647_拍摄参考图_13.jpg",
+          "bytes": 737325,
+          "sha256": "cb2b296056a52b142a7e72e51171e679c61f6d94f903e57804147b3fe699abef"
+        },
+        {
+          "path": "projects/2026-12-20-outdoor-apparel-four-panel/inputs/HW011126092900647_拍摄参考图_14.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-12-20-outdoor-apparel-four-panel/client-brief/SNS徒步场景(1).zip#SNS徒步场景/模特和服装图/HW011126092900647_拍摄参考图_14.jpg",
+          "bytes": 790997,
+          "sha256": "d8c64607ed936b4f06d92c0059af74c4cbc39d919f6f45dec6af1e9953fc0324"
+        },
+        {
+          "path": "projects/2026-12-20-outdoor-apparel-four-panel/inputs/HW011126092900647_拍摄参考图_15.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-12-20-outdoor-apparel-four-panel/client-brief/SNS徒步场景(1).zip#SNS徒步场景/模特和服装图/HW011126092900647_拍摄参考图_15.jpg",
+          "bytes": 1555352,
+          "sha256": "d2d9480575e3b29c8d603e519b87742e1990c2a282adcdbdcee71ebbe8d9c2a8"
+        },
+        {
+          "path": "projects/2026-12-20-outdoor-apparel-four-panel/inputs/HW011126092900647_拍摄参考图_2.gif",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-12-20-outdoor-apparel-four-panel/client-brief/SNS徒步场景(1).zip#SNS徒步场景/模特和服装图/HW011126092900647_拍摄参考图_2.gif",
+          "bytes": 4290640,
+          "sha256": "2d2672c4d341fe62bfe572d95ce41be03375e1bb2847c90995697322b7ffe522"
+        },
+        {
+          "path": "projects/2026-12-20-outdoor-apparel-four-panel/inputs/HW011126092900647_拍摄参考图_3.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-12-20-outdoor-apparel-four-panel/client-brief/SNS徒步场景(1).zip#SNS徒步场景/模特和服装图/HW011126092900647_拍摄参考图_3.jpg",
+          "bytes": 1500162,
+          "sha256": "aa31035b31f3aac147d101fe7f9bf82d5b3fa2adfff565031469754d03060734"
+        },
+        {
+          "path": "projects/2026-12-20-outdoor-apparel-four-panel/inputs/HW011126092900647_拍摄参考图_4.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-12-20-outdoor-apparel-four-panel/client-brief/SNS徒步场景(1).zip#SNS徒步场景/模特和服装图/HW011126092900647_拍摄参考图_4.jpg",
+          "bytes": 1597055,
+          "sha256": "4e278fc398b210dc17483082ad5455ea9e4d34b84e9c8c390c71cd558c06427f"
+        },
+        {
+          "path": "projects/2026-12-20-outdoor-apparel-four-panel/inputs/HW011126092900647_拍摄参考图_5.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-12-20-outdoor-apparel-four-panel/client-brief/SNS徒步场景(1).zip#SNS徒步场景/模特和服装图/HW011126092900647_拍摄参考图_5.jpg",
+          "bytes": 798002,
+          "sha256": "c8f297315c561d3de8837d6f3c8d4cb7c09b2a229688f62503d4806c9b5c555d"
+        },
+        {
+          "path": "projects/2026-12-20-outdoor-apparel-four-panel/inputs/HW011126092900647_拍摄参考图_6.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-12-20-outdoor-apparel-four-panel/client-brief/SNS徒步场景(1).zip#SNS徒步场景/模特和服装图/HW011126092900647_拍摄参考图_6.jpg",
+          "bytes": 1623681,
+          "sha256": "2356724281fe4118983f3699ad19408f43a2579fe22e0876579166ad2ebe0f5b"
+        },
+        {
+          "path": "projects/2026-12-20-outdoor-apparel-four-panel/inputs/HW011126092900647_拍摄参考图_7.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-12-20-outdoor-apparel-four-panel/client-brief/SNS徒步场景(1).zip#SNS徒步场景/模特和服装图/HW011126092900647_拍摄参考图_7.jpg",
+          "bytes": 803141,
+          "sha256": "a709ecbe8243cade18e29d80befec3b385c6896558bcf8c01476e2d2e3d153e0"
+        },
+        {
+          "path": "projects/2026-12-20-outdoor-apparel-four-panel/inputs/HW011126092900647_拍摄参考图_8.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-12-20-outdoor-apparel-four-panel/client-brief/SNS徒步场景(1).zip#SNS徒步场景/模特和服装图/HW011126092900647_拍摄参考图_8.jpg",
+          "bytes": 877880,
+          "sha256": "a9a4da5443bc16a10a0b6e46b4f76b6d65263b5e84f3372db6dd61c62f29b0ce"
+        },
+        {
+          "path": "projects/2026-12-20-outdoor-apparel-four-panel/inputs/HW011126092900647_拍摄参考图_9.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-12-20-outdoor-apparel-four-panel/client-brief/SNS徒步场景(1).zip#SNS徒步场景/模特和服装图/HW011126092900647_拍摄参考图_9.jpg",
+          "bytes": 739094,
+          "sha256": "cbe842d8d62cb5409828b059ce46e9080505860fa6842f288ba36cb7785e73d1"
+        },
+        {
+          "path": "projects/2026-12-20-outdoor-apparel-four-panel/inputs/HW011126092900978_拍摄参考图_1.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-12-20-outdoor-apparel-four-panel/client-brief/SNS徒步场景(1).zip#SNS徒步场景/模特和服装图/HW011126092900978_拍摄参考图_1.jpg",
+          "bytes": 1899006,
+          "sha256": "fbb1999babdf66b48af377bd0f02b2a04e54aae0ffc3b1818f45e9cb46dc7ffe"
+        },
+        {
+          "path": "projects/2026-12-20-outdoor-apparel-four-panel/inputs/HW011126092900978_拍摄参考图_10.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-12-20-outdoor-apparel-four-panel/client-brief/SNS徒步场景(1).zip#SNS徒步场景/模特和服装图/HW011126092900978_拍摄参考图_10.jpg",
+          "bytes": 1794030,
+          "sha256": "07fb5e8061a70f811f33df55ff3a2e2ac16af490d052ce3cb3a0dec863656595"
+        },
+        {
+          "path": "projects/2026-12-20-outdoor-apparel-four-panel/inputs/HW011126092900978_拍摄参考图_11.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-12-20-outdoor-apparel-four-panel/client-brief/SNS徒步场景(1).zip#SNS徒步场景/模特和服装图/HW011126092900978_拍摄参考图_11.jpg",
+          "bytes": 635186,
+          "sha256": "218b07a40792a8953708e08b42f5fd7d429bd09974b1be93696537c412f5eb61"
+        },
+        {
+          "path": "projects/2026-12-20-outdoor-apparel-four-panel/inputs/HW011126092900978_拍摄参考图_12.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-12-20-outdoor-apparel-four-panel/client-brief/SNS徒步场景(1).zip#SNS徒步场景/模特和服装图/HW011126092900978_拍摄参考图_12.jpg",
+          "bytes": 1928086,
+          "sha256": "41d3753f92074b4be9859a9ebcbbc92b21559f736253d51e7a41a28a52988c8f"
+        },
+        {
+          "path": "projects/2026-12-20-outdoor-apparel-four-panel/inputs/HW011126092900978_拍摄参考图_13.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-12-20-outdoor-apparel-four-panel/client-brief/SNS徒步场景(1).zip#SNS徒步场景/模特和服装图/HW011126092900978_拍摄参考图_13.jpg",
+          "bytes": 991340,
+          "sha256": "857f5515e7605469bc1977b635688c7e239637fb759b847f53356e7f02148667"
+        },
+        {
+          "path": "projects/2026-12-20-outdoor-apparel-four-panel/inputs/HW011126092900978_拍摄参考图_14.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-12-20-outdoor-apparel-four-panel/client-brief/SNS徒步场景(1).zip#SNS徒步场景/模特和服装图/HW011126092900978_拍摄参考图_14.jpg",
+          "bytes": 662669,
+          "sha256": "61a3b7406b2102a90300b17ba50a917dfa244e36b3ad4ad3cea045e000face11"
+        },
+        {
+          "path": "projects/2026-12-20-outdoor-apparel-four-panel/inputs/HW011126092900978_拍摄参考图_15.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-12-20-outdoor-apparel-four-panel/client-brief/SNS徒步场景(1).zip#SNS徒步场景/模特和服装图/HW011126092900978_拍摄参考图_15.jpg",
+          "bytes": 667953,
+          "sha256": "881ddc78f628f191a262a615f76ca624678121710d221da44eb0c2b3d9f2aacf"
+        },
+        {
+          "path": "projects/2026-12-20-outdoor-apparel-four-panel/inputs/HW011126092900978_拍摄参考图_2.gif",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-12-20-outdoor-apparel-four-panel/client-brief/SNS徒步场景(1).zip#SNS徒步场景/模特和服装图/HW011126092900978_拍摄参考图_2.gif",
+          "bytes": 4605710,
+          "sha256": "2052156e26b504ceafe942170c00440a9a84aecf5f476b12dcd9d33fa2b615ca"
+        },
+        {
+          "path": "projects/2026-12-20-outdoor-apparel-four-panel/inputs/HW011126092900978_拍摄参考图_3.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-12-20-outdoor-apparel-four-panel/client-brief/SNS徒步场景(1).zip#SNS徒步场景/模特和服装图/HW011126092900978_拍摄参考图_3.jpg",
+          "bytes": 1598806,
+          "sha256": "e62e2684c97e3d1aed3792c41b20ac391f2eaea2bbd15e73ffe119d26d1e98f4"
+        },
+        {
+          "path": "projects/2026-12-20-outdoor-apparel-four-panel/inputs/HW011126092900978_拍摄参考图_4.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-12-20-outdoor-apparel-four-panel/client-brief/SNS徒步场景(1).zip#SNS徒步场景/模特和服装图/HW011126092900978_拍摄参考图_4.jpg",
+          "bytes": 1279318,
+          "sha256": "d6a8bb63318e3a3c6467b1c5fa136f214d737863cf6661ef0bf22f9bdfbb00db"
+        },
+        {
+          "path": "projects/2026-12-20-outdoor-apparel-four-panel/inputs/HW011126092900978_拍摄参考图_5.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-12-20-outdoor-apparel-four-panel/client-brief/SNS徒步场景(1).zip#SNS徒步场景/模特和服装图/HW011126092900978_拍摄参考图_5.jpg",
+          "bytes": 1175748,
+          "sha256": "3ce3c6e075bad3147fa1fc0d26666f620f6e1a32e254c3b0d5361fb2e16caa15"
+        },
+        {
+          "path": "projects/2026-12-20-outdoor-apparel-four-panel/inputs/HW011126092900978_拍摄参考图_6.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-12-20-outdoor-apparel-four-panel/client-brief/SNS徒步场景(1).zip#SNS徒步场景/模特和服装图/HW011126092900978_拍摄参考图_6.jpg",
+          "bytes": 1561328,
+          "sha256": "94644a4a978f06faa242352de75b8f9b8700cd01ea42b28a7fc73cd93aa200a9"
+        },
+        {
+          "path": "projects/2026-12-20-outdoor-apparel-four-panel/inputs/HW011126092900978_拍摄参考图_7.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-12-20-outdoor-apparel-four-panel/client-brief/SNS徒步场景(1).zip#SNS徒步场景/模特和服装图/HW011126092900978_拍摄参考图_7.jpg",
+          "bytes": 1221926,
+          "sha256": "d177d16eb275a338535fb93ac64b906cd59f41260bfe6630fdb3989f558c1514"
+        },
+        {
+          "path": "projects/2026-12-20-outdoor-apparel-four-panel/inputs/HW011126092900978_拍摄参考图_8.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-12-20-outdoor-apparel-four-panel/client-brief/SNS徒步场景(1).zip#SNS徒步场景/模特和服装图/HW011126092900978_拍摄参考图_8.jpg",
+          "bytes": 1537619,
+          "sha256": "ce8b91d9cae246f1f7a267a8f44672d80346ee9d98116ac4c556fae9113982d4"
+        },
+        {
+          "path": "projects/2026-12-20-outdoor-apparel-four-panel/inputs/HW011126092900978_拍摄参考图_9.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-12-20-outdoor-apparel-four-panel/client-brief/SNS徒步场景(1).zip#SNS徒步场景/模特和服装图/HW011126092900978_拍摄参考图_9.jpg",
+          "bytes": 2093501,
+          "sha256": "803984e51ea81733dc2a7f113adc99257b5f3c53ca98d4ce3055fc39bdd7c579"
+        },
+        {
+          "path": "projects/2026-12-20-outdoor-apparel-four-panel/client-brief/模板1.png",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-12-20-outdoor-apparel-four-panel/client-brief/SNS徒步场景(1).zip#SNS徒步场景/模板1.png",
+          "bytes": 855945,
+          "sha256": "a8529985429b976ee26860db666f63ef07f8fbbe9cb95f111491dffcc15fb638"
+        },
+        {
+          "path": "projects/2026-12-20-outdoor-apparel-four-panel/client-brief/模板2.jpeg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-12-20-outdoor-apparel-four-panel/client-brief/SNS徒步场景(1).zip#SNS徒步场景/模板2.jpeg",
+          "bytes": 79457,
+          "sha256": "721c1194c8dae0d7659602f4dadd1e0408cedffaeaa49e38b12951cf45c9939c"
+        }
+      ]
     }
   ],
   "omissions": [
