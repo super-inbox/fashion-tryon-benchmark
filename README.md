@@ -2,6 +2,17 @@
 
 Twelve real-world fashion image requests copied from `agentic-adhoc/design-agent-v0/eval/real-projects/projects`, with original brief images and embedded-reference documents. The older cardigan inputs were recovered from `curify-gtm/client_VC_portfolio/fashion-model-08-28`.
 
+## Multi-reference image extension · 2026-12-25
+
+Two additional craft tasks derived from a single real production brief extend the original twelve fashion cases. The input verifier covers all 14 entries. The cardigan S05 task reuses the existing model-swap assets.
+
+| Task | Assets | Source treatment |
+| --- | --- | --- |
+| [Shell mosaic sheep](projects/2026-09-22-sheep-shell/README.md) | 5 reference slots + brief | Original sequence retained, including a repeated photo |
+| [Pearl sheep greeting](projects/2026-09-22-sheep-pearl/README.md) | 4 reference slots + brief | Left 80% retained to exclude branding before generation |
+
+Each brief contains the exact two research prompts, image order and acceptance checks. The two cases were authorized for public archiving on 2026-12-25. [Experiment and inspection](https://github.com/super-inbox/visual-production-adhoc/tree/main/daily_reports/2026-12-25).
+
 ## Get the complete inputs
 
 Binary inputs use Git LFS, including the 308 MB original A+ workbook. Install Git LFS before cloning:

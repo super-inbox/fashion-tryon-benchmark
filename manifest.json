@@ -1680,6 +1680,88 @@
           "sha256": "721c1194c8dae0d7659602f4dadd1e0408cedffaeaa49e38b12951cf45c9939c"
         }
       ]
+    },
+    {
+      "id": "2026-09-22-sheep-shell",
+      "title": "螺钿羊",
+      "import_date": "2026-12-25",
+      "classification": "derived_real_project_task",
+      "files": [
+        {
+          "path": "projects/2026-09-22-sheep-shell/client-brief/1.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-10-client-009-seasonal-craft-motif-series/two-batches-09-22/batch1-ref1.jpg",
+          "bytes": 98400,
+          "sha256": "c8da35562738a0ca8ff7467db6c3be4946d03a0b25889dccdd45a9ea03cd9b78"
+        },
+        {
+          "path": "projects/2026-09-22-sheep-shell/client-brief/2.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-10-client-009-seasonal-craft-motif-series/two-batches-09-22/batch1-ref2.jpg",
+          "bytes": 100196,
+          "sha256": "5c089d3163569bd40471fad6d5008a35ab6437d70ae3d9e02818d8b9c19798c8"
+        },
+        {
+          "path": "projects/2026-09-22-sheep-shell/client-brief/3.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-10-client-009-seasonal-craft-motif-series/two-batches-09-22/batch1-ref3.jpg",
+          "bytes": 98400,
+          "sha256": "c8da35562738a0ca8ff7467db6c3be4946d03a0b25889dccdd45a9ea03cd9b78"
+        },
+        {
+          "path": "projects/2026-09-22-sheep-shell/client-brief/4.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-10-client-009-seasonal-craft-motif-series/two-batches-09-22/batch1-ref4.jpg",
+          "bytes": 93083,
+          "sha256": "1fde8e92f7d79392b10ba12b1f2a1bf769daafdf7132e19d477bd8966c152a1c"
+        },
+        {
+          "path": "projects/2026-09-22-sheep-shell/client-brief/5.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-10-client-009-seasonal-craft-motif-series/two-batches-09-22/batch1-ref5.jpg",
+          "bytes": 94476,
+          "sha256": "3e82bd0640ae6a79ce89c60a7c8c8049ee859c0a4bba9729822bed03b2e5e339"
+        },
+        {
+          "path": "projects/2026-09-22-sheep-shell/client-brief/brief.json",
+          "source": "Derived research brief, 2026-12-25",
+          "bytes": 1198,
+          "sha256": "4ceb70e6bd9e95959e5f082dbe9ce05b4b0cb803a8ca9ede238fab615f7d41e6"
+        }
+      ]
+    },
+    {
+      "id": "2026-09-22-sheep-pearl",
+      "title": "珠绣羊 · 羊羊得亿",
+      "import_date": "2026-12-25",
+      "classification": "derived_real_project_task",
+      "files": [
+        {
+          "path": "projects/2026-09-22-sheep-pearl/client-brief/1.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-10-client-009-seasonal-craft-motif-series/two-batches-09-22/batch2-ref1.jpg (left 80%, metadata stripped)",
+          "bytes": 321747,
+          "sha256": "f20b96fde70edd14510343813fc58f57e5e39d7ec3bb9e1cf6a0fc3353862144"
+        },
+        {
+          "path": "projects/2026-09-22-sheep-pearl/client-brief/2.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-10-client-009-seasonal-craft-motif-series/two-batches-09-22/batch2-ref2.jpg (left 80%, metadata stripped)",
+          "bytes": 347058,
+          "sha256": "29a0767ace8305bb4ec634637c22c305deccd298ad1765438cf2ae2dc61517e9"
+        },
+        {
+          "path": "projects/2026-09-22-sheep-pearl/client-brief/3.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-10-client-009-seasonal-craft-motif-series/two-batches-09-22/batch2-ref3.jpg (left 80%, metadata stripped)",
+          "bytes": 335356,
+          "sha256": "9a36db1464caa7503d7b33cb1994fe033b5af8256771cc1a580c198943b9381e"
+        },
+        {
+          "path": "projects/2026-09-22-sheep-pearl/client-brief/4.jpg",
+          "source": "agentic-adhoc/design-agent-v0/eval/real-projects/projects/2026-09-10-client-009-seasonal-craft-motif-series/two-batches-09-22/batch2-ref4.jpg (left 80%, metadata stripped)",
+          "bytes": 285455,
+          "sha256": "a8caa5a07739e03e5cb9fd709942d3aebbe61c7c362f6739d0655a0237175c94"
+        },
+        {
+          "path": "projects/2026-09-22-sheep-pearl/client-brief/brief.json",
+          "source": "Derived research brief, 2026-12-25",
+          "bytes": 1219,
+          "sha256": "158b985032004f4979eb9dd0406452ed0b7ca155248a892cb2a8a37e32afbecd"
+        }
+      ]
     }
   ],
   "omissions": [
